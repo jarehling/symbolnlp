@@ -28,7 +28,7 @@ LEXICON = {
 INTRANSITIVE = {"work.v.01": [("work", "works", "worked", "worked")],"sit.v.01": [("sit", "sits", "sat", "sat")],
                 "sleep.v.01": [("sleep", "sleeps", "slept", "slept")]}
 VERBS = {**LEXICON, **INTRANSITIVE}
-ADJECTIVES = {"pleasing.a.01": "pleasing", "happy.a.01": "happy", "proud.a.01": "proud"}
+ADJECTIVES = {"clear.a.01": "clear", "finished.a.01": "finished", "pleasing.a.01": "pleasing", "happy.a.01": "happy", "proud.a.01": "proud"}
 NOMINALIZED_ADJECTIVES = {"proud", "rich", "poor", "young", "old"}
 LOCATION_ADVERBS = {"outside", "inside", "indoors", "outdoors"}
 FORMS = {word: (sense, forms, index) for sense, variants in VERBS.items()
@@ -72,6 +72,11 @@ class Entity:
             raise ValueError("Only the answer query variable is supported")
         if any(word not in MODIFIER_CANONICAL for word in self.modifiers):
             raise ValueError("Unsupported noun modifier")
+        if any(word in {'great', 'outstanding'} for word in self.modifiers):
+            from .rewording.lexical_checks import QUALITY_NOUNS
+            if self.noun not in QUALITY_NOUNS:
+                raise ValueError('Unresolved modifier quality sense for noun')
+        object.__setattr__(self, 'modifiers', tuple(MODIFIER_CANONICAL[word] for word in self.modifiers))
         if self.qualifier_of is not None and self.qualifier_of != "self-harm":
             raise ValueError("Unsupported noun qualifier")
         if self.named_instance is not None and not re.fullmatch(r"[A-Z][a-z]+", self.named_instance):
@@ -239,8 +244,17 @@ class Proposition:
     measurement: Measurement | None = None
     location_adverb: str | None = None
     question: Question | None = None
+    external_frame: str | None = None
+    external_slots: dict[str, str] | None = None
+    external_subject_number: str = "singular"
 
     def __post_init__(self):
+        if self.sense.startswith('oewn-'):
+            from .verb_lexicon import validate_external_proposition
+            validate_external_proposition(self)
+            return
+        if self.external_frame is not None or self.external_slots is not None or self.external_subject_number != 'singular':
+            raise ValueError('Local senses cannot carry external lexical frames')
         if (self.mood == "interrogative") != (self.question is not None):
             raise ValueError("Interrogatives require question semantics; other moods cannot carry a question")
         if self.sense in {"describe.v.01", "select.n.01"}:
@@ -377,6 +391,11 @@ def _entity(tokens):
     if len(tokens) == 3 and lowered[0] == "the" and lowered[1] == "planet" and tokens[2][0].isupper():
         return Entity(noun="planet", determiner="the", named_instance=tokens[2])
     if len(tokens) >= 3 and lowered[0] in DETERMINERS and lowered[1] in MODIFIER_CANONICAL:
+        from .rewording.lexical_checks import QUALITY_NOUNS
+        head = lowered[-1]
+        lemma = head[:-1] if head.endswith('s') else head
+        if lowered[1] in {'great', 'outstanding'} and lemma not in QUALITY_NOUNS:
+            raise UnsupportedText('Quality sense unresolved for modifier in this noun context')
         from dataclasses import replace
         return replace(_entity([tokens[0]] + tokens[2:]), text=None, modifiers=(MODIFIER_CANONICAL[lowered[1]],))
     if len(tokens) == 1 and tokens[0] in NAMED_ENTITIES:
@@ -632,6 +651,8 @@ def _parse_sentence(sentence, normalize):
                 raise UnsupportedText("Unsupported auxiliary or inflection")
             if not negative and head in {"do", "does", "did"}:
                 raise UnsupportedText("Emphatic do is not represented")
+    if sense == 'help.v.01' and forms[0] == 'support' and patient and patient.noun in {'roof', 'building', 'beam', 'bridge'}:
+        raise UnsupportedText('Structural support is not the assistance sense; no licensed substitution')
     return Proposition(sense, agent, patient, tense, negative, modal,
                        None if normalize else forms[0], mood="imperative" if imperative else "declarative",
                        recipient=recipient, adjuncts=tuple(adjuncts), location_adverb=location_adverb)
@@ -648,7 +669,7 @@ def split_sentences(text: str) -> list[str]:
     return [s if s.endswith((".", "?")) else s + "." for s in sentences]
 
 
-def parse(text: str, *, normalize: bool = True) -> Document:
+def parse(text: str, *, normalize: bool = True, sense_resolver=None) -> Document:
     """Parse one to three controlled sentences, including supported interrogatives."""
     if not isinstance(text, str) or not text.strip():
         raise UnsupportedText("Text must be nonempty")
@@ -658,8 +679,22 @@ def parse(text: str, *, normalize: bool = True) -> Document:
     if not 1 <= len(sentences) <= 3:
         raise UnsupportedText("Expected one to three sentences")
     from .questions import parse_question
-    return Document(tuple(parse_question(s[:-1], normalize) if s.endswith("?")
-                          else _parse_sentence(s[:-1], normalize) for s in sentences))
+    propositions = []
+    for sentence in sentences:
+        if sentence.endswith('?'):
+            propositions.append(parse_question(sentence[:-1], normalize))
+            continue
+        try:
+            propositions.append(_parse_sentence(sentence[:-1], normalize))
+        except UnsupportedText as original:
+            from .verb_lexicon import decode_external_proposition, AmbiguousVerbSense
+            try:
+                propositions.append(decode_external_proposition(sentence, sense_resolver=sense_resolver))
+            except AmbiguousVerbSense as exc:
+                raise UnsupportedText(str(exc)) from exc
+            except ValueError:
+                raise original
+    return Document(tuple(propositions))
 
 
 def render(document: Document, *, vocabulary: str = "canonical", structure: str = "active",
@@ -675,6 +710,10 @@ def render(document: Document, *, vocabulary: str = "canonical", structure: str 
     rng = random.Random(seed)
     sentences = []
     for p in document.propositions:
+        if p.sense.startswith('oewn-'):
+            from .verb_lexicon import render_external_proposition
+            sentences.append(render_external_proposition(p))
+            continue
         if p.question is not None:
             from .questions import render_question
             sentences.append(render_question(p, vocabulary=vocabulary, structure=structure, seed=seed))

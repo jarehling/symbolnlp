@@ -5,3 +5,15 @@ __pycache__/
 build/
 dist/
 .DS_Store
+
+.build-deps/
+.lexicon-sources/
+
+data/verbs-workbook.json
+
+node_modules/
+outputs/verbs-10000/*.png
+
+outputs/verbs-10000/*.inspect.ndjson
+
+node_modules

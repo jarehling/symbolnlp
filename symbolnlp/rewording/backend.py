@@ -31,6 +31,10 @@ class RewriteBackend(Protocol):
 class SymbolicBackend:
     name = 'controlled_english_symbolic_v1'
 
+    def __init__(self, lexical_audit=None):
+        from .lexical_checks import LexicalAudit
+        self.lexical_audit = lexical_audit or LexicalAudit()
+
     def analyze(self, sentence: str) -> SentenceSpace:
         document = parse(sentence)
         if len(document.propositions) != 1:
@@ -94,6 +98,9 @@ class SymbolicBackend:
                         rejected += 1
                         continue
                 except ValueError:
+                    rejected += 1
+                    continue
+                if not self.lexical_audit.verify(sentence, candidate):
                     rejected += 1
                     continue
                 choices = (('verb_lemma', lemma or 'fixed'), ('voice', voice),

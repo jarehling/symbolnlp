@@ -1,0 +1,10 @@
+{
+  "prompts": 40,
+  "changed_prompts": 0,
+  "unchanged_prompts": 40,
+  "rewritten_segments": 0,
+  "segment_reasons": {
+    "outside_current_grammar": 69
+  },
+  "engine": "source_preserving_symbolic_v1"
+}

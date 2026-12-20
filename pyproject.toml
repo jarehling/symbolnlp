@@ -9,8 +9,19 @@ description = "Non-LLM paraphrasing with variation and structural fidelity repor
 requires-python = ">=3.10"
 dependencies = []
 
+[project.optional-dependencies]
+rephraser = ["spacy>=3.5"]
+
 [project.scripts]
 symbolnlp = "symbolnlp.__main__:main"
 
 [tool.setuptools.packages.find]
-include = ["symbolnlp*"]
+where = [".", "rephraser"]
+include = ["symbolnlp*", "rephraser"]
+namespaces = false
+
+[tool.setuptools.package-dir]
+rephraser = "rephraser/rephraser"
+
+[tool.setuptools.package-data]
+symbolnlp = ["data/*.gz", "data/*.json", "data/*LICENSE*", "data/*NOTICE*"]

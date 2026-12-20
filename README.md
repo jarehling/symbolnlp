@@ -1,14 +1,37 @@
 # symbolnlp
 
-A non-LLM paraphrasing tool for inter-agent text channels. It regenerates text
-from a structured meaning representation, samples among verified rephrasings,
-and reports **surface artifacts**, **how much variation is available**, and
-**what meaning was checked**.
+The primary rewriter now integrates the supplied **rephraser** approach:
+local spaCy dependency parsing, explicit transformation rules, a paraphrase
+lattice, and composed alternatives with mechanical checks and retries. Generation makes no LLM calls. The parser
+is a local trained statistical model.
 
-The purpose is to reduce dependence on a source agent's wording. The current
-backend is a dependency-free **controlled-English prototype**, not a general
-paraphraser for arbitrary LLM output. It has not demonstrated removal of an
-unknown watermark or covert signal. Python 3.10+ is required.
+```sh
+python3 -m venv .venv
+.venv/bin/python -m pip install -e '.[rephraser]' pytest
+.venv/bin/python -m spacy download en_core_web_sm
+.venv/bin/python -m symbolnlp rewrite 'The board rejected the proposal.' --seed 0
+.venv/bin/python scripts/rewrite_lines.py data/prompts_h.txt --output outputs/prompts_h_rephraser --seed 0
+```
+
+Python callers use `symbolnlp.rephrase`. Reports include alternatives, operation
+labels, heuristic ranking scores, lattice path counts and rejection diagnostics.
+Generate several alternatives with `--candidates 5`; retry failures with
+`--max-attempts 100`. The default `--selection composed` favors multiple compatible changes, with
+random choices and fallback to fewer changes if needed. `--seed 0` is for
+reproducible testing; `--selection random` and `--selection ranked` retain the
+earlier selection methods.
+Mechanical checks protect selected literal content and reject selected defects;
+meaning preservation is not independently verified. See [integration, evaluation
+and remaining quality problems](docs/rephraser-integration.md).
+
+The composed forty-prompt evaluation selects multi-operation outputs for 24
+lines, changes 34 lines in total and preserves 6 unchanged, with no runtime
+errors. This measures generated changes, not semantic accuracy. Outputs are in
+`outputs/prompts_h_composed`; earlier runs are preserved for comparison.
+
+Earlier `paraphrase`, `rewrite_text`, `rewrite_structural`, and V4/V5 interfaces
+remain for compatibility. The following sections describe those earlier
+experiments, not the current primary backend.
 
 ## Use
 
@@ -281,6 +304,58 @@ rule constraints under caller assumptions, not independently measured semantic
 similarity. The 4096-node unit limit fails explicitly rather than producing an
 incorrect exhaustive variability count.
 
+## Pragmatic toggles and sense gates
+
+The pipeline separately reports `near_vacuous` and `lexical_substitution`.
+[Full policy and provider documentation](docs/pragmatics-and-senses.md) covers
+seven licensed toggle classes: genericity/frequency, fillers, emphatics,
+pleonasms, temporal adverbs, politeness, and restatement markers.
+
+Insertion and deletion have different guards. Unknown context does not license a
+hedge change. Explicit genericity/exception evidence is required for insertion;
+quantities and sensitive domains prevent strengthening a claim by deletion.
+Licensed deletion is preferred, while retained position/lexeme choices are
+canonicalized only where their scope/equivalence is licensed. Politeness is
+restricted to decoded requests. Unsupported envelopes/bodies fail coverage.
+
+Lexical substitutions now check source context before canonicalization and pass
+through source/reverse sense, collocation, and entailment gates. Defaults use
+bounded local frame/collocation rules; optional `LexicalPolicy` providers supply
+actual WSD synsets, contextual LM scores, and bidirectional entailment. Strict
+mode blocks lexical changes without all providers. No external model is bundled
+or silently invoked. Great height, outstanding debts, structural support, causal
+since, and epistemic/permission modal distinctions have explicit regression tests.
+
+CLI options include `--toggle A`, `--pragmatic-context-json`,
+`--keep-licensed-markers`, and `--strict-lexical`. Component diagnostics report
+which checks actually ran; no measured channel capacity or held-out NLI score is
+invented from output diversity.
+
+## 10,000-verb lexical resource
+
+A versioned resource now supplies **10,000 frequency-ranked verb lemmas**, their
+principal parts and **23,052 sourced Open English WordNet 2025 senses**. It
+includes phrasal verbs and all 39 source frame types. Runtime lookup, form
+analysis, explicit frame realization, and ambiguity-aware parser fallback use
+this resource without build dependencies or network calls.
+
+The ranking is a wordfreq proxy, not POS-specific verb counts. Morphology columns
+distinguish dictionary data, composed heads, and unverified rules. Unverified
+paradigms are blocked from automatic rewriting. Twenty-one entries have no source
+frame; no frame is invented. Lexical coverage is broader than automatic grammar
+coverage, and a resolver is required when several senses or tenses survive.
+
+```sh
+python3 -m symbolnlp verb write
+python3 -m symbolnlp inflect write VBD
+python3 -m symbolnlp verb-manifest
+```
+
+[Runtime APIs, source methodology and grammar limits](docs/verbs.md).
+The formatted table is `outputs/verbs-10000/verbs-10000.xlsx`; the attributed CSV
+is `data/verbs-10000.csv`. New external propositions use genuine OEWN sense IDs;
+legacy curated predicates retain their local IDs.
+
 ## Evaluation
 
 ```python
@@ -296,3 +371,22 @@ watermark detector or attribution model is bundled. Diversity is not proof of
 signal removal. Source recognition tests with decoys, actual watermark detectors,
 adversarial communication experiments, and downstream task utility evaluations
 remain necessary before claiming a deployed defense.
+
+Explicit meaning-changing prompt alterations (V4/V5) are available through
+`alter_lexical`, `lexical_targets`, `lexical_candidates`, and `alter_syntax`, or
+`python3 -m symbolnlp alter`. These use bundled WordNet relations and symbolic
+proposition edits, with no LLM calls. See [the alteration interface](docs/mutations.md)
+for operations, examples, ambiguity handling and grammar limits.
+
+A new **source-preserving structural rewriter** is available as
+`rewrite_structural(text)` or `python3 -m symbolnlp rewrite`.
+It uses phrase structure, explicit event features, guarded rewrite rules and
+candidate reanalysis. Unsupported spans remain unchanged. The first rules cover
+bounded active/passive, transfer dative, and human-assistance vocabulary
+constructions. See [architecture and current limits](docs/structural-rewriting.md).
+
+Fifteen additional guarded construction rules are implemented in the supplied
+rephraser, including role/comparison questions, shared possessives, intellectual
+and artistic constructions, and opt-in explanation requests. See [the full list,
+conditions and evaluation](docs/fifteen-rule-additions.md). In the schoolwork
+information-request evaluation, changed inputs increase from 42/60 to 54/60.

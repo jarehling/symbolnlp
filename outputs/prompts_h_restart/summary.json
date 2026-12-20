@@ -1,0 +1,39 @@
+{
+  "engine": "local_construction_transducer_v1",
+  "lines": 40,
+  "changed": 20,
+  "unchanged": 20,
+  "changed_lines": [
+    1,
+    2,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12,
+    13,
+    16,
+    19,
+    20,
+    23,
+    24,
+    28,
+    32,
+    34,
+    36,
+    40
+  ],
+  "rules": {
+    "information_question_to_request": 6,
+    "information_request": 9,
+    "response_relation": 2,
+    "authored_text": 2,
+    "caution_complement": 2,
+    "purpose_infinitive": 1,
+    "restrictive_relative_marker": 4
+  },
+  "orthography_enabled": false,
+  "quality": "Coverage of generated edits only; no independent meaning-preservation assessment."
+}

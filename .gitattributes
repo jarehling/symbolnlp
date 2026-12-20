@@ -1,0 +1,5 @@
+# CSV writers use standard CRLF records.
+*.csv text eol=crlf whitespace=cr-at-eol
+# Exact-surface inputs and generated audit fixtures intentionally retain spacing.
+data/prompts_*.txt -whitespace
+outputs/** -whitespace

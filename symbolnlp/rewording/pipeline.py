@@ -66,7 +66,7 @@ def _surface_metrics(source, output):
 
 def paraphrase(text: str, *, candidates: int = 16, seed: int | None = None,
                backend: RewriteBackend | None = None, context=None,
-               entailment_verifier=None) -> ParaphraseResult:
+               entailment_verifier=None, lexical_policy=None, pragmatic_policy=None) -> ParaphraseResult:
     """Return text plus auditable variability and structural fidelity reports.
 
     Defaults use OS-backed randomness. Seeded runs are for testing only. Long
@@ -82,10 +82,19 @@ def paraphrase(text: str, *, candidates: int = 16, seed: int | None = None,
         raise ValueError('context must be RewriteContext or None')
     if entailment_verifier is not None and not callable(entailment_verifier):
         raise ValueError('entailment_verifier must be callable or None')
-    backend = backend or SymbolicBackend()
+    from .pragmatics import TogglePolicy, empty_report
+    if pragmatic_policy is not None and not isinstance(pragmatic_policy, TogglePolicy):
+        raise ValueError('pragmatic_policy must be TogglePolicy or None')
+    from .lexical_checks import LexicalAudit, LexicalPolicy
+    if lexical_policy is not None and not isinstance(lexical_policy, LexicalPolicy):
+        raise ValueError('lexical_policy must be LexicalPolicy or None')
+    lexical_audit = LexicalAudit(lexical_policy)
+    backend = backend or SymbolicBackend(lexical_audit=lexical_audit)
     base_report = {
         'schema_version': 1, 'backend': backend.name,
         'surface_artifacts': inspect_surface(text),
+        'lexical_substitution': lexical_audit.report(),
+        'near_vacuous': empty_report(),
         'selection': {'randomness': 'os_backed' if seed is None else 'seeded_test_only',
                       'candidate_budget': candidates,
                       'method': 'uniform_distinct_candidate_sample_then_uniform_selection'},
@@ -115,13 +124,23 @@ def paraphrase(text: str, *, candidates: int = 16, seed: int | None = None,
         'fidelity_reference': 'normalized_input; normalization itself is not semantically verified',
     }
     if backend.name == 'controlled_english_symbolic_v1':
+        from .pragmatics import rewrite_pragmatics
+        pragmatic_result = rewrite_pragmatics(normalized.text, base_report=base_report,
+                                             policy=pragmatic_policy, lexical_audit=lexical_audit,
+                                             candidates=candidates, seed=seed, verifier=entailment_verifier)
+        if pragmatic_result is not None:
+            status, output, report = pragmatic_result
+            if output is not None:
+                report['surface_change'] = _surface_metrics(normalized.text, output)
+            return ParaphraseResult(status, output, report)
+    if backend.name == 'controlled_english_symbolic_v1':
         from ..alternations.engine import rewrite_catalog
         catalog_result = rewrite_catalog(text, base_report=base_report, candidates=candidates,
-                                         seed=seed, context=context, verifier=entailment_verifier)
+                                         seed=seed, context=context, verifier=entailment_verifier, lexical_audit=lexical_audit)
         if catalog_result is None:
             from ..alternations.mixed import rewrite_mixed
             catalog_result = rewrite_mixed(text, base_report=base_report, candidates=candidates,
-                                           seed=seed, context=context, verifier=entailment_verifier)
+                                           seed=seed, context=context, verifier=entailment_verifier, lexical_audit=lexical_audit)
         if catalog_result is not None:
             status, output, report = catalog_result
             report['surface_change'] = _surface_metrics(normalized.text, output)
@@ -143,6 +162,7 @@ def paraphrase(text: str, *, candidates: int = 16, seed: int | None = None,
     base_report['coverage'] = {'complete': not failures, 'sentences': len(sentences),
                                'supported_sentences': len(spaces), 'failures': failures}
     if failures:
+        base_report['lexical_substitution'] = lexical_audit.report()
         base_report.update({'variability': None, 'meaning': None})
         return ParaphraseResult('unsupported', None, base_report)
 
@@ -171,6 +191,8 @@ def paraphrase(text: str, *, candidates: int = 16, seed: int | None = None,
             raise ValueError('Final fidelity gate rejected a changed proposition count')
         original = parse(source_sentence).propositions[0]
         fidelity.append(compare_meaning(original, decoded.propositions[0]))
+        if not lexical_audit.verify(source_sentence, sentence):
+            raise ValueError('Final lexical fidelity gate rejected selected rewrite')
     if not all(score.exact_match for score in fidelity):
         raise ValueError('Final structural fidelity gate rejected the selected rewrite')
     axes = [{'sentence': i + 1, 'parameter': name, 'values': list(values)}
@@ -210,6 +232,7 @@ def paraphrase(text: str, *, candidates: int = 16, seed: int | None = None,
         'general_semantic_similarity': None,
         'nli_evaluated': False,
     }
+    base_report['lexical_substitution'] = lexical_audit.report()
     base_report['surface_change'] = _surface_metrics(normalized.text, output)
     changed = output_sentences != sentences
     return ParaphraseResult('reworded' if changed else 'unchanged', output, base_report)

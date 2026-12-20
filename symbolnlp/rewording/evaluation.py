@@ -10,13 +10,15 @@ from .pipeline import paraphrase
 
 
 def evaluate(texts: list[str], *, trials: int = 32, seed: int = 0,
-             detector: Callable[[str], float] | None = None) -> dict:
+             detector: Callable[[str], float] | None = None, context=None,
+             pragmatic_policy=None, lexical_policy=None, entailment_verifier=None) -> dict:
     """Reproducible evaluation, distinct from private production sampling."""
     if type(trials) is not int or not 1 <= trials <= 10000:
         raise ValueError('trials must be from 1 through 10000')
     records = []
     for text in texts:
-        results = [paraphrase(text, seed=seed + i) for i in range(trials)]
+        results = [paraphrase(text, seed=seed + i, context=context, pragmatic_policy=pragmatic_policy,
+                              lexical_policy=lexical_policy, entailment_verifier=entailment_verifier) for i in range(trials)]
         outputs = [result.text for result in results if result.text is not None]
         counts = Counter(outputs)
         n = len(outputs)
@@ -33,6 +35,14 @@ def evaluate(texts: list[str], *, trials: int = 32, seed: int = 0,
                                        for result in results if result.report.get('meaning')),
             'variability': results[0].report['variability'],
             'detector': None,
+            'component_diagnostics': {
+                'combined_variability': results[0].report['variability'],
+                'near_vacuous': results[0].report.get('near_vacuous'),
+                'lexical_substitution': results[0].report.get('lexical_substitution'),
+                'measured_capacity_removed': None,
+                'held_out_nli_failure_rate': None,
+                'scope': 'First-trial candidate-generation/gate diagnostics, separated by component; no held-out corpus inference.',
+            },
         }
         if detector is not None and outputs:
             original_score = float(detector(text))

@@ -1,0 +1,30 @@
+Inspection notes for the seeded composed run on prompts_schoolwork.txt
+
+These are observed examples, not an exhaustive human quality evaluation.
+Mechanical checks accepted every generated candidate (120 distinct candidates).
+The checks do not assess general grammar, word sense or attachment.
+
+Line 6: "caused" -> "led to" produces "led to by"; invalid passive realization.
+Line 8: embedded interrogative "which proteins" becomes "that proteins";
+        the relative-pronoun rule was applied to an interrogative determiner.
+Line 13: verbal "change" becomes nominal "alteration" after "did".
+Line 15: passive transformation corrupts an interrogative coordinated clause.
+Line 23: verbal "help" becomes nominal "assistance".
+Line 26: "rise to power" becomes "increase to power", and the second clause
+         receives an invalid passive construction.
+Line 35: idiomatic political "rise of Stalin" becomes "Stalin's increase".
+Line 55: the observer's instrumental adjunct "using a field guide" becomes
+         a relative clause in which the species employs the guide.
+Line 57: biological "growth" becomes "expansion"; the intended measurement
+         may change.
+Line 58: "living things" becomes "residing things", losing its biological sense.
+
+Priorities exposed by this dataset:
+- Enforce verb/noun part of speech at realization, including after auxiliaries.
+- Distinguish embedded interrogatives from relative clauses.
+- Preserve the understood subject of participial/instrumental adjuncts.
+- Block substitutions within idioms and technical terms without a validated sense.
+- Validate question word order and auxiliary structure after voice changes.
+
+42 changed outputs measures coverage only. It does not establish 42 correct
+paraphrases; several readily observable errors pass the current checks.

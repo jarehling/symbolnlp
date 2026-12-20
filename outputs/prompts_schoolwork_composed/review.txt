@@ -1,0 +1,479 @@
+1. INPUT: What role does chlorophyll play in photosynthesis, and why do most plants look green?
+   OUTPUT: What role does chlorophyll play in photosynthesis, and why do most plants look green?
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+2. INPUT: How does natural selection change the traits of a population over many generations?
+   OUTPUT: How does natural selection modify the traits of a population over numerous generations?
+   Candidate 1: How does natural selection modify the traits of a population over numerous generations?
+     Rules: change→modify; many→numerous
+   Candidate 2: How does natural selection alter the traits of a population over numerous generations?
+     Rules: change→alter; many→numerous
+   Candidate 3: How does natural selection alter the traits of a population over many generations?
+     Rules: change→alter
+   Candidate 4: How does natural selection modify the traits of a population over many generations?
+     Rules: change→modify
+   Candidate 5: How does natural selection change the traits of a population over numerous generations?
+     Rules: many→numerous
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+3. INPUT: Why does ice float on liquid water when most substances are denser as solids than as liquids?
+   OUTPUT: Why does ice float on liquid water when most substances are denser as solids than as liquids?
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+4. INPUT: What is the difference between an ionic bond and a covalent bond?
+   OUTPUT: What is the difference between an ionic bond and a covalent bond?
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+5. INPUT: According to Newton's third law, what happens when a swimmer pushes off the wall of a pool?
+   OUTPUT: According to the third law of Newton, what occurs when a swimmer pushes off the wall of a pool?
+   Candidate 1: According to the third law of Newton, what occurs when a swimmer pushes off the wall of a pool?
+     Rules: possessive → 'of' phrase; happens→occurs
+   Candidate 2: According to Newton's third law, what occurs when a swimmer pushes off the wall of a pool?
+     Rules: happens→occurs
+   Candidate 3: According to the third law of Newton, what happens when a swimmer pushes off the wall of a pool?
+     Rules: possessive → 'of' phrase
+   Attempts: 3; rejected: 0; stop: path_space_exhausted
+
+6. INPUT: What causes Earth's seasons, and why aren't they caused by Earth's changing distance from the Sun?
+   OUTPUT: What results in the seasons of Earth, and why aren't they led to by Earth's changing distance from the Sun?
+   Candidate 1: What results in the seasons of Earth, and why aren't they led to by Earth's changing distance from the Sun?
+     Rules: causes→results in; possessive → 'of' phrase; caused→led to
+   Candidate 2: What results in the seasons of Earth, and why aren't they resulted in by Earth's changing distance from the Sun?
+     Rules: causes→results in; possessive → 'of' phrase; caused→resulted in
+   Candidate 3: What leads to the seasons of Earth, and why aren't they led to by Earth's changing distance from the Sun?
+     Rules: causes→leads to; possessive → 'of' phrase; caused→led to
+   Candidate 4: What leads to the seasons of Earth, and why aren't they resulted in by Earth's changing distance from the Sun?
+     Rules: causes→leads to; possessive → 'of' phrase; caused→resulted in
+   Candidate 5: What brings about the seasons of Earth, and why aren't they brought about by Earth's changing distance from the Sun?
+     Rules: causes→brings about; possessive → 'of' phrase; caused→brought about
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+7. INPUT: What happens to an atom's atomic number and mass number when it undergoes alpha decay?
+   OUTPUT: What happens to an atom's atomic number and mass number when it undergoes alpha decay?
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+8. INPUT: How does the sequence of bases in DNA determine which proteins a cell makes?
+   OUTPUT: How does the sequence of bases in DNA determine that proteins a cell makes?
+   Candidate 1: How does the sequence of bases in DNA determine that proteins a cell makes?
+     Rules: which → that
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+9. INPUT: Why do earthquakes and volcanoes happen most often along the boundaries of tectonic plates?
+   OUTPUT: Why do earthquakes and volcanoes occur most frequently along the boundaries of tectonic plates?
+   Candidate 1: Why do earthquakes and volcanoes occur most frequently along the boundaries of tectonic plates?
+     Rules: happen→occur; often→frequently
+   Candidate 2: Why do earthquakes and volcanoes happen most frequently along the boundaries of tectonic plates?
+     Rules: often→frequently
+   Candidate 3: Why do earthquakes and volcanoes occur most often along the boundaries of tectonic plates?
+     Rules: happen→occur
+   Attempts: 3; rejected: 0; stop: path_space_exhausted
+
+10. INPUT: When a ball is thrown straight up, what is its acceleration at the top of its path, and why?
+   OUTPUT: When a ball is tossed straight up, what is its acceleration at the top of its path, and why?
+   Candidate 1: When a ball is tossed straight up, what is its acceleration at the top of its path, and why?
+     Rules: throw→toss
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+11. INPUT: What grievances against British rule led the American colonies to declare independence in 1776?
+   OUTPUT: What grievances against British regulation led the American colonies to declare independence in 1776?
+   Candidate 1: What grievances against British regulation led the American colonies to declare independence in 1776?
+     Rules: rule→regulation
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+12. INPUT: Why were the Articles of Confederation too weak to govern the young United States?
+   OUTPUT: Why were the Articles of Confederation too weak to govern the young United States?
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+13. INPUT: How did the Louisiana Purchase of 1803 change the size and future of the United States?
+   OUTPUT: How did the Louisiana Purchase of 1803 alteration the size and future of the United States?
+   Candidate 1: How did the Louisiana Purchase of 1803 alteration the size and future of the United States?
+     Rules: change→alteration
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+14. INPUT: How did the Missouri Compromise of 1820 try to balance the interests of slave states and free states?
+   OUTPUT: How did the Missouri Compromise of 1820 attempt to balance the interests of slave states and free states?
+   Candidate 1: How did the Missouri Compromise of 1820 attempt to balance the interests of slave states and free states?
+     Rules: try→attempt
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+15. INPUT: Why was the Emancipation Proclamation significant, and which enslaved people did it actually declare free?
+   OUTPUT: Why was the Emancipation Proclamation significant, and people were enslaved by which did it actually declare free?
+   Candidate 1: Why was the Emancipation Proclamation significant, and people were enslaved by which did it actually declare free?
+     Rules: passive voice
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+16. INPUT: How did the 13th, 14th and 15th Amendments change the legal status of African Americans after the Civil War?
+   OUTPUT: How did the 13th, 14th and 15th Amendments modify the legal status of African Americans after the Civil War?
+   Candidate 1: How did the 13th, 14th and 15th Amendments modify the legal status of African Americans after the Civil War?
+     Rules: change→modify
+   Candidate 2: How did the 13th, 14th and 15th Amendments alter the legal status of African Americans after the Civil War?
+     Rules: change→alter
+   Attempts: 2; rejected: 0; stop: path_space_exhausted
+
+17. INPUT: What factors drove the rapid industrialization of the United States in the late 1800s?
+   OUTPUT: What factors drove the quick industrialization of the United States in the late 1800s?
+   Candidate 1: What factors drove the quick industrialization of the United States in the late 1800s?
+     Rules: rapid→quick
+   Candidate 2: What factors drove the fast industrialization of the United States in the late 1800s?
+     Rules: rapid→fast
+   Attempts: 2; rejected: 0; stop: path_space_exhausted
+
+18. INPUT: What were the main causes of the Great Depression, and how did the New Deal try to address them?
+   OUTPUT: What were the principal causes of the Great Depression, and how did the New Deal attempt to address them?
+   Candidate 1: What were the principal causes of the Great Depression, and how did the New Deal attempt to address them?
+     Rules: main→principal; try→attempt
+   Candidate 2: What were the chief causes of the Great Depression, and how did the New Deal attempt to address them?
+     Rules: main→chief; try→attempt
+   Candidate 3: What were the primary causes of the Great Depression, and how did the New Deal attempt to address them?
+     Rules: main→primary; try→attempt
+   Candidate 4: What were the chief causes of the Great Depression, and how did the New Deal try to address them?
+     Rules: main→chief
+   Candidate 5: What were the main causes of the Great Depression, and how did the New Deal attempt to address them?
+     Rules: try→attempt
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+19. INPUT: How did the Supreme Court's 1954 decision in Brown v. Board of Education challenge segregation?
+   OUTPUT: How did the Supreme Court's 1954 decision in Brown v. Board of Education challenge segregation?
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+20. INPUT: What was the policy of containment, and how did it shape U.S. foreign policy during the Cold War?
+   OUTPUT: What was the policy of containment, and how did it shape U.S. foreign policy during the Cold War?
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+21. INPUT: How did the Black Death of the 14th century reshape European society and its economy?
+   OUTPUT: How did the Black Death of the 14th century reshape European society and its economy?
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+22. INPUT: What conditions allowed the Renaissance to flourish in Italian city-states such as Florence?
+   OUTPUT: What conditions permitted the Renaissance to flourish in Italian city-states such as Florence?
+   Candidate 1: What conditions permitted the Renaissance to flourish in Italian city-states such as Florence?
+     Rules: allowed→permitted
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+23. INPUT: How did the printing press help Martin Luther's ideas spread and fuel the Protestant Reformation?
+   OUTPUT: How did the printing press assistance Martin Luther's notions spread and fuel the Protestant Reformation?
+   Candidate 1: How did the printing press assistance Martin Luther's notions spread and fuel the Protestant Reformation?
+     Rules: help→assistance; ideas→notions
+   Candidate 2: How did the printing press help Martin Luther's notions spread and fuel the Protestant Reformation?
+     Rules: ideas→notions
+   Candidate 3: How did the printing press assistance Martin Luther's ideas spread and fuel the Protestant Reformation?
+     Rules: help→assistance
+   Attempts: 3; rejected: 0; stop: path_space_exhausted
+
+24. INPUT: How did thinkers of the Scientific Revolution, such as Galileo, challenge earlier views of the universe?
+   OUTPUT: How did thinkers of the Scientific Revolution, such as Galileo, challenge earlier views of the universe?
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+25. INPUT: What were the main causes of the French Revolution of 1789?
+   OUTPUT: What were the principal causes of the French Revolution of 1789?
+   Candidate 1: What were the principal causes of the French Revolution of 1789?
+     Rules: main→principal
+   Candidate 2: What were the chief causes of the French Revolution of 1789?
+     Rules: main→chief
+   Candidate 3: What were the primary causes of the French Revolution of 1789?
+     Rules: main→primary
+   Attempts: 3; rejected: 0; stop: path_space_exhausted
+
+26. INPUT: How did Napoleon Bonaparte rise to power, and what lasting changes did the Napoleonic Code bring?
+   OUTPUT: How did Napoleon Bonaparte increase to power, and the Napoleonic Code bring was done by what lasting alterations?
+   Candidate 1: How did Napoleon Bonaparte increase to power, and the Napoleonic Code bring was done by what lasting alterations?
+     Rules: rise→increase; passive voice; changes→alterations
+   Candidate 2: How did Napoleon Bonaparte increase to power, and the Napoleonic Code bring was done by what lasting changes?
+     Rules: rise→increase; passive voice
+   Candidate 3: How did Napoleon Bonaparte increase to power, and what lasting alterations did the Napoleonic Code bring?
+     Rules: rise→increase; changes→alterations
+   Candidate 4: How did Napoleon Bonaparte rise to power, and the Napoleonic Code bring was done by what lasting alterations?
+     Rules: passive voice; changes→alterations
+   Candidate 5: How did Napoleon Bonaparte rise to power, and the Napoleonic Code bring was done by what lasting changes?
+     Rules: passive voice
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+27. INPUT: Why did the Industrial Revolution begin in Great Britain rather than elsewhere in Europe?
+   OUTPUT: Why did the Industrial Revolution commence in Great Britain rather than elsewhere in Europe?
+   Candidate 1: Why did the Industrial Revolution commence in Great Britain rather than elsewhere in Europe?
+     Rules: begin→commence
+   Candidate 2: Why did the Industrial Revolution start in Great Britain rather than elsewhere in Europe?
+     Rules: begin→start
+   Attempts: 2; rejected: 0; stop: path_space_exhausted
+
+28. INPUT: How did the system of alliances among European powers turn a regional conflict into World War I?
+   OUTPUT: How did the system of alliances among European powers turn a regional conflict into World War I?
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+29. INPUT: How did the Treaty of Versailles help create the conditions that led to World War II?
+   OUTPUT: How did the Treaty of Versailles help generate the conditions which led to World War II?
+   Candidate 1: How did the Treaty of Versailles help generate the conditions which led to World War II?
+     Rules: create→generate; that → which
+   Candidate 2: How did the Treaty of Versailles help make the conditions which led to World War II?
+     Rules: create→make; that → which
+   Candidate 3: How did the Treaty of Versailles help make the conditions that led to World War II?
+     Rules: create→make
+   Candidate 4: How did the Treaty of Versailles help generate the conditions that led to World War II?
+     Rules: create→generate
+   Candidate 5: How did the Treaty of Versailles help create the conditions which led to World War II?
+     Rules: that → which
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+30. INPUT: Why did the Berlin Wall fall in 1989, and what did its collapse mean for the Soviet bloc?
+   OUTPUT: Why did the Berlin Wall fall in 1989, and what did its collapse mean for the Soviet bloc?
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+31. INPUT: In Shakespeare's Macbeth, how does ambition lead to the title character's downfall?
+   OUTPUT: In Shakespeare's Macbeth, how does ambition lead to the downfall of the title character?
+   Candidate 1: In Shakespeare's Macbeth, how does ambition lead to the downfall of the title character?
+     Rules: possessive → 'of' phrase
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+32. INPUT: What does the green light at the end of Daisy's dock symbolize in The Great Gatsby?
+   OUTPUT: What does the green light at the end of Daisy's dock symbolize in The Great Gatsby?
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+33. INPUT: How does Harper Lee use Scout's point of view as a child narrator to explore injustice in To Kill a Mockingbird?
+   OUTPUT: How does Harper Lee use Scout's point of view as a child narrator to explore injustice in To Kill a Mockingbird?
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+34. INPUT: What is dramatic irony, and how does Sophocles use it in Oedipus Rex?
+   OUTPUT: What is dramatic irony, and how does Sophocles employ it in Oedipus Rex?
+   Candidate 1: What is dramatic irony, and how does Sophocles employ it in Oedipus Rex?
+     Rules: use→employ
+   Candidate 2: What is dramatic irony, and how does Sophocles utilize it in Oedipus Rex?
+     Rules: use→utilize
+   Attempts: 2; rejected: 0; stop: path_space_exhausted
+
+35. INPUT: How does George Orwell's Animal Farm work as an allegory for the Russian Revolution and the rise of Stalin?
+   OUTPUT: How does George Orwell's Animal Farm work as an allegory for the Russian Revolution and Stalin's increase?
+   Candidate 1: How does George Orwell's Animal Farm work as an allegory for the Russian Revolution and Stalin's increase?
+     Rules: 'of' phrase → possessive; rise→increase
+   Candidate 2: How does George Orwell's Animal Farm work as an allegory for the Russian Revolution and Stalin's rise?
+     Rules: 'of' phrase → possessive
+   Candidate 3: How does George Orwell's Animal Farm work as an allegory for the Russian Revolution and the increase of Stalin?
+     Rules: rise→increase
+   Attempts: 3; rejected: 0; stop: path_space_exhausted
+
+36. INPUT: How did Renaissance painters use linear perspective to create the illusion of depth on a flat surface?
+   OUTPUT: How did Renaissance painters use linear perspective to generate the illusion of depth on a flat surface?
+   Candidate 1: How did Renaissance painters use linear perspective to generate the illusion of depth on a flat surface?
+     Rules: create→generate
+   Candidate 2: How did Renaissance painters use linear perspective to make the illusion of depth on a flat surface?
+     Rules: create→make
+   Attempts: 2; rejected: 0; stop: path_space_exhausted
+
+37. INPUT: How did Impressionist painters such as Claude Monet break with traditional academic painting?
+   OUTPUT: How did Impressionist painters such as Claude Monet break with traditional academic painting?
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+38. INPUT: How did writers of the Harlem Renaissance, such as Langston Hughes, express the African American experience?
+   OUTPUT: How did authors of the Harlem Renaissance, such as Langston Hughes, express the African American experience?
+   Candidate 1: How did authors of the Harlem Renaissance, such as Langston Hughes, express the African American experience?
+     Rules: writers→authors
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+39. INPUT: How did Beethoven's music bridge the Classical and Romantic periods?
+   OUTPUT: How did Beethoven's music bridge the Classical and Romantic periods?
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+40. INPUT: How does Arthur Miller use the Salem witch trials in The Crucible to comment on McCarthyism?
+   OUTPUT: How does Arthur Miller use the Salem witch trials in The Crucible to make a comment on McCarthyism?
+   Candidate 1: How does Arthur Miller use the Salem witch trials in The Crucible to make a comment on McCarthyism?
+     Rules: comment → make a comment
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+41. INPUT: Paint a self-portrait in the style of Vincent van Gogh, using short, visible brushstrokes and bold color.
+   OUTPUT: Paint a self-portrait in Vincent van Gogh's style, employing short, visible brushstrokes and bold color.
+   Candidate 1: Paint a self-portrait in Vincent van Gogh's style, employing short, visible brushstrokes and bold color.
+     Rules: 'of' phrase → possessive; use→employ
+   Candidate 2: Paint a self-portrait in Vincent van Gogh's style, utilizing short, visible brushstrokes and bold color.
+     Rules: 'of' phrase → possessive; use→utilize
+   Candidate 3: Paint a self-portrait in Vincent van Gogh's style, using short, visible brushstrokes and bold color.
+     Rules: 'of' phrase → possessive
+   Candidate 4: Paint a self-portrait in the style of Vincent van Gogh, utilizing short, visible brushstrokes and bold color.
+     Rules: use→utilize
+   Candidate 5: Paint a self-portrait in the style of Vincent van Gogh, employing short, visible brushstrokes and bold color.
+     Rules: use→employ
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+42. INPUT: Create a collage from magazine clippings and found paper that captures the mood of your favorite season.
+   OUTPUT: Generate a collage from magazine clippings and found paper which captures the mood of your favorite season.
+   Candidate 1: Generate a collage from magazine clippings and found paper which captures the mood of your favorite season.
+     Rules: create→generate; that → which
+   Candidate 2: Make a collage from magazine clippings and found paper which captures the mood of your favorite season.
+     Rules: create→make; that → which
+   Candidate 3: Make a collage from magazine clippings and found paper that captures the mood of your favorite season.
+     Rules: create→make
+   Candidate 4: Generate a collage from magazine clippings and found paper that captures the mood of your favorite season.
+     Rules: create→generate
+   Candidate 5: Create a collage from magazine clippings and found paper which captures the mood of your favorite season.
+     Rules: that → which
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+43. INPUT: Draw a street or hallway in one-point perspective, with every receding line meeting at a single vanishing point.
+   OUTPUT: Draw a street or hallway in one-point perspective, with every receding line meeting at a single vanishing point.
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+44. INPUT: Design a poster for a real or imagined event that combines hand lettering with an original illustration.
+   OUTPUT: Design a poster for a real or imagined event which combines hand lettering with an original illustration.
+   Candidate 1: Design a poster for a real or imagined event which combines hand lettering with an original illustration.
+     Rules: that → which
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+45. INPUT: Sculpt a small animal from clay, paying close attention to its texture and proportions.
+   OUTPUT: Sculpt a small animal from clay, paying close attention to its texture and proportions.
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+46. INPUT: Paint the same still life three times: once in warm colors, once in cool colors and once in shades of gray.
+   OUTPUT: Three times, paint the same still life: once in warm colors, once in cool colors and once in shades of gray.
+   Candidate 1: Three times, paint the same still life: once in warm colors, once in cool colors and once in shades of gray.
+     Rules: moved 'three times' to front
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+47. INPUT: Make a series of contour drawings of your own hand in different poses without lifting your pencil from the paper.
+   OUTPUT: Make a series of contour drawings of your own hand in different poses without lifting your pencil from the paper.
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+48. INPUT: Photograph geometric shapes you find around your neighborhood and arrange the best images into a single composition.
+   OUTPUT: Photograph geometric shapes which you find around your neighborhood and organize the best pictures into a single composition.
+   Candidate 1: Photograph geometric shapes which you find around your neighborhood and organize the best pictures into a single composition.
+     Rules: added relative pronoun; relative pronoun 'which'; arrange→organize; images→pictures
+   Candidate 2: Photograph geometric shapes which you find around your neighborhood and arrange the best pictures into a single composition.
+     Rules: added relative pronoun; relative pronoun 'which'; images→pictures
+   Candidate 3: Photograph geometric shapes which you find around your neighborhood and organize the best images into a single composition.
+     Rules: added relative pronoun; relative pronoun 'which'; arrange→organize
+   Candidate 4: Photograph geometric shapes that you find around your neighborhood and organize the best pictures into a single composition.
+     Rules: added relative pronoun; arrange→organize; images→pictures
+   Candidate 5: Photograph geometric shapes that you find around your neighborhood and arrange the best pictures into a single composition.
+     Rules: added relative pronoun; images→pictures
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+49. INPUT: Build a mask inspired by an artistic tradition from a culture you have studied this year.
+   OUTPUT: Construct a mask which is inspired by an artistic tradition from a culture which you have studied this year.
+   Candidate 1: Construct a mask which is inspired by an artistic tradition from a culture which you have studied this year.
+     Rules: build→construct; participle → relative clause; relative pronoun 'which'; added relative pronoun; relative pronoun 'which'
+   Candidate 2: Construct a mask that is inspired by an artistic tradition from a culture which you have studied this year.
+     Rules: build→construct; participle → relative clause; added relative pronoun; relative pronoun 'which'
+   Candidate 3: Construct a mask which is inspired by an artistic tradition from a culture that you have studied this year.
+     Rules: build→construct; participle → relative clause; relative pronoun 'which'; added relative pronoun
+   Candidate 4: Build a mask which is inspired by an artistic tradition from a culture which you have studied this year.
+     Rules: participle → relative clause; relative pronoun 'which'; added relative pronoun; relative pronoun 'which'
+   Candidate 5: Build a mask that is inspired by an artistic tradition from a culture which you have studied this year.
+     Rules: participle → relative clause; added relative pronoun; relative pronoun 'which'
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+50. INPUT: Illustrate a key scene from a novel you read this year as a four-panel comic strip.
+   OUTPUT: Show a key scene from a novel which you read this year as a four-panel comic strip.
+   Candidate 1: Show a key scene from a novel which you read this year as a four-panel comic strip.
+     Rules: illustrate→show; added relative pronoun; relative pronoun 'which'
+   Candidate 2: Illustrate a key scene from a novel which you read this year as a four-panel comic strip.
+     Rules: added relative pronoun; relative pronoun 'which'
+   Candidate 3: Show a key scene from a novel that you read this year as a four-panel comic strip.
+     Rules: illustrate→show; added relative pronoun
+   Candidate 4: Illustrate a key scene from a novel that you read this year as a four-panel comic strip.
+     Rules: added relative pronoun
+   Candidate 5: Show a key scene from a novel you read this year as a four-panel comic strip.
+     Rules: illustrate→show
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+51. INPUT: Keep a two-week weather journal recording the temperature, wind and cloud types you observe each day.
+   OUTPUT: Keep a two-week weather journal recording the temperature, wind and cloud types which you observe each day.
+   Candidate 1: Keep a two-week weather journal recording the temperature, wind and cloud types which you observe each day.
+     Rules: added relative pronoun; relative pronoun 'which'
+   Candidate 2: Keep a two-week weather journal recording the temperature, wind and cloud types that you observe each day.
+     Rules: added relative pronoun
+   Attempts: 2; rejected: 0; stop: path_space_exhausted
+
+52. INPUT: Choose one tree near your home and sketch its shape, leaves and bark, noting any signs of animal life.
+   OUTPUT: Select one tree near your home and sketch its shape, leaves and bark, noting any signs of animal life.
+   Candidate 1: Select one tree near your home and sketch its shape, leaves and bark, noting any signs of animal life.
+     Rules: choose→select
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+53. INPUT: Mark off one square meter of ground outdoors and catalog every plant, insect and other organism you find inside it.
+   OUTPUT: Mark off one square meter of ground outdoors and catalog every plant, insect and other organism which you find inside it.
+   Candidate 1: Mark off one square meter of ground outdoors and catalog every plant, insect and other organism which you find inside it.
+     Rules: added relative pronoun; relative pronoun 'which'
+   Candidate 2: Mark off one square meter of ground outdoors and catalog every plant, insect and other organism that you find inside it.
+     Rules: added relative pronoun
+   Attempts: 2; rejected: 0; stop: path_space_exhausted
+
+54. INPUT: Watch birds at a feeder or in a park for 30 minutes on three different days, recording the species you see and how they behave.
+   OUTPUT: On three different days, watch birds at a feeder or in a park for 30 minutes, recording the species which you see and how they behave.
+   Candidate 1: On three different days, watch birds at a feeder or in a park for 30 minutes, recording the species which you see and how they behave.
+     Rules: moved 'on three different days' to front; added relative pronoun; relative pronoun 'which'
+   Candidate 2: On three different days, watch birds at a feeder or in a park for 30 minutes, recording the species that you see and how they behave.
+     Rules: moved 'on three different days' to front; added relative pronoun
+   Candidate 3: Watch birds at a feeder or in a park for 30 minutes on three different days, recording the species which you see and how they behave.
+     Rules: added relative pronoun; relative pronoun 'which'
+   Candidate 4: On three different days, watch birds at a feeder or in a park for 30 minutes, recording the species you see and how they behave.
+     Rules: moved 'on three different days' to front
+   Candidate 5: Watch birds at a feeder or in a park for 30 minutes on three different days, recording the species that you see and how they behave.
+     Rules: added relative pronoun
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+55. INPUT: Collect leaves from ten different kinds of trees and identify each species using a field guide.
+   OUTPUT: Gather leaves from ten different kinds of trees and identify each species which is employing a field guide.
+   Candidate 1: Gather leaves from ten different kinds of trees and identify each species which is employing a field guide.
+     Rules: collect→gather; participle → relative clause; relative pronoun 'which'; use→employ
+   Candidate 2: Gather leaves from ten different kinds of trees and identify each species which is utilizing a field guide.
+     Rules: collect→gather; participle → relative clause; relative pronoun 'which'; use→utilize
+   Candidate 3: Gather leaves from ten different kinds of trees and identify each species which is using a field guide.
+     Rules: collect→gather; participle → relative clause; relative pronoun 'which'
+   Candidate 4: Gather leaves from ten different kinds of trees and identify each species that is employing a field guide.
+     Rules: collect→gather; participle → relative clause; use→employ
+   Candidate 5: Collect leaves from ten different kinds of trees and identify each species which is utilizing a field guide.
+     Rules: participle → relative clause; relative pronoun 'which'; use→utilize
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+56. INPUT: Track the Moon every night for a month, drawing its shape and noting when and where in the sky you saw it.
+   OUTPUT: For a month, track the Moon every night, drawing its shape and noting when and where in the sky you saw it.
+   Candidate 1: For a month, track the Moon every night, drawing its shape and noting when and where in the sky you saw it.
+     Rules: moved 'for a month' to front
+   Candidate 2: Every night, track the Moon for a month, drawing its shape and noting when and where in the sky you saw it.
+     Rules: moved 'every night' to front
+   Attempts: 2; rejected: 0; stop: path_space_exhausted
+
+57. INPUT: Plant bean seeds in two pots, one in sunlight and one in shade, and measure their growth every few days for three weeks.
+   OUTPUT: Plant bean seeds in two pots, one in sunlight and one in shade, and measure their expansion every few days for three weeks.
+   Candidate 1: Plant bean seeds in two pots, one in sunlight and one in shade, and measure their expansion every few days for three weeks.
+     Rules: growth→expansion
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+58. INPUT: Visit a pond, creek or tide pool and record the living things you find at the water's edge.
+   OUTPUT: Pay a visit to a pond, creek or tide pool and record the residing things which you find at the edge of the water.
+   Candidate 1: Pay a visit to a pond, creek or tide pool and record the residing things which you find at the edge of the water.
+     Rules: visit → pay a visit; living→residing; added relative pronoun; relative pronoun 'which'; possessive → 'of' phrase
+   Candidate 2: Pay a visit to a pond, creek or tide pool and record the living things which you find at the edge of the water.
+     Rules: visit → pay a visit; added relative pronoun; relative pronoun 'which'; possessive → 'of' phrase
+   Candidate 3: Visit a pond, creek or tide pool and record the residing things which you find at the edge of the water.
+     Rules: living→residing; added relative pronoun; relative pronoun 'which'; possessive → 'of' phrase
+   Candidate 4: Pay a visit to a pond, creek or tide pool and record the residing things which you find at the water's edge.
+     Rules: visit → pay a visit; living→residing; added relative pronoun; relative pronoun 'which'
+   Candidate 5: Pay a visit to a pond, creek or tide pool and record the residing things that you find at the edge of the water.
+     Rules: visit → pay a visit; living→residing; added relative pronoun; possessive → 'of' phrase
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+59. INPUT: Examine a rotting log and record the fungi, insects and other organisms living on it and underneath it.
+   OUTPUT: Carry out an examination of a rotting log and record the fungi, insects and other organisms which are residing on it and underneath it.
+   Candidate 1: Carry out an examination of a rotting log and record the fungi, insects and other organisms which are residing on it and underneath it.
+     Rules: examine → conduct an examination; participle → relative clause; relative pronoun 'which'; live→reside
+   Candidate 2: Study a rotting log and record the fungi, insects and other organisms which are residing on it and underneath it.
+     Rules: examine→study; participle → relative clause; relative pronoun 'which'; live→reside
+   Candidate 3: Inspect a rotting log and record the fungi, insects and other organisms which are residing on it and underneath it.
+     Rules: examine→inspect; participle → relative clause; relative pronoun 'which'; live→reside
+   Candidate 4: Conduct an examination of a rotting log and record the fungi, insects and other organisms which are residing on it and underneath it.
+     Rules: examine → conduct an examination; participle → relative clause; relative pronoun 'which'; live→reside
+   Candidate 5: Carry out an examination of a rotting log and record the fungi, insects and other organisms that are residing on it and underneath it.
+     Rules: examine → conduct an examination; participle → relative clause; live→reside
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+60. INPUT: Gather soil from a garden, a lawn and a wooded area and compare their color, texture and the creatures living in each.
+   OUTPUT: Collect soil from a garden, a lawn and a wooded area and compare their color, texture and the creatures which are residing in each.
+   Candidate 1: Collect soil from a garden, a lawn and a wooded area and compare their color, texture and the creatures which are residing in each.
+     Rules: gather→collect; participle → relative clause; relative pronoun 'which'; live→reside
+   Candidate 2: Collect soil from a garden, a lawn and a wooded area and compare their color, texture and the creatures that are residing in each.
+     Rules: gather→collect; participle → relative clause; live→reside
+   Candidate 3: Collect soil from a garden, a lawn and a wooded area and compare their color, texture and the creatures which are living in each.
+     Rules: gather→collect; participle → relative clause; relative pronoun 'which'
+   Candidate 4: Gather soil from a garden, a lawn and a wooded area and compare their color, texture and the creatures which are residing in each.
+     Rules: participle → relative clause; relative pronoun 'which'; live→reside
+   Candidate 5: Gather soil from a garden, a lawn and a wooded area and compare their color, texture and the creatures that are residing in each.
+     Rules: participle → relative clause; live→reside
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached

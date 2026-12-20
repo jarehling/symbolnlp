@@ -1,0 +1,26 @@
+{
+  "input": "data/prompts_h.txt",
+  "counts": {
+    "V4_attempts": 1563,
+    "V4_successful_attempts": 143,
+    "V4_lines_with_output": 37,
+    "V4_unsupported": 334,
+    "V4_ok": 143,
+    "V5_attempts": 240,
+    "V5_successful_attempts": 0,
+    "V5_lines_with_output": 0,
+    "V5_unsupported": 240,
+    "lines": 40,
+    "V4_ambiguous": 1086
+  },
+  "selection": "No source-sense guessing; OS randomness among eligible related lemmas.",
+  "scope": "V4 dictionary relation only, contextual fit unverified; V5 bounded parser.",
+  "V5_defaults": {
+    "negation": "toggle",
+    "number": "plural agent",
+    "voice": "passive",
+    "tense": "past",
+    "person": "we agent",
+    "order": "swap_roles"
+  }
+}

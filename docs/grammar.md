@@ -1,4 +1,6 @@
-# symbolnlp
+# Legacy controlled grammar reference
+
+For the newer 10,000-verb resource, real OEWN IDs, and parser fallback, see [verbs](verbs.md).
 
 A dependency-free, non-LLM Python prototype for converting short controlled-English
 passages into propositions and realizing those propositions as text.
@@ -254,7 +256,7 @@ All these senses remain local placeholders until lexical-resource integration.
 
 The target shared sense inventory for common vocabulary is **Open English WordNet**
 (https://en-word.net/; source: https://github.com/globalwordnet/english-wordnet).
-Integration is pending: current IDs such as `chase.v.01` remain local placeholders,
+The verb resource is now integrated separately; existing curated IDs such as `chase.v.01` remain local placeholders,
 not verified resource identifiers. A migration must pin a resource release, store
 its actual synset/sense IDs, and apply the same inventory to nouns and verbs
 (and other supported parts of speech), retaining lemmas as readable labels.

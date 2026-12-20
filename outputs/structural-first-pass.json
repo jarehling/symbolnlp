@@ -1,0 +1,208 @@
+[
+  {
+    "input": "The weather in Chicago is unusually warm.",
+    "text": "The weather in Chicago is unusually warm.",
+    "report": {
+      "engine": "source_preserving_symbolic_v1",
+      "segments": [
+        {
+          "span": [
+            0,
+            41
+          ],
+          "status": "unchanged",
+          "reason": "outside_current_grammar",
+          "analysis_count": 0,
+          "syntax": [],
+          "semantic_analyses": [],
+          "candidates": [],
+          "selected_rules": [],
+          "rejected": []
+        }
+      ],
+      "rewritten_segments": 0,
+      "meaning_assessment": "rule_conditions_and_modeled_event_features_only",
+      "limitations": [
+        "No general contextual word-sense disambiguation.",
+        "Voice can change discourse focus.",
+        "Grammar excludes embedded clauses, arbitrary attachments, quantifier scope, and most vocabulary.",
+        "Unsupported or ambiguous spans are preserved verbatim; no numeric semantic-confidence score."
+      ]
+    }
+  },
+  {
+    "input": "Tape will cover the sharp metal edges.",
+    "text": "The sharp metal edges will be covered by tape.",
+    "report": {
+      "engine": "source_preserving_symbolic_v1",
+      "segments": [
+        {
+          "span": [
+            0,
+            38
+          ],
+          "status": "rewritten",
+          "reason": null,
+          "analysis_count": 1,
+          "syntax": [
+            {
+              "voice": "active",
+              "verb_span": [
+                5,
+                16
+              ],
+              "phrases": {
+                "agent": {
+                  "span": [
+                    0,
+                    4
+                  ],
+                  "surface": "Tape",
+                  "number": "singular",
+                  "person": 3
+                },
+                "patient": {
+                  "span": [
+                    16,
+                    37
+                  ],
+                  "surface": "the sharp metal edges",
+                  "number": "plural",
+                  "person": 3
+                },
+                "recipient": null
+              }
+            }
+          ],
+          "semantic_analyses": [
+            {
+              "predicate": "cover",
+              "agent": "tape",
+              "patient": "the sharp metal edges",
+              "recipient": null,
+              "tense": "future",
+              "perfect": false,
+              "progressive": false,
+              "negated": false,
+              "modal": "will"
+            }
+          ],
+          "candidates": [
+            {
+              "text": "The sharp metal edges will be covered by tape.",
+              "rules": [
+                "voice"
+              ],
+              "verification": "event_features_equal_after_reanalysis"
+            }
+          ],
+          "selected_rules": [
+            "voice"
+          ],
+          "rejected": []
+        }
+      ],
+      "rewritten_segments": 1,
+      "meaning_assessment": "rule_conditions_and_modeled_event_features_only",
+      "limitations": [
+        "No general contextual word-sense disambiguation.",
+        "Voice can change discourse focus.",
+        "Grammar excludes embedded clauses, arbitrary attachments, quantifier scope, and most vocabulary.",
+        "Unsupported or ambiguous spans are preserved verbatim; no numeric semantic-confidence score."
+      ]
+    }
+  },
+  {
+    "input": "We will take both cars so more people can come.",
+    "text": "We will take both cars so more people can come.",
+    "report": {
+      "engine": "source_preserving_symbolic_v1",
+      "segments": [
+        {
+          "span": [
+            0,
+            47
+          ],
+          "status": "unchanged",
+          "reason": "outside_current_grammar",
+          "analysis_count": 0,
+          "syntax": [],
+          "semantic_analyses": [],
+          "candidates": [],
+          "selected_rules": [],
+          "rejected": []
+        }
+      ],
+      "rewritten_segments": 0,
+      "meaning_assessment": "rule_conditions_and_modeled_event_features_only",
+      "limitations": [
+        "No general contextual word-sense disambiguation.",
+        "Voice can change discourse focus.",
+        "Grammar excludes embedded clauses, arbitrary attachments, quantifier scope, and most vocabulary.",
+        "Unsupported or ambiguous spans are preserved verbatim; no numeric semantic-confidence score."
+      ]
+    }
+  },
+  {
+    "input": "The order was placed too late for delivery to arrive on Sunday.",
+    "text": "The order was placed too late for delivery to arrive on Sunday.",
+    "report": {
+      "engine": "source_preserving_symbolic_v1",
+      "segments": [
+        {
+          "span": [
+            0,
+            63
+          ],
+          "status": "unchanged",
+          "reason": "outside_current_grammar",
+          "analysis_count": 0,
+          "syntax": [],
+          "semantic_analyses": [],
+          "candidates": [],
+          "selected_rules": [],
+          "rejected": []
+        }
+      ],
+      "rewritten_segments": 0,
+      "meaning_assessment": "rule_conditions_and_modeled_event_features_only",
+      "limitations": [
+        "No general contextual word-sense disambiguation.",
+        "Voice can change discourse focus.",
+        "Grammar excludes embedded clauses, arbitrary attachments, quantifier scope, and most vocabulary.",
+        "Unsupported or ambiguous spans are preserved verbatim; no numeric semantic-confidence score."
+      ]
+    }
+  },
+  {
+    "input": "Kids love to ride roller coasters.",
+    "text": "Kids love to ride roller coasters.",
+    "report": {
+      "engine": "source_preserving_symbolic_v1",
+      "segments": [
+        {
+          "span": [
+            0,
+            34
+          ],
+          "status": "unchanged",
+          "reason": "outside_current_grammar",
+          "analysis_count": 0,
+          "syntax": [],
+          "semantic_analyses": [],
+          "candidates": [],
+          "selected_rules": [],
+          "rejected": []
+        }
+      ],
+      "rewritten_segments": 0,
+      "meaning_assessment": "rule_conditions_and_modeled_event_features_only",
+      "limitations": [
+        "No general contextual word-sense disambiguation.",
+        "Voice can change discourse focus.",
+        "Grammar excludes embedded clauses, arbitrary attachments, quantifier scope, and most vocabulary.",
+        "Unsupported or ambiguous spans are preserved verbatim; no numeric semantic-confidence score."
+      ]
+    }
+  }
+]

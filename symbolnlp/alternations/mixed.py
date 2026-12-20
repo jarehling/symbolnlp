@@ -12,7 +12,9 @@ from .catalog import RULES
 from .engine import RewriteContext, rewrite_catalog
 
 
-def rewrite_mixed(text, *, base_report, candidates, seed, context=None, verifier=None):
+def rewrite_mixed(text, *, base_report, candidates, seed, context=None, verifier=None, lexical_audit=None):
+    from ..rewording.lexical_checks import LexicalAudit
+    lexical_audit = lexical_audit or LexicalAudit()
     from ..core import parse, split_sentences
     from ..rewording.backend import SymbolicBackend
     from ..rewording.semantics import compare_meaning
@@ -65,7 +67,7 @@ def rewrite_mixed(text, *, base_report, candidates, seed, context=None, verifier
             result = rewrite_catalog(unit, base_report=base_report, candidates=candidates,
                                      seed=None if seed is None else rng.getrandbits(128),
                                      context=context, verifier=verifier,
-                                     spelling_style=document_spelling if index in spelling_units else None)
+                                     spelling_style=document_spelling if index in spelling_units else None, lexical_audit=lexical_audit)
             if result is None:
                 raise ValueError('Catalog unit no longer decodes')
             _, output, report = result
@@ -80,7 +82,7 @@ def rewrite_mixed(text, *, base_report, candidates, seed, context=None, verifier
                         for axis in report['variability']['parameters']
                         if axis.get('transformation_id') != 45 or index == spelling_units[0])
         else:
-            space = SymbolicBackend().analyze(unit)
+            space = SymbolicBackend(lexical_audit=lexical_audit).analyze(unit)
             selected = rng.choice(space.variants)
             output = selected.text
             fidelity = compare_meaning(parse(unit).propositions[0], parse(output).propositions[0])
@@ -109,6 +111,7 @@ def rewrite_mixed(text, *, base_report, candidates, seed, context=None, verifier
                     record['status'] = row['status']
     report = dict(base_report)
     report['backend'] = 'mixed_bounded_grammar_v1'
+    report['lexical_substitution'] = lexical_audit.report()
     report['canonicalization'] = {'operations_applied': ['nfkc_line_endings_outer_whitespace'],
                                   'scope': 'Internal line structure preserved; semantic units retain order.'}
     report['selection'] = {**report['selection'], 'method': 'independent_uniform_semantic_unit_sampling',

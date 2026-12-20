@@ -44,7 +44,9 @@ def _frame(rule, slots):
     return result
 
 
-def rewrite_catalog(text, *, base_report, candidates, seed, context=None, verifier=None, spelling_style=None):
+def rewrite_catalog(text, *, base_report, candidates, seed, context=None, verifier=None, spelling_style=None, lexical_audit=None):
+    from ..rewording.lexical_checks import LexicalAudit, LEXICAL_METHODS
+    lexical_audit = lexical_audit or LexicalAudit()
     context = context or RewriteContext()
     # Preserve line structure so list/prose rules can decode original lists.
     source = unicodedata.normalize('NFKC', text).replace('\r\n', '\n').replace('\r', '\n').strip()
@@ -89,6 +91,10 @@ def rewrite_catalog(text, *, base_report, candidates, seed, context=None, verifi
                         continue
                 if candidate == current:
                     continue
+                if rule.id in LEXICAL_METHODS and not lexical_audit.verify(
+                    current, candidate, sense=f'local:catalog.{rule.id}.family.{slots["_family"]}'):
+                    rejected += 1
+                    continue
                 edges.append((current, candidate, rule.id))
                 if candidate not in paths:
                     if len(paths) >= 4096:
@@ -99,7 +105,7 @@ def rewrite_catalog(text, *, base_report, candidates, seed, context=None, verifi
         # allowing a newly registered rule to reduce an already supported space.
         from ..rewording.backend import SymbolicBackend
         try:
-            space = SymbolicBackend().analyze(current)
+            space = SymbolicBackend(lexical_audit=lexical_audit).analyze(current)
         except ValueError:
             space = None
         if space is not None:
@@ -168,6 +174,7 @@ def rewrite_catalog(text, *, base_report, candidates, seed, context=None, verifi
     active = [row for row in statuses if row['accepted_edges']]
     report = dict(base_report)
     report['backend'] = 'bounded_alternation_grammar_v1'
+    report['lexical_substitution'] = lexical_audit.report()
     report['canonicalization'] = {
         'operations_applied': ['nfkc_line_endings_outer_whitespace'],
         'scope': 'Preserves internal line structure for lists and discourse rules.',

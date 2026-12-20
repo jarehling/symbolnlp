@@ -16,6 +16,10 @@ random generator. Python's SystemRandom alone does not enforce host isolation.
 
 ## Modules
 
+- `rewording/pragmatics.py`: seven separately licensed pragmatic envelope classes,
+  asymmetric insertion/deletion, ordered sentence composition.
+- `rewording/lexical_checks.py`: source-first local/external WSD, collocation, and
+  entailment gates shared by core and catalog realizers.
 - `rewording/artifacts.py`: pre-normalization surface findings, including on
   unsupported input; bounded positions and explicit heuristic limitations.
 - `rewording/canonical.py`: conservative normalization and change audit.
@@ -33,6 +37,8 @@ random generator. Python's SystemRandom alone does not enforce host isolation.
 - `alternations/engine.py`: deduplicated derivation graphs and replay verification.
 - `alternations/mixed.py`: ordered composition of grammar/core units, with shared
   document spelling.
+- `verb_lexicon.py`: 10,000-entry sourced verb resource, inflection, 39 frame
+  types, ambiguity-aware decoding and the bridge to external propositions.
 - `core.py`: controlled grammar, shared statement/question segmentation, and
   semantic records including Question and QueryContext.
 - `questions.py`: interrogative syntax, explicit query-variable binding,
@@ -79,8 +85,9 @@ markdown AST normalization, code-specific rewriting, arbitrary Unicode
 confusables, commutative claim reordering, compression/expansion, and integrated
 watermark detectors. The existing non-LLM requirement remains in force. Adding
 an NLI model should be optional, explicitly configured, and independently tested.
-External lexical resources (WordNet and supplementary Wiktionary data) remain a
-separate migration; no IDs have been falsely relabeled as verified resource IDs.
+The 10,000-entry OEWN 2025 verb resource is now bundled, with real lexical sense
+IDs, source frames, inflections and provenance. Legacy curated IDs remain local;
+full Wiktionary integration and general contextual WSD remain separate work.
 
 ## Evaluation requirements for a stronger claim
 
