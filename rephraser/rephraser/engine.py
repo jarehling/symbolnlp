@@ -144,7 +144,7 @@ class Paraphraser:
 
     def __init__(self, style: str = "balanced", model: str = "en_core_web_sm",
                  lexicon: Optional[Lexicon] = None, extra_lexicon: Optional[str] = None,
-                 disabled: Iterable[str] = (), synonyms: bool = True, information_requests: bool = False):
+                 disabled: Iterable[str] = (), synonyms: bool = True, information_requests: bool = False, assumptions: Iterable[str] = ()):
         self.nlp = load_nlp(model)
         self.lexicon = lexicon or Lexicon.default()
         if extra_lexicon:
@@ -153,6 +153,11 @@ class Paraphraser:
         self.config.disabled = frozenset(disabled)
         self.config.synonyms = synonyms
         self.config.information_requests = information_requests
+        from .remaining import LICENSES
+        if isinstance(assumptions,str):raise ValueError('assumptions must be an iterable of named licenses, not a string')
+        self.config.assumptions=frozenset(assumptions)
+        unknown=self.config.assumptions-set(LICENSES.values())-{'narrative_viewpoint'}
+        if unknown:raise ValueError('Unknown rewrite assumptions: '+', '.join(sorted(unknown)))
 
     def analyze(self, text: str) -> Result:
         doc = self.nlp(text)

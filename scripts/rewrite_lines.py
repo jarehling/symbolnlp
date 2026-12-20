@@ -22,6 +22,7 @@ def main():
     parser.add_argument('--max-attempts',type=int,default=100)
     parser.add_argument('--no-synonyms',action='store_true')
     parser.add_argument('--information-requests',action='store_true')
+    parser.add_argument('--assume',action='append',default=[])
     parser.add_argument('--orthography',action='store_true',help='Local engine only')
     args=parser.parse_args()
     if args.orthography and args.engine!='local':parser.error('--orthography requires --engine local')
@@ -32,7 +33,7 @@ def main():
         try:
             if args.engine=='rephraser':
                 result=rephrase(text,seed=args.seed,style=args.style,model=args.model,
-                                candidates=args.candidates,pool=args.pool,synonyms=not args.no_synonyms,selection=args.selection,max_attempts=args.max_attempts,information_requests=args.information_requests)
+                                candidates=args.candidates,pool=args.pool,synonyms=not args.no_synonyms,selection=args.selection,max_attempts=args.max_attempts,information_requests=args.information_requests,assumptions=args.assume)
             else:
                 result=local_rewrite(text,seed=args.seed,orthography=args.orthography)
             record={'line':line,'input':text,**result.to_dict()}
@@ -73,7 +74,7 @@ def main():
              'configuration':{'seed':args.seed,'style':args.style,'model':args.model,'pool':args.pool,
                               'candidates':args.candidates,'synonyms':not args.no_synonyms,
                               'selection':args.selection,'max_attempts':args.max_attempts,
-                              'information_requests':args.information_requests},
+                              'information_requests':args.information_requests,'assumptions':args.assume},
              'quality':'Coverage only; no independent meaning-preservation assessment.'}
     if args.engine=='rephraser':
         operation_counts=[len(r['report']['candidates'][0]['operations']) for r in changed if r['report'].get('candidates')]

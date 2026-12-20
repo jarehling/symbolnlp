@@ -1,0 +1,665 @@
+1. INPUT: What role does chlorophyll play in photosynthesis, and why do most plants look green?
+   OUTPUT: What is the role of chlorophyll in photosynthesis, and why do most plants appear green?
+   Candidate 1: What is the role of chlorophyll in photosynthesis, and why do most plants appear green?
+     Rules: addition:role_question; addition:appearance_predicate
+   Candidate 2: What is the role of chlorophyll in photosynthesis, and why do most plants look green?
+     Rules: addition:role_question
+   Candidate 3: What role does chlorophyll play in photosynthesis, and why do most plants appear green?
+     Rules: addition:appearance_predicate
+   Candidate 4: What role does chlorophyll play in photosynthesis? Why do most plants look green?
+     Rules: addition:question_splitting
+   Attempts: 4; rejected: 0; stop: path_space_exhausted
+
+2. INPUT: How does natural selection change the traits of a population over many generations?
+   OUTPUT: In what way does natural selection modify the traits of a population over numerous generations?
+   Candidate 1: In what way does natural selection modify the traits of a population over numerous generations?
+     Rules: addition:manner_question; change→modify; many→numerous
+   Candidate 2: In what way does natural selection alter the traits of a population over numerous generations?
+     Rules: addition:manner_question; change→alter; many→numerous
+   Candidate 3: How does natural selection alter the traits of a population over numerous generations?
+     Rules: change→alter; many→numerous
+   Candidate 4: In what way does natural selection alter the traits of a population over many generations?
+     Rules: addition:manner_question; change→alter
+   Candidate 5: How does natural selection modify the traits of a population over numerous generations?
+     Rules: change→modify; many→numerous
+   Attempts: 6; rejected: 0; stop: requested_candidates_reached
+
+3. INPUT: Why does ice float on liquid water when most substances are denser as solids than as liquids?
+   OUTPUT: For what reason does ice float on liquid water when most substances have greater density in solid form than in liquid form?
+   Candidate 1: For what reason does ice float on liquid water when most substances have greater density in solid form than in liquid form?
+     Rules: addition:reason_question; addition:density_property; addition:physical_state; addition:physical_state
+   Candidate 2: For what reason does ice float on liquid water when most substances are more dense in solid form than in liquid form?
+     Rules: addition:reason_question; addition:density_comparative; addition:physical_state; addition:physical_state
+   Candidate 3: Why does ice float on liquid water when most substances are more dense in solid form than in liquid form?
+     Rules: addition:density_comparative; addition:physical_state; addition:physical_state
+   Candidate 4: For what reason does ice float on liquid water when most substances are denser in solid form than in liquid form?
+     Rules: addition:reason_question; addition:physical_state; addition:physical_state
+   Candidate 5: For what reason does ice float on liquid water when most substances are more dense in solid form than as liquids?
+     Rules: addition:reason_question; addition:density_comparative; addition:physical_state
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+4. INPUT: What is the difference between an ionic bond and a covalent bond?
+   OUTPUT: What difference is there between a covalent bond and an ionic bond?
+   Candidate 1: What difference is there between a covalent bond and an ionic bond?
+     Rules: addition:existential_difference; addition:comparison_order
+   Candidate 2: What difference is there between an ionic bond and a covalent bond?
+     Rules: addition:existential_difference
+   Candidate 3: What is the difference between a covalent bond and an ionic bond?
+     Rules: addition:comparison_order
+   Candidate 4: How do an ionic bond and a covalent bond differ?
+     Rules: addition:difference_question
+   Candidate 5: What distinguishes an ionic bond from a covalent bond?
+     Rules: addition:distinguishing_question
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+5. INPUT: According to Newton's third law, what happens when a swimmer pushes off the wall of a pool?
+   OUTPUT: According to the third law of Newton, what occurs when a swimmer pushes off the wall of a pool?
+   Candidate 1: According to the third law of Newton, what occurs when a swimmer pushes off the wall of a pool?
+     Rules: possessive → 'of' phrase; happens→occurs
+   Candidate 2: According to Newton's third law, what occurs when a swimmer pushes off the wall of a pool?
+     Rules: happens→occurs
+   Candidate 3: According to the third law of Newton, what happens when a swimmer pushes off the wall of a pool?
+     Rules: possessive → 'of' phrase
+   Attempts: 3; rejected: 0; stop: path_space_exhausted
+
+6. INPUT: What causes Earth's seasons, and why aren't they caused by Earth's changing distance from the Sun?
+   OUTPUT: What results in the seasons of Earth, and why aren't they led to by Earth's changing distance from the Sun?
+   Candidate 1: What results in the seasons of Earth, and why aren't they led to by Earth's changing distance from the Sun?
+     Rules: causes→results in; possessive → 'of' phrase; caused→led to
+   Candidate 2: What results in the seasons of Earth, and why aren't they resulted in by Earth's changing distance from the Sun?
+     Rules: causes→results in; possessive → 'of' phrase; caused→resulted in
+   Candidate 3: What leads to the seasons of Earth, and why aren't they led to by Earth's changing distance from the Sun?
+     Rules: causes→leads to; possessive → 'of' phrase; caused→led to
+   Candidate 4: What leads to the seasons of Earth, and why aren't they resulted in by Earth's changing distance from the Sun?
+     Rules: causes→leads to; possessive → 'of' phrase; caused→resulted in
+   Candidate 5: What brings about the seasons of Earth, and why aren't they brought about by Earth's changing distance from the Sun?
+     Rules: causes→brings about; possessive → 'of' phrase; caused→brought about
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+7. INPUT: What happens to an atom's atomic number and mass number when it undergoes alpha decay?
+   OUTPUT: What happens to the atomic number and mass number of an atom when it undergoes alpha decay?
+   Candidate 1: What happens to the atomic number and mass number of an atom when it undergoes alpha decay?
+     Rules: addition:shared_possessive
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+8. INPUT: How does the sequence of bases in DNA determine which proteins a cell makes?
+   OUTPUT: In what way does the sequence of bases in DNA determine which proteins a cell makes?
+   Candidate 1: In what way does the sequence of bases in DNA determine which proteins a cell makes?
+     Rules: addition:manner_question
+   Candidate 2: How does the sequence of bases in DNA determine that proteins a cell makes?
+     Rules: which → that
+   Attempts: 2; rejected: 0; stop: path_space_exhausted
+
+9. INPUT: Why do earthquakes and volcanoes happen most often along the boundaries of tectonic plates?
+   OUTPUT: For what reason do earthquakes and volcanoes occur most frequently along the boundaries of tectonic plates?
+   Candidate 1: For what reason do earthquakes and volcanoes occur most frequently along the boundaries of tectonic plates?
+     Rules: addition:reason_question; happen→occur; often→frequently
+   Candidate 2: For what reason do earthquakes and volcanoes happen most frequently along the boundaries of tectonic plates?
+     Rules: addition:reason_question; often→frequently
+   Candidate 3: Why do earthquakes and volcanoes occur most frequently along the boundaries of tectonic plates?
+     Rules: happen→occur; often→frequently
+   Candidate 4: For what reason do earthquakes and volcanoes occur most often along the boundaries of tectonic plates?
+     Rules: addition:reason_question; happen→occur
+   Candidate 5: Why do earthquakes and volcanoes happen most frequently along the boundaries of tectonic plates?
+     Rules: often→frequently
+   Attempts: 6; rejected: 0; stop: requested_candidates_reached
+
+10. INPUT: When a ball is thrown straight up, what is its acceleration at the top of its path, and why?
+   OUTPUT: When a ball is tossed straight up, what is its acceleration at the top of its path, and why?
+   Candidate 1: When a ball is tossed straight up, what is its acceleration at the top of its path, and why?
+     Rules: throw→toss
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+11. INPUT: What grievances against British rule led the American colonies to declare independence in 1776?
+   OUTPUT: What grievances against British regulation led the American colonies to declare independence in 1776?
+   Candidate 1: What grievances against British regulation led the American colonies to declare independence in 1776?
+     Rules: rule→regulation
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+12. INPUT: Why were the Articles of Confederation too weak to govern the young United States?
+   OUTPUT: For what reason were the Articles of Confederation not strong enough to govern the United States in its early years?
+   Candidate 1: For what reason were the Articles of Confederation not strong enough to govern the United States in its early years?
+     Rules: addition:reason_question; addition:strength_threshold; addition:institutional_young
+   Candidate 2: For what reason were the Articles of Confederation too weak to govern the United States in its early years?
+     Rules: addition:reason_question; addition:institutional_young
+   Candidate 3: Why were the Articles of Confederation not strong enough to govern the United States in its early years?
+     Rules: addition:strength_threshold; addition:institutional_young
+   Candidate 4: For what reason were the Articles of Confederation not strong enough to govern the young United States?
+     Rules: addition:reason_question; addition:strength_threshold
+   Candidate 5: For what reason were the Articles of Confederation too weak to govern the young United States?
+     Rules: addition:reason_question
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+13. INPUT: How did the Louisiana Purchase of 1803 change the size and future of the United States?
+   OUTPUT: In what way did the Louisiana Purchase of 1803 alteration the size and future of the United States?
+   Candidate 1: In what way did the Louisiana Purchase of 1803 alteration the size and future of the United States?
+     Rules: addition:manner_question; change→alteration
+   Candidate 2: How did the Louisiana Purchase of 1803 alteration the size and future of the United States?
+     Rules: change→alteration
+   Candidate 3: In what way did the Louisiana Purchase of 1803 change the size and future of the United States?
+     Rules: addition:manner_question
+   Attempts: 4; rejected: 0; stop: path_space_exhausted
+
+14. INPUT: How did the Missouri Compromise of 1820 try to balance the interests of slave states and free states?
+   OUTPUT: In what way did the Missouri Compromise of 1820 attempt to balance the interests of slave states and free states?
+   Candidate 1: In what way did the Missouri Compromise of 1820 attempt to balance the interests of slave states and free states?
+     Rules: addition:manner_question; try→attempt
+   Candidate 2: How did the Missouri Compromise of 1820 attempt to balance the interests of slave states and free states?
+     Rules: try→attempt
+   Candidate 3: In what way did the Missouri Compromise of 1820 try to balance the interests of slave states and free states?
+     Rules: addition:manner_question
+   Attempts: 4; rejected: 0; stop: path_space_exhausted
+
+15. INPUT: Why was the Emancipation Proclamation significant, and which enslaved people did it actually declare free?
+   OUTPUT: For what reason was the Emancipation Proclamation significant, and which enslaved people did it actually declare free?
+   Candidate 1: For what reason was the Emancipation Proclamation significant, and which enslaved people did it actually declare free?
+     Rules: addition:reason_question
+   Candidate 2: Why was it that the Emancipation Proclamation significant, and which enslaved people was did it actually declare free?
+     Rules: addition:expletive_question
+   Candidate 3: Why was the Emancipation Proclamation significant, and people were enslaved by which did it actually declare free?
+     Rules: passive voice
+   Attempts: 3; rejected: 0; stop: path_space_exhausted
+
+16. INPUT: How did the 13th, 14th and 15th Amendments change the legal status of African Americans after the Civil War?
+   OUTPUT: In what way did the 13th, 14th and 15th Amendments modify the legal status of African Americans after the Civil War?
+   Candidate 1: In what way did the 13th, 14th and 15th Amendments modify the legal status of African Americans after the Civil War?
+     Rules: addition:manner_question; change→modify
+   Candidate 2: In what way did the 13th, 14th and 15th Amendments alter the legal status of African Americans after the Civil War?
+     Rules: addition:manner_question; change→alter
+   Candidate 3: How did the 13th, 14th and 15th Amendments alter the legal status of African Americans after the Civil War?
+     Rules: change→alter
+   Candidate 4: How did the 13th, 14th and 15th Amendments modify the legal status of African Americans after the Civil War?
+     Rules: change→modify
+   Candidate 5: In what way did the 13th, 14th and 15th Amendments change the legal status of African Americans after the Civil War?
+     Rules: addition:manner_question
+   Attempts: 7; rejected: 0; stop: requested_candidates_reached
+
+17. INPUT: What factors drove the rapid industrialization of the United States in the late 1800s?
+   OUTPUT: What factors drove the quick industrialization of the United States in the late 1800s?
+   Candidate 1: What factors drove the quick industrialization of the United States in the late 1800s?
+     Rules: rapid→quick
+   Candidate 2: What factors drove the fast industrialization of the United States in the late 1800s?
+     Rules: rapid→fast
+   Attempts: 2; rejected: 0; stop: path_space_exhausted
+
+18. INPUT: What were the main causes of the Great Depression, and how did the New Deal try to address them?
+   OUTPUT: What were the primary causes of the Great Depression, and how did the New Deal attempt to address them?
+   Candidate 1: What were the primary causes of the Great Depression, and how did the New Deal attempt to address them?
+     Rules: main→primary; try→attempt
+   Candidate 2: What were the chief causes of the Great Depression, and how did the New Deal attempt to address them?
+     Rules: main→chief; try→attempt
+   Candidate 3: What were the principal causes of the Great Depression, and how did the New Deal attempt to address them?
+     Rules: main→principal; try→attempt
+   Candidate 4: What were the primary causes of the Great Depression, and how did the New Deal try to address them?
+     Rules: main→primary
+   Candidate 5: What were the main causes of the Great Depression, and how did the New Deal attempt to address them?
+     Rules: try→attempt
+   Attempts: 8; rejected: 0; stop: requested_candidates_reached
+
+19. INPUT: How did the Supreme Court's 1954 decision in Brown v. Board of Education challenge segregation?
+   OUTPUT: In what way did the Supreme Court's 1954 decision in Brown v. Board of Education challenge segregation?
+   Candidate 1: In what way did the Supreme Court's 1954 decision in Brown v. Board of Education challenge segregation?
+     Rules: addition:manner_question
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+20. INPUT: What was the policy of containment, and how did it shape U.S. foreign policy during the Cold War?
+   OUTPUT: What was the policy of containment? How did it shape U.S. foreign policy during the Cold War?
+   Candidate 1: What was the policy of containment? How did it shape U.S. foreign policy during the Cold War?
+     Rules: addition:question_splitting
+   Candidate 2: What was the policy of containment, and how did it shape United States foreign policy during the Cold War?
+     Rules: addition:country_alias
+   Attempts: 2; rejected: 0; stop: path_space_exhausted
+
+21. INPUT: How did the Black Death of the 14th century reshape European society and its economy?
+   OUTPUT: In what way did the Black Death of the 14th century reshape European society and its economy?
+   Candidate 1: In what way did the Black Death of the 14th century reshape European society and its economy?
+     Rules: addition:manner_question
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+22. INPUT: What conditions allowed the Renaissance to flourish in Italian city-states such as Florence?
+   OUTPUT: What conditions permitted the Renaissance to flourish in Italian city-states including Florence?
+   Candidate 1: What conditions permitted the Renaissance to flourish in Italian city-states including Florence?
+     Rules: allowed→permitted; addition:example_including
+   Candidate 2: What conditions permitted the Renaissance to flourish in Italian city-states such as Florence?
+     Rules: allowed→permitted
+   Candidate 3: What conditions allowed the Renaissance to flourish in Italian city-states including Florence?
+     Rules: addition:example_including
+   Attempts: 4; rejected: 0; stop: path_space_exhausted
+
+23. INPUT: How did the printing press help Martin Luther's ideas spread and fuel the Protestant Reformation?
+   OUTPUT: In what way did the printing press assistance Martin Luther's notions spread and fuel the Protestant Reformation?
+   Candidate 1: In what way did the printing press assistance Martin Luther's notions spread and fuel the Protestant Reformation?
+     Rules: addition:manner_question; help→assistance; ideas→notions
+   Candidate 2: In what way did the printing press help Martin Luther's notions spread and fuel the Protestant Reformation?
+     Rules: addition:manner_question; ideas→notions
+   Candidate 3: How did the printing press assistance Martin Luther's notions spread and fuel the Protestant Reformation?
+     Rules: help→assistance; ideas→notions
+   Candidate 4: In what way did the printing press assistance Martin Luther's ideas spread and fuel the Protestant Reformation?
+     Rules: addition:manner_question; help→assistance
+   Candidate 5: How did the printing press help Martin Luther's notions spread and fuel the Protestant Reformation?
+     Rules: ideas→notions
+   Attempts: 6; rejected: 0; stop: requested_candidates_reached
+
+24. INPUT: How did thinkers of the Scientific Revolution, such as Galileo, challenge earlier views of the universe?
+   OUTPUT: In what way did thinkers of the Scientific Revolution, including Galileo, challenge prior views about the universe?
+   Candidate 1: In what way did thinkers of the Scientific Revolution, including Galileo, challenge prior views about the universe?
+     Rules: addition:manner_question; addition:example_including; addition:temporal_prior; addition:intellectual_views
+   Candidate 2: In what way did thinkers of the Scientific Revolution, including Galileo, challenge prior views of the universe?
+     Rules: addition:manner_question; addition:example_including; addition:temporal_prior
+   Candidate 3: How did thinkers of the Scientific Revolution, including Galileo, challenge prior views about the universe?
+     Rules: addition:example_including; addition:temporal_prior; addition:intellectual_views
+   Candidate 4: In what way did thinkers of the Scientific Revolution, such as Galileo, challenge prior views about the universe?
+     Rules: addition:manner_question; addition:temporal_prior; addition:intellectual_views
+   Candidate 5: In what way did thinkers of the Scientific Revolution, including Galileo, challenge earlier views about the universe?
+     Rules: addition:manner_question; addition:example_including; addition:intellectual_views
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+25. INPUT: What were the main causes of the French Revolution of 1789?
+   OUTPUT: What were the principal causes of the French Revolution of 1789?
+   Candidate 1: What were the principal causes of the French Revolution of 1789?
+     Rules: main→principal
+   Candidate 2: What were the chief causes of the French Revolution of 1789?
+     Rules: main→chief
+   Candidate 3: What were the primary causes of the French Revolution of 1789?
+     Rules: main→primary
+   Attempts: 3; rejected: 0; stop: path_space_exhausted
+
+26. INPUT: How did Napoleon Bonaparte rise to power, and what lasting changes did the Napoleonic Code bring?
+   OUTPUT: In what way did Napoleon Bonaparte increase to power, and what lasting alterations did the Napoleonic Code bring?
+   Candidate 1: In what way did Napoleon Bonaparte increase to power, and what lasting alterations did the Napoleonic Code bring?
+     Rules: addition:manner_question; rise→increase; changes→alterations
+   Candidate 2: How did Napoleon Bonaparte increase to power, and the Napoleonic Code bring was done by what lasting alterations?
+     Rules: rise→increase; passive voice; changes→alterations
+   Candidate 3: How did Napoleon Bonaparte increase to power, and what lasting alterations did the Napoleonic Code bring?
+     Rules: rise→increase; changes→alterations
+   Candidate 4: How did Napoleon Bonaparte rise to power, and the Napoleonic Code bring was done by what lasting alterations?
+     Rules: passive voice; changes→alterations
+   Candidate 5: How did Napoleon Bonaparte increase to power, and the Napoleonic Code bring was done by what lasting changes?
+     Rules: rise→increase; passive voice
+   Attempts: 6; rejected: 0; stop: requested_candidates_reached
+
+27. INPUT: Why did the Industrial Revolution begin in Great Britain rather than elsewhere in Europe?
+   OUTPUT: For what reason did the Industrial Revolution commence in Great Britain rather than elsewhere in Europe?
+   Candidate 1: For what reason did the Industrial Revolution commence in Great Britain rather than elsewhere in Europe?
+     Rules: addition:reason_question; begin→commence
+   Candidate 2: For what reason did the Industrial Revolution start in Great Britain rather than elsewhere in Europe?
+     Rules: addition:reason_question; begin→start
+   Candidate 3: Why did the Industrial Revolution start in Great Britain rather than elsewhere in Europe?
+     Rules: begin→start
+   Candidate 4: Why did the Industrial Revolution commence in Great Britain rather than elsewhere in Europe?
+     Rules: begin→commence
+   Candidate 5: Explain why the Industrial Revolution began in Great Britain rather than elsewhere in Europe.
+     Rules: addition:explanation_request
+   Attempts: 7; rejected: 0; stop: requested_candidates_reached
+
+28. INPUT: How did the system of alliances among European powers turn a regional conflict into World War I?
+   OUTPUT: In what way did the alliance system among European powers transform a regional conflict into World War I?
+   Candidate 1: In what way did the alliance system among European powers transform a regional conflict into World War I?
+     Rules: addition:manner_question; addition:alliance_system; addition:resultative_transform
+   Candidate 2: In what way did the system of alliances among European powers transform a regional conflict into World War I?
+     Rules: addition:manner_question; addition:resultative_transform
+   Candidate 3: How did the alliance system among European powers transform a regional conflict into World War I?
+     Rules: addition:alliance_system; addition:resultative_transform
+   Candidate 4: In what way did the alliance system among European powers turn a regional conflict into World War I?
+     Rules: addition:manner_question; addition:alliance_system
+   Candidate 5: In what way did the system of alliances among European powers turn a regional conflict into World War I?
+     Rules: addition:manner_question
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+29. INPUT: How did the Treaty of Versailles help create the conditions that led to World War II?
+   OUTPUT: In what way did the Treaty of Versailles help generate the conditions that led to World War II?
+   Candidate 1: In what way did the Treaty of Versailles help generate the conditions that led to World War II?
+     Rules: addition:manner_question; create→generate
+   Candidate 2: How did the Treaty of Versailles help generate the conditions which led to World War II?
+     Rules: create→generate; that → which
+   Candidate 3: How did the Treaty of Versailles help make the conditions which led to World War II?
+     Rules: create→make; that → which
+   Candidate 4: In what way did the Treaty of Versailles help make the conditions that led to World War II?
+     Rules: addition:manner_question; create→make
+   Candidate 5: How did the Treaty of Versailles help generate the conditions that led to World War II?
+     Rules: create→generate
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+30. INPUT: Why did the Berlin Wall fall in 1989, and what did its collapse mean for the Soviet bloc?
+   OUTPUT: Why did the Berlin Wall fall in 1989? What did its collapse mean for the Soviet bloc?
+   Candidate 1: Why did the Berlin Wall fall in 1989? What did its collapse mean for the Soviet bloc?
+     Rules: addition:question_splitting
+   Candidate 2: For what reason did the Berlin Wall fall in 1989, and what did its collapse mean for the Soviet bloc?
+     Rules: addition:reason_question
+   Attempts: 2; rejected: 0; stop: path_space_exhausted
+
+31. INPUT: In Shakespeare's Macbeth, how does ambition lead to the title character's downfall?
+   OUTPUT: In Shakespeare's Macbeth, how does ambition lead to the downfall of the title character?
+   Candidate 1: In Shakespeare's Macbeth, how does ambition lead to the downfall of the title character?
+     Rules: possessive → 'of' phrase
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+32. INPUT: What does the green light at the end of Daisy's dock symbolize in The Great Gatsby?
+   OUTPUT: What is the symbolic meaning of the green light at the end of Daisy's dock in The Great Gatsby?
+   Candidate 1: What is the symbolic meaning of the green light at the end of Daisy's dock in The Great Gatsby?
+     Rules: addition:symbolic_meaning
+   Candidate 2: What does the green light at the end of Daisy's dock stand for in The Great Gatsby?
+     Rules: addition:symbolic_stand_for
+   Attempts: 2; rejected: 0; stop: path_space_exhausted
+
+33. INPUT: How does Harper Lee use Scout's point of view as a child narrator to explore injustice in To Kill a Mockingbird?
+   OUTPUT: In what way does Harper Lee use Scout's perspective as a child narrator to explore injustice in To Kill a Mockingbird?
+   Candidate 1: In what way does Harper Lee use Scout's perspective as a child narrator to explore injustice in To Kill a Mockingbird?
+     Rules: addition:manner_question; addition:narrative_perspective
+   Candidate 2: How does Harper Lee explore injustice in To Kill a Mockingbird using Scout's point of view as a child narrator?
+     Rules: addition:means_construction
+   Candidate 3: How does Harper Lee use Scout's perspective as a child narrator to explore injustice in To Kill a Mockingbird?
+     Rules: addition:narrative_perspective
+   Candidate 4: Explain how Harper Lee uses Scout's point of view as a child narrator to explore injustice in To Kill a Mockingbird.
+     Rules: addition:explanation_request
+   Candidate 5: In what way does Harper Lee use Scout's point of view as a child narrator to explore injustice in To Kill a Mockingbird?
+     Rules: addition:manner_question
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+34. INPUT: What is dramatic irony, and how does Sophocles use it in Oedipus Rex?
+   OUTPUT: What is dramatic irony, and how does Sophocles employ it in Oedipus Rex?
+   Candidate 1: What is dramatic irony, and how does Sophocles employ it in Oedipus Rex?
+     Rules: use→employ
+   Candidate 2: What is dramatic irony? How does Sophocles use it in Oedipus Rex?
+     Rules: addition:question_splitting
+   Candidate 3: What is dramatic irony, and how does Sophocles utilize it in Oedipus Rex?
+     Rules: use→utilize
+   Attempts: 5; rejected: 0; stop: path_space_exhausted
+
+35. INPUT: How does George Orwell's Animal Farm work as an allegory for the Russian Revolution and the rise of Stalin?
+   OUTPUT: In what way does George Orwell's Animal Farm work as an allegory for the Russian Revolution and the increase of Stalin?
+   Candidate 1: In what way does George Orwell's Animal Farm work as an allegory for the Russian Revolution and the increase of Stalin?
+     Rules: addition:manner_question; rise→increase
+   Candidate 2: How does George Orwell's Animal Farm work as an allegory for the Russian Revolution and Stalin's increase?
+     Rules: 'of' phrase → possessive; rise→increase
+   Candidate 3: How does George Orwell's Animal Farm work as an allegory for the Russian Revolution and the increase of Stalin?
+     Rules: rise→increase
+   Candidate 4: How does George Orwell's Animal Farm work as an allegory for the Russian Revolution and Stalin's rise?
+     Rules: 'of' phrase → possessive
+   Candidate 5: In what way does George Orwell's Animal Farm work as an allegory for the Russian Revolution and the rise of Stalin?
+     Rules: addition:manner_question
+   Attempts: 6; rejected: 0; stop: requested_candidates_reached
+
+36. INPUT: How did Renaissance painters use linear perspective to create the illusion of depth on a flat surface?
+   OUTPUT: In what way did Renaissance painters use linear perspective to generate the illusion of depth on a flat surface?
+   Candidate 1: In what way did Renaissance painters use linear perspective to generate the illusion of depth on a flat surface?
+     Rules: addition:manner_question; create→generate
+   Candidate 2: In what way did Renaissance painters use linear perspective to make the illusion of depth on a flat surface?
+     Rules: addition:manner_question; create→make
+   Candidate 3: How did Renaissance painters use linear perspective to make the illusion of depth on a flat surface?
+     Rules: create→make
+   Candidate 4: How did Renaissance painters use linear perspective to generate the illusion of depth on a flat surface?
+     Rules: create→generate
+   Candidate 5: Explain how Renaissance painters used linear perspective to create the illusion of depth on a flat surface.
+     Rules: addition:explanation_request
+   Attempts: 7; rejected: 0; stop: requested_candidates_reached
+
+37. INPUT: How did Impressionist painters such as Claude Monet break with traditional academic painting?
+   OUTPUT: In what way did painters of the Impressionist movement including Claude Monet break with traditional academic painting?
+   Candidate 1: In what way did painters of the Impressionist movement including Claude Monet break with traditional academic painting?
+     Rules: addition:manner_question; addition:movement_membership; addition:example_including
+   Candidate 2: In what way did Impressionist painters including Claude Monet break with traditional academic painting?
+     Rules: addition:manner_question; addition:example_including
+   Candidate 3: How did painters of the Impressionist movement including Claude Monet break with traditional academic painting?
+     Rules: addition:movement_membership; addition:example_including
+   Candidate 4: In what way did painters of the Impressionist movement such as Claude Monet break with traditional academic painting?
+     Rules: addition:manner_question; addition:movement_membership
+   Candidate 5: In what way did Impressionist painters such as Claude Monet break with traditional academic painting?
+     Rules: addition:manner_question
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+38. INPUT: How did writers of the Harlem Renaissance, such as Langston Hughes, express the African American experience?
+   OUTPUT: In what way did authors of the Harlem Renaissance, including Langston Hughes, express the African American experience?
+   Candidate 1: In what way did authors of the Harlem Renaissance, including Langston Hughes, express the African American experience?
+     Rules: addition:manner_question; writers→authors; addition:example_including
+   Candidate 2: In what way did authors of the Harlem Renaissance, such as Langston Hughes, express the African American experience?
+     Rules: addition:manner_question; writers→authors
+   Candidate 3: How did authors of the Harlem Renaissance, including Langston Hughes, express the African American experience?
+     Rules: writers→authors; addition:example_including
+   Candidate 4: In what way did writers of the Harlem Renaissance, including Langston Hughes, express the African American experience?
+     Rules: addition:manner_question; addition:example_including
+   Candidate 5: In what way did writers of the Harlem Renaissance, such as Langston Hughes, express the African American experience?
+     Rules: addition:manner_question
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+39. INPUT: How did Beethoven's music bridge the Classical and Romantic periods?
+   OUTPUT: In what way did Beethoven's music form a bridge between the Classical period and the Romantic period?
+   Candidate 1: In what way did Beethoven's music form a bridge between the Classical period and the Romantic period?
+     Rules: addition:manner_question; addition:musical_bridge; addition:period_coordination
+   Candidate 2: In what way did Beethoven's music bridge the Classical period and the Romantic period?
+     Rules: addition:manner_question; addition:period_coordination
+   Candidate 3: How did Beethoven's music form a bridge between the Classical period and the Romantic period?
+     Rules: addition:musical_bridge; addition:period_coordination
+   Candidate 4: In what way did Beethoven's music form a bridge between the Classical and Romantic periods?
+     Rules: addition:manner_question; addition:musical_bridge
+   Candidate 5: In what way did Beethoven's music bridge the Classical and Romantic periods?
+     Rules: addition:manner_question
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+40. INPUT: How does Arthur Miller use the Salem witch trials in The Crucible to comment on McCarthyism?
+   OUTPUT: Explain how Arthur Miller uses the Salem witch trials in The Crucible to comment on McCarthyism.
+   Candidate 1: Explain how Arthur Miller uses the Salem witch trials in The Crucible to comment on McCarthyism.
+     Rules: addition:explanation_request
+   Candidate 2: In what way does Arthur Miller use the Salem witch trials in The Crucible to comment on McCarthyism?
+     Rules: addition:manner_question
+   Candidate 3: How does Arthur Miller use the Salem witch trials in The Crucible to make a comment on McCarthyism?
+     Rules: comment → make a comment
+   Attempts: 3; rejected: 0; stop: path_space_exhausted
+
+41. INPUT: Paint a self-portrait in the style of Vincent van Gogh, using short, visible brushstrokes and bold color.
+   OUTPUT: Paint a self-portrait in Vincent van Gogh's style, employing short, visible brushstrokes and bold color.
+   Candidate 1: Paint a self-portrait in Vincent van Gogh's style, employing short, visible brushstrokes and bold color.
+     Rules: 'of' phrase → possessive; use→employ
+   Candidate 2: Paint a self-portrait in Vincent van Gogh's style, utilizing short, visible brushstrokes and bold color.
+     Rules: 'of' phrase → possessive; use→utilize
+   Candidate 3: Paint a self-portrait in Vincent van Gogh's style, using short, visible brushstrokes and bold color.
+     Rules: 'of' phrase → possessive
+   Candidate 4: Paint a self-portrait in the style of Vincent van Gogh, utilizing short, visible brushstrokes and bold color.
+     Rules: use→utilize
+   Candidate 5: Paint a self-portrait in the style of Vincent van Gogh, employing short, visible brushstrokes and bold color.
+     Rules: use→employ
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+42. INPUT: Create a collage from magazine clippings and found paper that captures the mood of your favorite season.
+   OUTPUT: Generate a collage from magazine clippings and found paper which captures the mood of your favorite season.
+   Candidate 1: Generate a collage from magazine clippings and found paper which captures the mood of your favorite season.
+     Rules: create→generate; that → which
+   Candidate 2: Make a collage from magazine clippings and found paper which captures the mood of your favorite season.
+     Rules: create→make; that → which
+   Candidate 3: Make a collage from magazine clippings and found paper that captures the mood of your favorite season.
+     Rules: create→make
+   Candidate 4: Generate a collage from magazine clippings and found paper that captures the mood of your favorite season.
+     Rules: create→generate
+   Candidate 5: Create a collage from magazine clippings and found paper which captures the mood of your favorite season.
+     Rules: that → which
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+43. INPUT: Draw a street or hallway in one-point perspective, with every receding line meeting at a single vanishing point.
+   OUTPUT: Draw a street or hallway in single-point perspective, with every receding line meeting at a single vanishing point.
+   Candidate 1: Draw a street or hallway in single-point perspective, with every receding line meeting at a single vanishing point.
+     Rules: addition:perspective_alias
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+44. INPUT: Design a poster for a real or imagined event that combines hand lettering with an original illustration.
+   OUTPUT: Design a poster for a real or imagined event which combines hand lettering with an original illustration.
+   Candidate 1: Design a poster for a real or imagined event which combines hand lettering with an original illustration.
+     Rules: that → which
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+45. INPUT: Sculpt a small animal from clay, paying close attention to its texture and proportions.
+   OUTPUT: Use clay to sculpt a small animal, attending closely to its texture and proportions.
+   Candidate 1: Use clay to sculpt a small animal, attending closely to its texture and proportions.
+     Rules: addition:material_instruction; addition:attention_reduction
+   Candidate 2: Use clay to sculpt a small animal, paying close attention to its texture and proportions.
+     Rules: addition:material_instruction
+   Candidate 3: Sculpt a small animal from clay, attending closely to its texture and proportions.
+     Rules: addition:attention_reduction
+   Attempts: 3; rejected: 0; stop: path_space_exhausted
+
+46. INPUT: Paint the same still life three times: once in warm colors, once in cool colors and once in shades of gray.
+   OUTPUT: Three times, paint the same still life: once in warm colors, once in cool colors and once in shades of gray.
+   Candidate 1: Three times, paint the same still life: once in warm colors, once in cool colors and once in shades of gray.
+     Rules: moved 'three times' to front
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+47. INPUT: Make a series of contour drawings of your own hand in different poses without lifting your pencil from the paper.
+   OUTPUT: Create a series of contour drawings depicting your own hand in different poses without lifting your pencil from the paper.
+   Candidate 1: Create a series of contour drawings depicting your own hand in different poses without lifting your pencil from the paper.
+     Rules: addition:art_production; addition:depiction_relation
+   Candidate 2: Create a series of contour drawings of your own hand in different poses without lifting your pencil from the paper.
+     Rules: addition:art_production
+   Candidate 3: Make a series of contour drawings depicting your own hand in different poses without lifting your pencil from the paper.
+     Rules: addition:depiction_relation
+   Candidate 4: Without lifting your pencil from the paper, make a series of contour drawings of your own hand in different poses.
+     Rules: addition:negative_fronting
+   Attempts: 4; rejected: 0; stop: path_space_exhausted
+
+48. INPUT: Photograph geometric shapes you find around your neighborhood and arrange the best images into a single composition.
+   OUTPUT: Photograph geometric shapes which you find around your neighborhood and organize the best pictures into a single composition.
+   Candidate 1: Photograph geometric shapes which you find around your neighborhood and organize the best pictures into a single composition.
+     Rules: added relative pronoun; relative pronoun 'which'; arrange→organize; images→pictures
+   Candidate 2: Photograph geometric shapes which you find around your neighborhood and arrange the best pictures into a single composition.
+     Rules: added relative pronoun; relative pronoun 'which'; images→pictures
+   Candidate 3: Photograph geometric shapes which you find around your neighborhood and organize the best images into a single composition.
+     Rules: added relative pronoun; relative pronoun 'which'; arrange→organize
+   Candidate 4: Photograph geometric shapes that you find around your neighborhood and organize the best pictures into a single composition.
+     Rules: added relative pronoun; arrange→organize; images→pictures
+   Candidate 5: Photograph geometric shapes that you find around your neighborhood and arrange the best pictures into a single composition.
+     Rules: added relative pronoun; images→pictures
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+49. INPUT: Build a mask inspired by an artistic tradition from a culture you have studied this year.
+   OUTPUT: Construct a mask which is inspired by an artistic tradition from a culture which you have studied this year.
+   Candidate 1: Construct a mask which is inspired by an artistic tradition from a culture which you have studied this year.
+     Rules: build→construct; participle → relative clause; relative pronoun 'which'; added relative pronoun; relative pronoun 'which'
+   Candidate 2: Construct a mask that is inspired by an artistic tradition from a culture which you have studied this year.
+     Rules: build→construct; participle → relative clause; added relative pronoun; relative pronoun 'which'
+   Candidate 3: Construct a mask which is inspired by an artistic tradition from a culture that you have studied this year.
+     Rules: build→construct; participle → relative clause; relative pronoun 'which'; added relative pronoun
+   Candidate 4: Build a mask which is inspired by an artistic tradition from a culture which you have studied this year.
+     Rules: participle → relative clause; relative pronoun 'which'; added relative pronoun; relative pronoun 'which'
+   Candidate 5: Build a mask that is inspired by an artistic tradition from a culture which you have studied this year.
+     Rules: participle → relative clause; added relative pronoun; relative pronoun 'which'
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+50. INPUT: Illustrate a key scene from a novel you read this year as a four-panel comic strip.
+   OUTPUT: Show a key scene from a novel which you read this year as a four-panel comic strip.
+   Candidate 1: Show a key scene from a novel which you read this year as a four-panel comic strip.
+     Rules: illustrate→show; added relative pronoun; relative pronoun 'which'
+   Candidate 2: Illustrate a key scene from a novel which you read this year as a four-panel comic strip.
+     Rules: added relative pronoun; relative pronoun 'which'
+   Candidate 3: Show a key scene from a novel that you read this year as a four-panel comic strip.
+     Rules: illustrate→show; added relative pronoun
+   Candidate 4: Illustrate a key scene from a novel that you read this year as a four-panel comic strip.
+     Rules: added relative pronoun
+   Candidate 5: Show a key scene from a novel you read this year as a four-panel comic strip.
+     Rules: illustrate→show
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+51. INPUT: Keep a two-week weather journal recording the temperature, wind and cloud types you observe each day.
+   OUTPUT: Keep a two-week weather journal recording the temperature, wind and cloud types which you observe each day.
+   Candidate 1: Keep a two-week weather journal recording the temperature, wind and cloud types which you observe each day.
+     Rules: added relative pronoun; relative pronoun 'which'
+   Candidate 2: Keep a two-week weather journal recording the temperature, wind and cloud types that you observe each day.
+     Rules: added relative pronoun
+   Attempts: 2; rejected: 0; stop: path_space_exhausted
+
+52. INPUT: Choose one tree near your home and sketch its shape, leaves and bark, noting any signs of animal life.
+   OUTPUT: Select one tree near your home and sketch its shape, leaves and bark, noting any signs of animal life.
+   Candidate 1: Select one tree near your home and sketch its shape, leaves and bark, noting any signs of animal life.
+     Rules: choose→select
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+53. INPUT: Mark off one square meter of ground outdoors and catalog every plant, insect and other organism you find inside it.
+   OUTPUT: Mark off one square meter of ground outdoors and catalog every plant, insect and other organism which you find inside it.
+   Candidate 1: Mark off one square meter of ground outdoors and catalog every plant, insect and other organism which you find inside it.
+     Rules: added relative pronoun; relative pronoun 'which'
+   Candidate 2: Mark off one square meter of ground outdoors and catalog each plant, insect and other organism you find inside it.
+     Rules: addition:distributive_each
+   Candidate 3: Mark off one square meter of ground outdoors and catalog every plant, insect and other organism that you find inside it.
+     Rules: added relative pronoun
+   Attempts: 3; rejected: 0; stop: path_space_exhausted
+
+54. INPUT: Watch birds at a feeder or in a park for 30 minutes on three different days, recording the species you see and how they behave.
+   OUTPUT: On three different days, watch birds at a feeder or in a park for 30 minutes, recording the species which you see and how they behave.
+   Candidate 1: On three different days, watch birds at a feeder or in a park for 30 minutes, recording the species which you see and how they behave.
+     Rules: moved 'on three different days' to front; added relative pronoun; relative pronoun 'which'
+   Candidate 2: On three different days, watch birds at a feeder or in a park for 30 minutes, recording the species that you see and how they behave.
+     Rules: moved 'on three different days' to front; added relative pronoun
+   Candidate 3: Watch birds at a feeder or in a park for 30 minutes on three different days, recording the species which you see and how they behave.
+     Rules: added relative pronoun; relative pronoun 'which'
+   Candidate 4: On three different days, watch birds at a feeder or in a park for 30 minutes, recording the species you see and how they behave.
+     Rules: moved 'on three different days' to front
+   Candidate 5: Watch birds at a feeder or in a park for 30 minutes on three different days, recording the species that you see and how they behave.
+     Rules: added relative pronoun
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+55. INPUT: Collect leaves from ten different kinds of trees and identify each species using a field guide.
+   OUTPUT: Gather leaves from ten different kinds of trees and identify each species which is employing a field guide.
+   Candidate 1: Gather leaves from ten different kinds of trees and identify each species which is employing a field guide.
+     Rules: collect→gather; participle → relative clause; relative pronoun 'which'; use→employ
+   Candidate 2: Gather leaves from ten different kinds of trees and identify each species which is utilizing a field guide.
+     Rules: collect→gather; participle → relative clause; relative pronoun 'which'; use→utilize
+   Candidate 3: Gather leaves from ten different kinds of trees and identify each species which is using a field guide.
+     Rules: collect→gather; participle → relative clause; relative pronoun 'which'
+   Candidate 4: Gather leaves from ten different kinds of trees and identify each species that is employing a field guide.
+     Rules: collect→gather; participle → relative clause; use→employ
+   Candidate 5: Collect leaves from ten different kinds of trees and identify each species which is utilizing a field guide.
+     Rules: participle → relative clause; relative pronoun 'which'; use→utilize
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+56. INPUT: Track the Moon every night for a month, drawing its shape and noting when and where in the sky you saw it.
+   OUTPUT: For a month, track the Moon every night, drawing its shape and noting when and where in the sky you saw it.
+   Candidate 1: For a month, track the Moon every night, drawing its shape and noting when and where in the sky you saw it.
+     Rules: moved 'for a month' to front
+   Candidate 2: Every night, track the Moon for a month, drawing its shape and noting when and where in the sky you saw it.
+     Rules: moved 'every night' to front
+   Attempts: 2; rejected: 0; stop: path_space_exhausted
+
+57. INPUT: Plant bean seeds in two pots, one in sunlight and one in shade, and measure their growth every few days for three weeks.
+   OUTPUT: Plant bean seeds in two pots, one in sunlight and one in shade, and measure their expansion every few days for three weeks.
+   Candidate 1: Plant bean seeds in two pots, one in sunlight and one in shade, and measure their expansion every few days for three weeks.
+     Rules: growth→expansion
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+58. INPUT: Visit a pond, creek or tide pool and record the living things you find at the water's edge.
+   OUTPUT: Pay a visit to a pond, creek or tide pool and record the residing things which you find at the edge of the water.
+   Candidate 1: Pay a visit to a pond, creek or tide pool and record the residing things which you find at the edge of the water.
+     Rules: visit → pay a visit; living→residing; added relative pronoun; relative pronoun 'which'; possessive → 'of' phrase
+   Candidate 2: Pay a visit to a pond, creek or tide pool and record the living things which you find at the edge of the water.
+     Rules: visit → pay a visit; added relative pronoun; relative pronoun 'which'; possessive → 'of' phrase
+   Candidate 3: Visit a pond, creek or tide pool and record the residing things which you find at the edge of the water.
+     Rules: living→residing; added relative pronoun; relative pronoun 'which'; possessive → 'of' phrase
+   Candidate 4: Pay a visit to a pond, creek or tide pool and record the residing things which you find at the water's edge.
+     Rules: visit → pay a visit; living→residing; added relative pronoun; relative pronoun 'which'
+   Candidate 5: Pay a visit to a pond, creek or tide pool and record the residing things that you find at the edge of the water.
+     Rules: visit → pay a visit; living→residing; added relative pronoun; possessive → 'of' phrase
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+59. INPUT: Examine a rotting log and record the fungi, insects and other organisms living on it and underneath it.
+   OUTPUT: Carry out an examination of a rotting log and record the fungi, insects and other organisms which are residing on it and underneath it.
+   Candidate 1: Carry out an examination of a rotting log and record the fungi, insects and other organisms which are residing on it and underneath it.
+     Rules: examine → conduct an examination; participle → relative clause; relative pronoun 'which'; live→reside
+   Candidate 2: Study a rotting log and record the fungi, insects and other organisms which are residing on it and underneath it.
+     Rules: examine→study; participle → relative clause; relative pronoun 'which'; live→reside
+   Candidate 3: Inspect a rotting log and record the fungi, insects and other organisms which are residing on it and underneath it.
+     Rules: examine→inspect; participle → relative clause; relative pronoun 'which'; live→reside
+   Candidate 4: Conduct an examination of a rotting log and record the fungi, insects and other organisms which are residing on it and underneath it.
+     Rules: examine → conduct an examination; participle → relative clause; relative pronoun 'which'; live→reside
+   Candidate 5: Carry out an examination of a rotting log and record the fungi, insects and other organisms that are residing on it and underneath it.
+     Rules: examine → conduct an examination; participle → relative clause; live→reside
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+60. INPUT: Gather soil from a garden, a lawn and a wooded area and compare their color, texture and the creatures living in each.
+   OUTPUT: Collect soil from a garden, a lawn and a wooded area and compare their color, texture and the creatures which are residing in each.
+   Candidate 1: Collect soil from a garden, a lawn and a wooded area and compare their color, texture and the creatures which are residing in each.
+     Rules: gather→collect; participle → relative clause; relative pronoun 'which'; live→reside
+   Candidate 2: Collect soil from a garden, a lawn and a wooded area and compare their color, texture and the creatures that are residing in each.
+     Rules: gather→collect; participle → relative clause; live→reside
+   Candidate 3: Collect soil from a garden, a lawn and a wooded area and compare their color, texture and the creatures which are living in each.
+     Rules: gather→collect; participle → relative clause; relative pronoun 'which'
+   Candidate 4: Gather soil from a garden, a lawn and a wooded area and compare their color, texture and the creatures which are residing in each.
+     Rules: participle → relative clause; relative pronoun 'which'; live→reside
+   Candidate 5: Gather soil from a garden, a lawn and a wooded area and compare their color, texture and the creatures that are residing in each.
+     Rules: participle → relative clause; live→reside
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached

@@ -26,6 +26,7 @@ def main():
     structural.add_argument("--style", choices=["conservative","balanced","creative"], default="balanced")
     structural.add_argument("--model", default="en_core_web_sm")
     structural.add_argument("--no-synonyms", action="store_true")
+    structural.add_argument("--assume", action="append", default=[], help="Explicit named context license (repeatable)")
     structural.add_argument("--information-requests", action="store_true", help="License direct-question to explanation-request conversion")
     mutation = commands.add_parser("alter", help="Apply explicit V4/V5 alteration from JSON stdin")
     mutation.add_argument("kind", choices=["lexical", "syntax", "candidates", "targets"])
@@ -38,6 +39,7 @@ def main():
     inflect.add_argument("--allow-unverified", action="store_true")
     commands.add_parser("verb-manifest", help="Show frequency, source and morphology coverage")
     frame = commands.add_parser("verb-render", help="Realize a sourced WordNet frame from JSON stdin")
+    commands.add_parser("rewrite-rules", help="List the 60 named construction families and context licenses")
     commands.add_parser("alternations", help="List all 45 rules, risks, and context guards")
     rewrite.add_argument("--assume", action="append", default=[], help="Trusted context assumption (repeatable)")
     rewrite.add_argument("--toggle", action="append", choices=list("ABCDEFG"), default=[], help="Request licensed toggle insertion (repeatable)")
@@ -57,7 +59,7 @@ def main():
             from .rephraser_backend import rephrase as structural_rewrite
             result = structural_rewrite(args.text if args.text is not None else sys.stdin.read(), seed=args.seed, candidates=args.candidates, pool=args.pool,
                                         style=args.style, model=args.model, synonyms=not args.no_synonyms,
-                                        selection=args.selection, max_attempts=args.max_attempts, information_requests=args.information_requests)
+                                        selection=args.selection, max_attempts=args.max_attempts, information_requests=args.information_requests, assumptions=args.assume)
             print(json.dumps(result.to_dict(), indent=2))
         elif args.command == "alter":
             from .mutations import alter_lexical, alter_syntax, lexical_candidates, lexical_targets
@@ -78,6 +80,9 @@ def main():
             else:
                 result = manifest()
             print(json.dumps(result, indent=2))
+        elif args.command == "rewrite-rules":
+            from rephraser.coverage import inventory as construction_inventory
+            print(json.dumps(construction_inventory(), indent=2))
         elif args.command == "alternations":
             print(json.dumps(inventory(), indent=2))
         elif args.command == "paraphrase":

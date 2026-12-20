@@ -1,0 +1,482 @@
+[
+  {
+    "id": "accompanying_condition",
+    "name": "Accompanying-condition expansion",
+    "status": "implemented_bounded",
+    "phase": "additional_45",
+    "required_assumption": "instruction_conditions",
+    "requires_information_requests": false
+  },
+  {
+    "id": "density_comparative",
+    "name": "Analytic comparative formation",
+    "status": "implemented_bounded",
+    "phase": "previous_15",
+    "required_assumption": null,
+    "requires_information_requests": false
+  },
+  {
+    "id": "appearance_predicate",
+    "name": "Appearance-verb substitution",
+    "status": "implemented_bounded",
+    "phase": "previous_15",
+    "required_assumption": null,
+    "requires_information_requests": false
+  },
+  {
+    "id": "art_production",
+    "name": "Art-production vocabulary substitution",
+    "status": "implemented_bounded",
+    "phase": "additional_45",
+    "required_assumption": null,
+    "requires_information_requests": false
+  },
+  {
+    "id": "pose_attachment",
+    "name": "Attachment-explicit construction",
+    "status": "implemented_bounded",
+    "phase": "additional_45",
+    "required_assumption": "pose_attachment",
+    "requires_information_requests": false
+  },
+  {
+    "id": "strength_threshold",
+    "name": "Complementary degree construction",
+    "status": "implemented_bounded",
+    "phase": "previous_15",
+    "required_assumption": null,
+    "requires_information_requests": false
+  },
+  {
+    "id": "conditional_fronting",
+    "name": "Conditional-frame fronting",
+    "status": "implemented_bounded",
+    "phase": "additional_45",
+    "required_assumption": null,
+    "requires_information_requests": false
+  },
+  {
+    "id": "contrastive_when",
+    "name": "Contrastive connective substitution",
+    "status": "implemented_bounded",
+    "phase": "additional_45",
+    "required_assumption": "contrastive_when",
+    "requires_information_requests": false
+  },
+  {
+    "id": "controlled_adjunct",
+    "name": "Controlled adjunct expansion",
+    "status": "implemented_bounded",
+    "phase": "additional_45",
+    "required_assumption": "simultaneous_adjunct",
+    "requires_information_requests": false
+  },
+  {
+    "id": "question_splitting",
+    "name": "Coordinated-question splitting",
+    "status": "implemented_bounded",
+    "phase": "additional_45",
+    "required_assumption": null,
+    "requires_information_requests": false
+  },
+  {
+    "id": "date_modifier",
+    "name": "Date-modifier restructuring",
+    "status": "implemented_bounded",
+    "phase": "additional_45",
+    "required_assumption": "historical_period_modifier",
+    "requires_information_requests": false
+  },
+  {
+    "id": "depiction_relation",
+    "name": "Depiction-relation expansion",
+    "status": "implemented_bounded",
+    "phase": "additional_45",
+    "required_assumption": null,
+    "requires_information_requests": false
+  },
+  {
+    "id": "difference_question",
+    "name": "Difference-noun to verb",
+    "status": "implemented_bounded",
+    "phase": "previous_15",
+    "required_assumption": null,
+    "requires_information_requests": false
+  },
+  {
+    "id": "distinguishing_question",
+    "name": "Distinguishing-feature question",
+    "status": "implemented_bounded",
+    "phase": "additional_45",
+    "required_assumption": null,
+    "requires_information_requests": false
+  },
+  {
+    "id": "distributive_each",
+    "name": "Distributive determiner substitution",
+    "status": "implemented_bounded",
+    "phase": "additional_45",
+    "required_assumption": null,
+    "requires_information_requests": false
+  },
+  {
+    "id": "event_nominalization",
+    "name": "Event nominalization",
+    "status": "implemented_bounded",
+    "phase": "additional_45",
+    "required_assumption": null,
+    "requires_information_requests": false
+  },
+  {
+    "id": "event_effect_question",
+    "name": "Event-effect question formation",
+    "status": "implemented_bounded",
+    "phase": "additional_45",
+    "required_assumption": "generic_reference",
+    "requires_information_requests": false
+  },
+  {
+    "id": "example_including",
+    "name": "Example-introducer substitution",
+    "status": "implemented_bounded",
+    "phase": "previous_15",
+    "required_assumption": null,
+    "requires_information_requests": false
+  },
+  {
+    "id": "existential_difference",
+    "name": "Existential question formation",
+    "status": "implemented_bounded",
+    "phase": "additional_45",
+    "required_assumption": null,
+    "requires_information_requests": false
+  },
+  {
+    "id": "expletive_question",
+    "name": "Expletive question embedding",
+    "status": "implemented_bounded",
+    "phase": "additional_45",
+    "required_assumption": null,
+    "requires_information_requests": false
+  },
+  {
+    "id": "explicit_antecedent",
+    "name": "Explicit antecedent realization",
+    "status": "implemented_bounded",
+    "phase": "additional_45",
+    "required_assumption": "unambiguous_reference",
+    "requires_information_requests": false
+  },
+  {
+    "id": "explicit_possessive",
+    "name": "Explicit possessive reference",
+    "status": "implemented_bounded",
+    "phase": "additional_45",
+    "required_assumption": "unambiguous_reference",
+    "requires_information_requests": false
+  },
+  {
+    "id": "musical_bridge",
+    "name": "Figurative light-verb construction",
+    "status": "implemented_bounded",
+    "phase": "previous_15",
+    "required_assumption": null,
+    "requires_information_requests": false
+  },
+  {
+    "id": "generic_plural",
+    "name": "Generic-number alternation",
+    "status": "implemented_bounded",
+    "phase": "additional_45",
+    "required_assumption": "generic_comparison",
+    "requires_information_requests": false
+  },
+  {
+    "id": "institutional_young",
+    "name": "Historical-state description",
+    "status": "implemented_bounded",
+    "phase": "previous_15",
+    "required_assumption": null,
+    "requires_information_requests": false
+  },
+  {
+    "id": "question_order",
+    "name": "Independent-question ordering",
+    "status": "implemented_bounded",
+    "phase": "additional_45",
+    "required_assumption": "independent_questions",
+    "requires_information_requests": false
+  },
+  {
+    "id": "instruction_frame",
+    "name": "Instruction-frame realization",
+    "status": "implemented_bounded",
+    "phase": "additional_45",
+    "required_assumption": "instruction_context",
+    "requires_information_requests": false
+  },
+  {
+    "id": "explanation_request",
+    "name": "Instructional question conversion",
+    "status": "implemented_bounded",
+    "phase": "previous_15",
+    "required_assumption": null,
+    "requires_information_requests": true
+  },
+  {
+    "id": "intellectual_views",
+    "name": "Intellectual-topic construction",
+    "status": "implemented_bounded",
+    "phase": "previous_15",
+    "required_assumption": null,
+    "requires_information_requests": false
+  },
+  {
+    "id": "interrogative_passive",
+    "name": "Interrogative passive formation",
+    "status": "implemented_bounded",
+    "phase": "additional_45",
+    "required_assumption": null,
+    "requires_information_requests": false
+  },
+  {
+    "id": "attention_reduction",
+    "name": "Light-verb reduction",
+    "status": "implemented_bounded",
+    "phase": "additional_45",
+    "required_assumption": null,
+    "requires_information_requests": false
+  },
+  {
+    "id": "literary_fronting",
+    "name": "Literary-context fronting",
+    "status": "implemented_bounded",
+    "phase": "additional_45",
+    "required_assumption": "literary_context",
+    "requires_information_requests": false
+  },
+  {
+    "id": "manner_question",
+    "name": "Manner-question expansion",
+    "status": "implemented_bounded",
+    "phase": "additional_45",
+    "required_assumption": null,
+    "requires_information_requests": false
+  },
+  {
+    "id": "material_instruction",
+    "name": "Material-construction restructuring",
+    "status": "implemented_bounded",
+    "phase": "previous_15",
+    "required_assumption": null,
+    "requires_information_requests": false
+  },
+  {
+    "id": "means_construction",
+    "name": "Means-construction restructuring",
+    "status": "implemented_bounded",
+    "phase": "additional_45",
+    "required_assumption": null,
+    "requires_information_requests": false
+  },
+  {
+    "id": "movement_membership",
+    "name": "Movement-membership construction",
+    "status": "implemented_bounded",
+    "phase": "additional_45",
+    "required_assumption": null,
+    "requires_information_requests": false
+  },
+  {
+    "id": "country_alias",
+    "name": "Named-entity alias substitution",
+    "status": "implemented_bounded",
+    "phase": "additional_45",
+    "required_assumption": null,
+    "requires_information_requests": false
+  },
+  {
+    "id": "narrative_perspective",
+    "name": "Narratological vocabulary substitution",
+    "status": "implemented_bounded",
+    "phase": "additional_45",
+    "required_assumption": null,
+    "requires_information_requests": false
+  },
+  {
+    "id": "continuous_contact",
+    "name": "Negative condition to maintained-state construction",
+    "status": "implemented_bounded",
+    "phase": "additional_45",
+    "required_assumption": "continuous_contact",
+    "requires_information_requests": false
+  },
+  {
+    "id": "negative_fronting",
+    "name": "Negative-adjunct fronting",
+    "status": "implemented_bounded",
+    "phase": "additional_45",
+    "required_assumption": null,
+    "requires_information_requests": false
+  },
+  {
+    "id": "numerical_one",
+    "name": "Numerical uniqueness construction",
+    "status": "implemented_bounded",
+    "phase": "additional_45",
+    "required_assumption": null,
+    "requires_information_requests": false
+  },
+  {
+    "id": "physical_state",
+    "name": "Physical-state construction",
+    "status": "implemented_bounded",
+    "phase": "additional_45",
+    "required_assumption": null,
+    "requires_information_requests": false
+  },
+  {
+    "id": "shared_possessive",
+    "name": "Possessive construction",
+    "status": "implemented_bounded",
+    "phase": "previous_15",
+    "required_assumption": null,
+    "requires_information_requests": false
+  },
+  {
+    "id": "density_property",
+    "name": "Property nominalization",
+    "status": "implemented_bounded",
+    "phase": "additional_45",
+    "required_assumption": null,
+    "requires_information_requests": false
+  },
+  {
+    "id": "reason_question",
+    "name": "Reason-question framing",
+    "status": "implemented_bounded",
+    "phase": "additional_45",
+    "required_assumption": null,
+    "requires_information_requests": false
+  },
+  {
+    "id": "perspective_alias",
+    "name": "Registered technical-term alias",
+    "status": "implemented_bounded",
+    "phase": "additional_45",
+    "required_assumption": null,
+    "requires_information_requests": false
+  },
+  {
+    "id": "alliance_system",
+    "name": "Relational noun-compound formation",
+    "status": "implemented_bounded",
+    "phase": "previous_15",
+    "required_assumption": null,
+    "requires_information_requests": false
+  },
+  {
+    "id": "resultative_transform",
+    "name": "Resultative construction substitution",
+    "status": "implemented_bounded",
+    "phase": "previous_15",
+    "required_assumption": null,
+    "requires_information_requests": false
+  },
+  {
+    "id": "role_question",
+    "name": "Role-question nominalization",
+    "status": "implemented_bounded",
+    "phase": "previous_15",
+    "required_assumption": null,
+    "requires_information_requests": false
+  },
+  {
+    "id": "symbolic_stand_for",
+    "name": "Sense-specific phrasal substitution",
+    "status": "implemented_bounded",
+    "phase": "previous_15",
+    "required_assumption": null,
+    "requires_information_requests": false
+  },
+  {
+    "id": "social_reshape",
+    "name": "Sense-specific verb substitution",
+    "status": "implemented_bounded",
+    "phase": "additional_45",
+    "required_assumption": null,
+    "requires_information_requests": false
+  },
+  {
+    "id": "shared_condition_questions",
+    "name": "Shared-condition question splitting",
+    "status": "implemented_bounded",
+    "phase": "additional_45",
+    "required_assumption": "generic_reference",
+    "requires_information_requests": false
+  },
+  {
+    "id": "period_coordination",
+    "name": "Shared-head coordination expansion",
+    "status": "implemented_bounded",
+    "phase": "additional_45",
+    "required_assumption": null,
+    "requires_information_requests": false
+  },
+  {
+    "id": "causal_fronting",
+    "name": "Subordinate-clause fronting",
+    "status": "implemented_bounded",
+    "phase": "additional_45",
+    "required_assumption": null,
+    "requires_information_requests": false
+  },
+  {
+    "id": "symbolic_meaning",
+    "name": "Symbolic-meaning construction",
+    "status": "implemented_bounded",
+    "phase": "additional_45",
+    "required_assumption": null,
+    "requires_information_requests": false
+  },
+  {
+    "id": "comparison_order",
+    "name": "Symmetric comparison ordering",
+    "status": "implemented_bounded",
+    "phase": "additional_45",
+    "required_assumption": null,
+    "requires_information_requests": false
+  },
+  {
+    "id": "temporal_prior",
+    "name": "Temporal adjective substitution",
+    "status": "implemented_bounded",
+    "phase": "additional_45",
+    "required_assumption": null,
+    "requires_information_requests": false
+  },
+  {
+    "id": "temporal_fronting",
+    "name": "Temporal-adjunct fronting",
+    "status": "implemented_bounded",
+    "phase": "additional_45",
+    "required_assumption": null,
+    "requires_information_requests": false
+  },
+  {
+    "id": "feature_order",
+    "name": "Unordered feature coordination",
+    "status": "implemented_bounded",
+    "phase": "additional_45",
+    "required_assumption": "unordered_coordination",
+    "requires_information_requests": false
+  },
+  {
+    "id": "target_order",
+    "name": "Unordered target coordination",
+    "status": "implemented_bounded",
+    "phase": "additional_45",
+    "required_assumption": "unordered_coordination",
+    "requires_information_requests": false
+  }
+]

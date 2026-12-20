@@ -29,10 +29,10 @@ def _implementation():
 
 
 @lru_cache(maxsize=8)
-def _engine(style, model, synonyms, disabled, information_requests=False):
+def _engine(style, model, synonyms, disabled, information_requests=False, assumptions=()):
     try:
         return _implementation().Paraphraser(style=style, model=model,
-                                            synonyms=synonyms, disabled=disabled, information_requests=information_requests)
+                                            synonyms=synonyms, disabled=disabled, information_requests=information_requests, assumptions=assumptions)
     except (ImportError, OSError) as exc:
         raise RuntimeError('Rephraser needs spaCy and an installed English model. '
                            'Install this project with .[rephraser], then run '
@@ -179,7 +179,7 @@ def _checked_candidates(result, text, *, candidates, pool, seed, selection,
 
 def rephrase(text, *, candidates=5, pool=3000, seed=None, style='balanced',
              model='en_core_web_sm', synonyms=True, disabled=(),
-             selection='composed', max_attempts=100, information_requests=False):
+             selection='composed', max_attempts=100, information_requests=False, assumptions=()):
     """Generate multiple alternatives, check each, and retry failures.
 
     Composed selection prefers compatible multi-operation paths, with random
@@ -200,7 +200,9 @@ def rephrase(text, *, candidates=5, pool=3000, seed=None, style='balanced',
     if style not in {'conservative','balanced','creative'}: raise ValueError('Unknown style')
     if seed is not None and type(seed) is not int: raise ValueError('seed must be an integer or None')
     disabled = tuple(sorted(set(disabled)))
-    engine = _engine(style,model,bool(synonyms),disabled,information_requests)
+    if isinstance(assumptions,str):raise ValueError('assumptions must be a list/tuple of named licenses')
+    assumptions=tuple(sorted(set(assumptions)))
+    engine = _engine(style,model,bool(synonyms),disabled,information_requests,assumptions)
     result = engine.analyze(text)
     identity = result.get(0).text
     identity_tokens_match = _tokens(identity) == _tokens(text)
@@ -214,7 +216,7 @@ def rephrase(text, *, candidates=5, pool=3000, seed=None, style='balanced',
         'configuration':{'style':style,'model':model,'synonyms':bool(synonyms),
                          'disabled':list(disabled),'candidate_pool_budget':pool,
                          'requested_candidates':candidates, 'selection':selection,
-                         'max_attempts':max_attempts, 'information_requests':information_requests},
+                         'max_attempts':max_attempts, 'information_requests':information_requests, 'assumptions':list(assumptions)},
         'selection':selection_report, 'attempts':attempts,
         'runtime':{'spacy_version':import_module('spacy').__version__,
                    'model_version':engine.nlp.meta.get('version'),

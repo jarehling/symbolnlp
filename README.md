@@ -390,3 +390,11 @@ rephraser, including role/comparison questions, shared possessives, intellectual
 and artistic constructions, and opt-in explanation requests. See [the full list,
 conditions and evaluation](docs/fifteen-rule-additions.md). In the schoolwork
 information-request evaluation, changed inputs increase from 42/60 to 54/60.
+
+All **60 named construction families** are now accounted for: 15 earlier
+families plus 45 additions. List their IDs, phases and required licenses with
+`python -m symbolnlp rewrite-rules`. See [the full registry, examples and
+conditions](docs/sixty-construction-families.md). Ambiguous semantic alternations
+require explicit named assumptions (`--assume`); they are off by default.
+The schoolwork evaluation now generates changed outputs for 60/60 entries,
+which measures coverage rather than verified meaning preservation.

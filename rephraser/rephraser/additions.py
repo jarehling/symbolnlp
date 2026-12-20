@@ -67,7 +67,7 @@ def edits(b, sent):
     if len(ts)>7 and words[:5]==['what','is','the','difference','between'] and words[-1]=='?':
         body=ts[5:-1]
         conjunctions=[i for i,t in enumerate(body) if t.lower_=='and']
-        if len(conjunctions)==1 and all(t.pos_ not in {'VERB','AUX','SCONJ'} and not t.is_punct for t in body):
+        if len(conjunctions)==1 and not any(t.like_num for t in body) and all(t.pos_ not in {'VERB','AUX','SCONJ'} and not t.is_punct for t in body):
             k=conjunctions[0]
             if k>0 and k<len(body)-1:
                 add('difference_question',0,len(ts),generated('how','do')+copied(body)+generated('differ','?'))
@@ -152,8 +152,11 @@ def edits(b, sent):
                 k=root.i-sent.start
                 finite=verb_form(root.lemma_,'past' if words[1]=='did' else 'pres3' if words[1]=='does' else 'base')
                 add('explanation_request',0,len(ts),generated('explain',words[0])+copied(ts[2:k])+generated(finite)+copied(ts[k+1:-1])+generated('.'))
+    from .remaining import edits as remaining_edits
+    out.extend(remaining_edits(b,sent))
     unique={}
     for e in out:
+        if any(b.doc[e.start].idx<end and b.doc[e.end-1].idx+len(b.doc[e.end-1])>start for start,end in quoted):continue
         key=(e.start,e.end,e.rule,tuple((t.text,t.orig) for t in e.tokens))
         unique.setdefault(key,e)
     return list(unique.values())

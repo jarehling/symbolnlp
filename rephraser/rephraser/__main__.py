@@ -34,12 +34,13 @@ def main(argv=None) -> int:
     ap.add_argument("--model", default="en_core_web_sm",
                     help="spaCy model (en_core_web_md/lg/trf parse more accurately)")
     ap.add_argument("--information-requests", action="store_true")
+    ap.add_argument("--assume", action="append", default=[])
     args = ap.parse_args(argv)
 
     extra = open(args.lexicon, encoding="utf-8").read() if args.lexicon else None
     disabled = [d.strip() for d in args.disable.split(",") if d.strip()]
     para = Paraphraser(style=args.style, model=args.model, extra_lexicon=extra, disabled=disabled,
-                       synonyms=not args.no_synonyms, information_requests=args.information_requests)
+                       synonyms=not args.no_synonyms, information_requests=args.information_requests, assumptions=args.assume)
 
     def run(text: str) -> None:
         r = para.analyze(text)

@@ -52,6 +52,7 @@ class Config:
     synonyms: bool = True
     disabled: frozenset = frozenset()   # names of rules to switch off
     information_requests: bool = False # explicit information-request conversion license
+    assumptions: frozenset = frozenset()
 
     @classmethod
     def for_style(cls, style: str) -> "Config":
