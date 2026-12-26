@@ -1,0 +1,8 @@
+{
+  "source": "data/prompts_codex_250.txt",
+  "baseline_commit": "63bfb2093d24f050cfe965615ebaf9440f7393f4",
+  "rule_development_rows": 200,
+  "validation_rows": 50,
+  "rule_gap_selection": "Only development rows were inspected to select construction families.",
+  "data_manifest": "data/prompts_codex_250.manifest.json"
+}

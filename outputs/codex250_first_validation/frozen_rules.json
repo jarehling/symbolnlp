@@ -1,0 +1,13 @@
+{
+  "frozen_at_utc": "2026-12-26T04:23:25.855456+00:00",
+  "data_sha256": "f3baaca9d6b3d0514ceefffcbc51e115d333e954dcf79e57eaefb6078d99153e",
+  "source_sha256": {
+    "rephraser/rephraser/general_directives.py": "30c90025c4e6e01989e7219792a5fc8ac49d5401d40dc4e00ef497efadc3b372",
+    "rephraser/rephraser/builder.py": "4b9d61aa09a50e63e8ec63c42ef2eb48ed0252a887d4779bee0b311e6e6a690c",
+    "rephraser/rephraser/rules.py": "1faee820c5359121694ab8ed01695985117310888f79d05749ae890b82d339d9",
+    "rephraser/rephraser/composition.py": "85649f1ae8a23c5ccc43680974a5d7ca45f05192fe2fbcc9db499d48bd475b3d",
+    "symbolnlp/rephraser_backend.py": "d75cd5f3a96787feb09edd96374c9ddaaf018e90216a2671f8f47aff1a1bbca5"
+  },
+  "selection": "composed; seed 0; 5 candidates; 100 attempts; information_requests enabled; no named assumptions",
+  "validation_policy": "Every fifth line reserved before baseline. Only development row texts/results inspected for selecting construction rules; validation aggregate coverage appeared in batch summaries. Same-author structured sample, not external validation."
+}

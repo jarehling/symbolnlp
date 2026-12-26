@@ -228,6 +228,15 @@ class Builder:
 
     def _lexical_allowed(self,t,lem,a):
         # These aliases have no validated equivalent sense in these frames.
+        if (lem,a) in {('town','city'),('city','town'),('approve','accept'),('road','route'),('price','cost'),('cost','price')}:return False
+        if lem=='odd' and t.head.lemma_.lower() in {'integer','number','digit'}:return False
+        if lem=='many' and t.i>0 and self.doc[t.i-1].lower_ in {'how','so','too','as'}:return False
+        if lem=='job' and a=='position' and not any(x.lemma_.lower() in {'employee','employer','salary','career','hiring','vacancy','employment'} for x in self.doc):return False
+        if lem=='help' and a=='assist' and any(c.dep_=='dobj' and c.right_edge.i+1<len(self.doc) and self.doc[c.right_edge.i+1].tag_=='VB' for c in t.children):return False
+        if lem=='help' and a=='assist' and any(c.dep_=='dobj' and any(x.dep_=='compound' for x in c.children) for c in t.children):return False
+        if lem=='help' and a=='assistance' and t.i+1<len(self.doc) and self.doc[t.i+1].lower_=='desk':return False
+        if lem=='help' and a=='assist' and any(c.dep_ in {'xcomp','ccomp'} and c.tag_=='VB' and not any(x.tag_=='TO' for x in c.children) for c in t.children):return False
+        if lem=='show' and a=='demonstrate' and (any(c.dep_=='dative' for c in t.children) or (any(c.dep_=='dobj' for c in t.children) and any(c.tag_ in {'WP','WRB'} for c in t.subtree))):return False
         if t.lemma_.lower()=='growth' and a=='expansion':return False
         if lem=='similar' and a=='alike' and any(x.lower_=='to' for x in t.children):return False
         if lem=='cook' and a=='prepare':

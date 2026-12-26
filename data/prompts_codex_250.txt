@@ -1,0 +1,250 @@
+Could you tell me why the printer keeps disconnecting?
+Please restart the laptop after saving your work.
+Help me find the folder that contains yesterday's backup.
+How can I connect this tablet to the office Wi-Fi?
+Which cable should I use for this monitor?
+Show the new employee how to reset a forgotten password.
+I need instructions for changing the default browser.
+Would you explain what this error message means?
+Before you unplug the router, check the status lights.
+Tell the help desk whether the problem affects every user.
+List the services that start automatically on this server.
+Find out how much disk space remains on the backup volume.
+Make sure the nightly backup completed successfully.
+What is the purpose of a reverse proxy?
+When should the expired certificate be replaced?
+Keep the old configuration until the replacement passes its checks.
+Describe the steps required to add a new user account.
+Is there a way to schedule this job without administrator privileges?
+After the update finishes, verify that the application starts.
+Ask the administrator which machines still need patches.
+Explain the difference between a list and a tuple in Python.
+Write a function that returns the smallest value in a sequence.
+Can you show me how to handle a missing configuration file?
+Refactor this loop without changing its output.
+Why does this function return an empty string?
+Check whether the input is valid before storing it.
+Give an example of a recursive function.
+Replace the repeated code with a helper function.
+What happens if two threads update the same counter?
+Document the assumptions made by this parser.
+Sort the records by date, from oldest to newest.
+Remove rows that have no customer identifier.
+How many entries contain a missing postal code?
+Summarize the sales figures for each quarter.
+Which column contains the measurement units?
+Calculate the average response time for each region.
+Show me the rows where the invoice total exceeds 500.
+Compare the median with the arithmetic mean.
+Make a copy of the original spreadsheet before editing it.
+Why might a sample average differ from the population average?
+Explain why password reuse creates a security risk.
+Turn on automatic updates for the team's laptops.
+Check that the backup can be restored in an isolated test environment.
+What should an employee do after receiving a suspicious attachment?
+Who is responsible for approving access to the payroll system?
+Describe how to report a lost work phone.
+Do not include passwords in the incident report.
+Review the account permissions and remove access that is no longer needed.
+Where should we store the recovery codes?
+Tell the security team when the unexpected login occurred.
+Draft a short message asking the team to confirm the meeting time.
+Could you give me a summary of the main decisions?
+Ask Jordan whether Friday afternoon is convenient.
+Make a list of the questions that remain unanswered.
+Which proposal best fits the client's stated requirements?
+Rewrite this paragraph so that a new colleague can understand it.
+Tell us what changed between the two versions.
+Set aside ten minutes for questions at the end.
+I would like you to explain the delay to the customer.
+Before making a decision, compare the two estimates.
+Find the area of a triangle with base 8 cm and height 5 cm.
+Show that the sum of two odd integers is even.
+What does the slope of this line represent?
+Solve the equation 3x + 7 = 22.
+Which fraction is greater, 3/4 or 5/8?
+Explain how you know that the two triangles are congruent.
+Give two examples of irrational numbers.
+Draw a graph of the relationship between distance and time.
+State the conditions under which this theorem applies.
+How would doubling the radius affect the area of a circle?
+Describe the forces acting on a book resting on a table.
+Why does a metal spoon feel colder than a wooden spoon?
+Calculate the speed of a cyclist who travels 120 meters in 20 seconds.
+Explain what happens to energy when a pendulum swings.
+Which object has the greater momentum?
+Use a diagram to show the direction of the electric field.
+Compare a series circuit with a parallel circuit.
+How can you tell whether the acceleration is constant?
+Write down the assumptions used in your calculation.
+What would happen to the current if the resistance increased?
+Explain the difference between an element and a compound.
+Balance the equation for the reaction between hydrogen and oxygen.
+What evidence suggests that a chemical reaction has occurred?
+Describe how temperature affects the rate of this reaction.
+Which solution has the lower pH?
+Give the names of the products formed in this reaction.
+Predict whether the salt will dissolve in water.
+Use the periodic table to identify the element with atomic number 12.
+How could you separate sand from a mixture of sand and salt?
+Record the color of the solution before adding the indicator.
+Explain how the structure of a leaf supports photosynthesis.
+Describe the role of the cell membrane.
+What is the function of red blood cells?
+Compare the life cycles of a butterfly and a frog.
+Which organ produces insulin?
+Give an example of an adaptation that helps an animal survive in a desert.
+Why is genetic variation important in a population?
+Label the parts of the flower shown in the diagram.
+Tell your lab partner how to use the microscope safely.
+How does a food web differ from a food chain?
+Explain why earthquakes are common near plate boundaries.
+Describe the process by which sediment becomes rock.
+What causes the seasons on Earth?
+Compare weathering with erosion.
+Which instrument measures atmospheric pressure?
+Sketch the water cycle and label its main stages.
+How can tree rings provide evidence about past climate?
+List three factors that influence the risk of flooding.
+Write a paragraph about the formation of a river delta.
+Why might two nearby towns receive different amounts of rainfall?
+Explain how the printing press affected the spread of ideas.
+Compare the goals of two reform movements you have studied.
+What were the main consequences of the treaty?
+Describe the conditions faced by workers during industrialization.
+Which sources would help you investigate everyday life in ancient Rome?
+Use evidence from the letters to support your interpretation.
+Put these events in chronological order.
+How did migration change the growth of the city?
+Write a short account of the causes of the uprising.
+Why might two historians interpret the same event differently?
+Explain the purpose of separating governmental powers.
+Describe how a bill becomes a law in this system.
+What is the difference between a right and a responsibility?
+Compare direct democracy with representative democracy.
+Who can vote in the election described in the passage?
+Give an example of a public service funded by local taxes.
+Identify the claim and the supporting evidence in the speech.
+How could citizens express disagreement with the proposed policy?
+Write a question you would ask a local council member.
+Which level of government is responsible for maintaining these roads?
+Explain how the narrator's point of view shapes the story.
+Describe the conflict between the two main characters.
+What does the locked door symbolize in this scene?
+Compare the opening and closing images of the poem.
+Which details suggest that the narrator is unreliable?
+Use a quotation to support your interpretation of the ending.
+Identify an example of irony in the passage.
+How does the setting contribute to the mood?
+Write a paragraph about the protagonist's changing priorities.
+Why does the author repeat this phrase?
+Revise the introduction to make the central claim clearer.
+Write a conclusion that follows from the evidence presented.
+Explain why this sentence is ambiguous.
+Combine these two sentences without losing any information.
+Which transition best expresses the relationship between these paragraphs?
+Give the essay a title that reflects its main argument.
+Remove unnecessary repetition from the second paragraph.
+Could you suggest a more precise verb for this sentence?
+Check whether each pronoun has a clear antecedent.
+Rewrite the instructions for an audience of younger students.
+Translate the following sentence into Spanish.
+Explain when to use the definite article in this example.
+Give the plural form of each noun in the list.
+Compare the meanings of these two expressions.
+Which syllable carries the stress in this word?
+Read the dialogue and identify the speaker's request.
+Write three sentences using the past tense.
+How would you greet a teacher in a formal letter?
+Tell your partner what you did over the weekend.
+What does this idiom mean in the context of the conversation?
+Explain how a shortage can affect the price of a product.
+Describe the opportunity cost of attending a training course.
+What is the difference between revenue and profit?
+Compare fixed costs with variable costs.
+Which household has the higher savings rate?
+Give an example of a good with a close substitute.
+Calculate the percentage change in the price index.
+How might an increase in interest rates affect borrowing?
+Write a short explanation of inflation for a younger student.
+Why might a business keep some cash in reserve?
+Describe the factors that influence where people settle.
+Explain how a mountain range can affect rainfall.
+What is the population density of the region shown on the map?
+Compare the transport networks of the two cities.
+Which direction would you travel to reach the harbor?
+Use the scale to estimate the distance between the villages.
+Identify the river that forms the eastern boundary.
+How has tourism changed employment in this coastal town?
+Write a paragraph about the advantages and disadvantages of urban growth.
+Where would you place a new clinic, and why?
+Describe how the artist uses contrast in this painting.
+Explain the effect of the repeated rhythm in the composition.
+What materials were used to make this sculpture?
+Compare the two performances in terms of tempo.
+Which colors dominate the foreground?
+Draw a still life using only straight lines.
+Choose a photograph and explain how its framing guides attention.
+How does the lighting change the atmosphere of the scene?
+Write a short review of the exhibition for the school newsletter.
+Give an example of symmetry in the design.
+Explain why the beam bends under the load.
+Describe how the design prevents water from entering the enclosure.
+What assumptions did you make when estimating the material cost?
+Compare the strength of the two joints.
+Which component limits the maximum operating temperature?
+Draw a diagram showing how the parts fit together.
+Calculate the volume of material needed for the model.
+How could the design be changed to reduce vibration?
+Record the dimensions before cutting the panels.
+Why is a safety margin included in the specification?
+Make a revision plan for the next two weeks.
+Summarize the chapter in your own words.
+What question would help you check your understanding of this topic?
+Compare your answer with the worked example.
+Which step in the solution needs further explanation?
+Give feedback that identifies one strength and one area for improvement.
+Divide the project into tasks that can be completed in one hour.
+How will you know whether your practice session was effective?
+Write down three things you learned from the experiment.
+Ask your teacher to clarify the final part of the assignment.
+Could you explain how to return a library book after closing time?
+Tell me where the nearest bus stop is.
+What time should we leave to arrive before the doors open?
+Please put the fragile items in a separate box.
+Which route avoids the steep hill?
+Make sure that the windows are closed before you leave.
+Give the visitor directions from the station to the museum.
+How can I keep the plants watered while I am away?
+Write a note asking the neighbors to move their car.
+Why does the kettle switch off before the water boils?
+Find a source that supports the claim about local air quality.
+Explain why the date of publication matters for this investigation.
+What information is missing from this citation?
+Compare the methods used in the two studies.
+Which source provides the strongest evidence for the claim?
+Keep a record of the search terms you use.
+Describe how the sample was selected.
+How might the wording of a survey question influence the answers?
+Write a brief explanation of the limitations of the data.
+Ask the librarian whether the archive includes newspapers from 1920.
+Teacher, could you explain why the denominator cannot be zero?
+Sam, please check whether the projector is connected.
+For the support technician: describe exactly when the screen freezes.
+Students, compare your predictions with the observed results.
+To the network administrator, which device assigns these addresses?
+Tell the class how you reached your conclusion.
+Ask the author what inspired the final chapter.
+Nurse, show the trainee where the sealed supplies are kept.
+Alex, write down the steps you followed.
+For the lab group: what evidence would contradict your hypothesis?
+Define biodiversity.
+Check the spelling.
+What changed?
+Why now?
+Whose notes are these?
+If the first test fails, repeat it after checking the connections.
+Do not delete the original files unless the backup has been verified.
+Explain whether the two results agree, and identify any assumptions you use.
+Given the same starting conditions, which model makes the more accurate prediction?
+List the risks, rank them by severity, and explain your top choice.

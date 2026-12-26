@@ -1,0 +1,1499 @@
+1. INPUT: Could you tell me why the printer keeps disconnecting?
+   BEFORE: Could you tell me why the printer keeps disconnecting?
+   AFTER: Please tell me why the printer keeps disconnecting.
+   STATUS: newly_changed
+   RULES: addition:indirect_information_request
+
+2. INPUT: Please restart the laptop after saving your work.
+   BEFORE: Please restart the laptop after saving your work.
+   AFTER: Please reboot the laptop after saving your work.
+   STATUS: newly_changed
+   RULES: addition:technical_restart
+
+3. INPUT: Help me find the folder that contains yesterday's backup.
+   BEFORE: Assist me find the folder which contains the backup of yesterday.
+   AFTER: Help me find the folder which contains the backup of yesterday.
+   STATUS: changed_both
+   RULES: that → which; possessive → 'of' phrase
+
+4. INPUT: How can I connect this tablet to the office Wi-Fi?
+   BEFORE: How can I link this tablet to the office Wi-Fi?
+   AFTER: Tell me in what way I can link this tablet to the office Wi-Fi.
+   STATUS: changed_both
+   RULES: addition:question_embedding; addition:manner_question; connect→link
+
+5. INPUT: Which cable should I use for this monitor?
+   BEFORE: Which cable should I employ for this monitor?
+   AFTER: Tell me which cable I should employ for this monitor.
+   STATUS: changed_both
+   RULES: addition:question_embedding; use→employ
+
+6. INPUT: Show the new employee how to reset a forgotten password.
+   BEFORE: Demonstrate the new worker how to reset a forgotten password.
+   AFTER: Demonstrate to the new worker how to reset a forgotten password.
+   STATUS: changed_both
+   RULES: addition:recipient_demonstration; employee→worker
+
+7. INPUT: I need instructions for changing the default browser.
+   BEFORE: I require instructions for modifying the default browser.
+   AFTER: I require instructions for modifying the default browser.
+   STATUS: changed_both
+   RULES: need→require; changing→modifying
+
+8. INPUT: Would you explain what this error message means?
+   BEFORE: Would you explain what this error message means?
+   AFTER: Please explain what this error message means.
+   STATUS: newly_changed
+   RULES: addition:indirect_information_request
+
+9. INPUT: Before you unplug the router, check the status lights.
+   BEFORE: Check the status lights before you unplug the router.
+   AFTER: Check the status lights before you unplug the router.
+   STATUS: changed_both
+   RULES: moved 'Before you unplug the…' to end
+
+10. INPUT: Tell the help desk whether the problem affects every user.
+   BEFORE: Tell the assistance desk whether every user is affected by the difficulty.
+   AFTER: Tell the help desk whether every user is affected by the difficulty.
+   STATUS: changed_both
+   RULES: passive voice; problem→difficulty
+
+11. INPUT: List the services that start automatically on this server.
+   BEFORE: List the services which commence automatically on this server.
+   AFTER: Provide a list of the services that commence automatically on this server.
+   STATUS: changed_both
+   RULES: addition:directive_listing; start→commence
+
+12. INPUT: Find out how much disk space remains on the backup volume.
+   BEFORE: Learn how much disk space stays on the backup volume.
+   AFTER: Learn how much disk space stays on the backup volume.
+   STATUS: changed_both
+   RULES: find out→learn; remain→stay
+
+13. INPUT: Make sure the nightly backup completed successfully.
+   BEFORE: Make sure the nightly backup successfully finished.
+   AFTER: Make sure the nightly backup successfully finished.
+   STATUS: changed_both
+   RULES: moved 'successfully' to mid; complete→finish
+
+14. INPUT: What is the purpose of a reverse proxy?
+   BEFORE: Explain what the aim of a reverse proxy is.
+   AFTER: Tell me what the aim of a reverse proxy is.
+   STATUS: changed_both
+   RULES: addition:question_embedding; purpose→aim
+
+15. INPUT: When should the expired certificate be replaced?
+   BEFORE: When should the expired certificate be replaced?
+   AFTER: Tell me when the expired certificate should be replaced.
+   STATUS: newly_changed
+   RULES: addition:question_embedding
+
+16. INPUT: Keep the old configuration until the replacement passes its checks.
+   BEFORE: Till the replacement passes its checks, keep the old configuration.
+   AFTER: Till the replacement passes its checks, keep the old configuration.
+   STATUS: changed_both
+   RULES: moved 'until the replacement passes…' to front; until→till
+
+17. INPUT: Describe the steps required to add a new user account.
+   BEFORE: Provide a description of the steps which are required to add a new user account.
+   AFTER: Provide a description of the steps which are required to add a new user account.
+   STATUS: changed_both
+   RULES: describe → give a description; participle → relative clause; relative pronoun 'which'
+
+18. INPUT: Is there a way to schedule this job without administrator privileges?
+   BEFORE: Is there a way to schedule this position without administrator privileges?
+   AFTER: Is it possible to schedule this job without administrator privileges?
+   STATUS: changed_both
+   RULES: addition:feasibility_query
+
+19. INPUT: After the update finishes, verify that the application starts.
+   BEFORE: After the update finishes, verify that the application commences.
+   AFTER: After the update finishes, verify that the application commences.
+   STATUS: changed_both
+   RULES: start→commence
+
+20. INPUT: Ask the administrator which machines still need patches.
+   BEFORE: Ask the administrator that machines still require patches.
+   AFTER: Inquire of the administrator which machines still require patches.
+   STATUS: changed_both
+   RULES: addition:recipient_inquiry; need→require
+
+21. INPUT: Explain the difference between a list and a tuple in Python.
+   BEFORE: Provide an explanation of the difference between a list and a tuple in Python.
+   AFTER: Provide an explanation of the difference between a list and a tuple in Python.
+   STATUS: changed_both
+   RULES: explain → give an explanation
+
+22. INPUT: Write a function that returns the smallest value in a sequence.
+   BEFORE: Write a function which returns the smallest value in a sequence.
+   AFTER: Write a function which returns the smallest value in a sequence.
+   STATUS: changed_both
+   RULES: that → which
+
+23. INPUT: Can you show me how to handle a missing configuration file?
+   BEFORE: Can you demonstrate me how to manage a missing configuration file?
+   AFTER: Please show me how to manage a missing configuration file.
+   STATUS: changed_both
+   RULES: addition:indirect_information_request; handle→manage
+
+24. INPUT: Refactor this loop without changing its output.
+   BEFORE: Refactor this loop without modifying its output.
+   AFTER: Refactor this loop without modifying its output.
+   STATUS: changed_both
+   RULES: changing→modifying
+
+25. INPUT: Why does this function return an empty string?
+   BEFORE: For what reason does this function return an empty string?
+   AFTER: Tell me for what reason this function returns an empty string.
+   STATUS: changed_both
+   RULES: addition:question_embedding; addition:reason_question
+
+26. INPUT: Check whether the input is valid before storing it.
+   BEFORE: Check whether the input is valid before storing it.
+   AFTER: Verify if the input is valid before storing it.
+   STATUS: newly_changed
+   RULES: addition:verification_directive; addition:embedded_polar
+
+27. INPUT: Give an example of a recursive function.
+   BEFORE: Give an instance of a recursive function.
+   AFTER: Provide an instance of a recursive function.
+   STATUS: changed_both
+   RULES: addition:informational_provision; example→instance
+
+28. INPUT: Replace the repeated code with a helper function.
+   BEFORE: Replace the repeated code with a helper function.
+   AFTER: Substitute a helper function for the repeated code.
+   STATUS: newly_changed
+   RULES: addition:replacement_converse
+
+29. INPUT: What happens if two threads update the same counter?
+   BEFORE: What occurs if the same counter is updated by two threads?
+   AFTER: Tell me what occurs if two threads update the same counter.
+   STATUS: changed_both
+   RULES: addition:question_embedding; happens→occurs
+
+30. INPUT: Document the assumptions made by this parser.
+   BEFORE: Document the assumptions which are made by this parser.
+   AFTER: Document the assumptions which are made by this parser.
+   STATUS: changed_both
+   RULES: participle → relative clause; relative pronoun 'which'
+
+31. INPUT: Sort the records by date, from oldest to newest.
+   BEFORE: Sort the records by date, from oldest to newest.
+   AFTER: Order the records by date, from oldest to newest.
+   STATUS: newly_changed
+   RULES: addition:data_ordering
+
+32. INPUT: Remove rows that have no customer identifier.
+   BEFORE: Remove rows which have no client identifier.
+   AFTER: Remove rows which have no client identifier.
+   STATUS: changed_both
+   RULES: that → which; customer→client
+
+33. INPUT: How many entries contain a missing postal code?
+   BEFORE: How numerous entries contain a missing postal code?
+   AFTER: Tell me how many entries contain a missing postal code.
+   STATUS: changed_both
+   RULES: addition:question_embedding
+
+34. INPUT: Summarize the sales figures for each quarter.
+   BEFORE: For each quarter, summarize the sales figures.
+   AFTER: Provide a summary of the sales figures for each quarter.
+   STATUS: changed_both
+   RULES: addition:directive_summary
+
+35. INPUT: Which column contains the measurement units?
+   BEFORE: Which column contains the measurement units?
+   AFTER: Tell me which column contains the measurement units.
+   STATUS: newly_changed
+   RULES: addition:question_embedding
+
+36. INPUT: Calculate the average response time for each region.
+   BEFORE: Compute the average response time for each area.
+   AFTER: Compute the average response time for each area.
+   STATUS: changed_both
+   RULES: calculate→compute; region→area
+
+37. INPUT: Show me the rows where the invoice total exceeds 500.
+   BEFORE: Show the rows where the invoice total exceeds 500 to me.
+   AFTER: Point out to me the rows where the invoice total exceeds 500.
+   STATUS: changed_both
+   RULES: addition:recipient_demonstration
+
+38. INPUT: Compare the median with the arithmetic mean.
+   BEFORE: Compare the median with the arithmetic mean.
+   AFTER: Make a comparison between the median and the arithmetic mean.
+   STATUS: newly_changed
+   RULES: addition:comparison_request
+
+39. INPUT: Make a copy of the original spreadsheet before editing it.
+   BEFORE: Before editing it, make a copy of the original spreadsheet.
+   AFTER: Before editing it, make a copy of the original spreadsheet.
+   STATUS: changed_both
+   RULES: moved 'before editing it' to front
+
+40. INPUT: Why might a sample average differ from the population average?
+   BEFORE: Why might a sample average differ from the population average?
+   AFTER: Tell me why a sample average might differ from the population average.
+   STATUS: newly_changed
+   RULES: addition:question_embedding
+
+41. INPUT: Explain why password reuse creates a security risk.
+   BEFORE: Explain why a security risk is generated by password reuse.
+   AFTER: Provide an explanation of why password reuse generates a security risk.
+   STATUS: changed_both
+   RULES: addition:directive_explanation; creates→generates
+
+42. INPUT: Turn on automatic updates for the team's laptops.
+   BEFORE: Turn on automatic updates for the laptops of the team.
+   AFTER: Turn on automatic updates for the laptops of the team.
+   STATUS: changed_both
+   RULES: possessive → 'of' phrase
+
+43. INPUT: Check that the backup can be restored in an isolated test environment.
+   BEFORE: Check that the backup can be restored in an isolated test environment.
+   AFTER: Verify that the backup can be restored in an isolated test environment.
+   STATUS: newly_changed
+   RULES: addition:verification_directive
+
+44. INPUT: What should an employee do after receiving a suspicious attachment?
+   BEFORE: What should a worker do after getting a suspicious attachment?
+   AFTER: Tell me what a worker should do after getting a suspicious attachment.
+   STATUS: changed_both
+   RULES: addition:question_embedding; employee→worker; receiving→getting
+
+45. INPUT: Who is responsible for approving access to the payroll system?
+   BEFORE: Who is responsible for accepting access to the payroll system?
+   AFTER: Tell me who is responsible for approving access to the payroll system.
+   STATUS: changed_both
+   RULES: addition:question_embedding
+
+46. INPUT: Describe how to report a lost work phone.
+   BEFORE: Describe how to report a lost work phone.
+   AFTER: Provide a description of how to report a lost work phone.
+   STATUS: newly_changed
+   RULES: addition:directive_description
+
+47. INPUT: Do not include passwords in the incident report.
+   BEFORE: Do not include passwords in the incident report.
+   AFTER: Leave passwords out of the incident report.
+   STATUS: newly_changed
+   RULES: addition:negative_inclusion
+
+48. INPUT: Review the account permissions and remove access that is no longer needed.
+   BEFORE: Carry out a review of the account permissions and remove access which is no longer required.
+   AFTER: Carry out a review of the account permissions and remove access which is no longer required.
+   STATUS: changed_both
+   RULES: review → conduct a review; that → which; need→require
+
+49. INPUT: Where should we store the recovery codes?
+   BEFORE: Where should we store the recovery codes?
+   AFTER: Tell me at what location we should store the recovery codes.
+   STATUS: newly_changed
+   RULES: addition:question_embedding; addition:spatial_query
+
+50. INPUT: Tell the security team when the unexpected login occurred.
+   BEFORE: Tell the security team when the unexpected login happened.
+   AFTER: Let the security team know when the unexpected login happened.
+   STATUS: changed_both
+   RULES: addition:recipient_information; occurred→happened
+
+51. INPUT: Draft a short message asking the team to confirm the meeting time.
+   BEFORE: Draft a short message which is asking the team to verify the meeting time.
+   AFTER: Draft a short message which is asking the team to verify the meeting time.
+   STATUS: changed_both
+   RULES: participle → relative clause; relative pronoun 'which'; confirm→verify
+
+52. INPUT: Could you give me a summary of the main decisions?
+   BEFORE: Could you give me a summary of the principal decisions?
+   AFTER: Could you give me a summary of the principal decisions?
+   STATUS: changed_both
+   RULES: main→principal
+
+53. INPUT: Ask Jordan whether Friday afternoon is convenient.
+   BEFORE: Ask Jordan whether Friday afternoon is convenient.
+   AFTER: Inquire of Jordan if Friday afternoon is convenient.
+   STATUS: newly_changed
+   RULES: addition:recipient_inquiry; addition:embedded_polar
+
+54. INPUT: Make a list of the questions that remain unanswered.
+   BEFORE: Make a list of the queries which stay unanswered.
+   AFTER: Make a list of the queries which stay unanswered.
+   STATUS: changed_both
+   RULES: questions→queries; that → which; remain→stay
+
+55. INPUT: Which proposal best fits the client's stated requirements?
+   BEFORE: Which proposal best fits the customer's stated requirements?
+   AFTER: Tell me which proposal best fits the customer's stated requirements.
+   STATUS: changed_both
+   RULES: addition:question_embedding; client→customer
+
+56. INPUT: Rewrite this paragraph so that a new colleague can understand it.
+   BEFORE: Rewrite this paragraph so that a new colleague can grasp it.
+   AFTER: Rewrite this paragraph so that a new colleague can grasp it.
+   STATUS: changed_both
+   RULES: understand→grasp
+
+57. INPUT: Tell us what changed between the two versions.
+   BEFORE: Tell us what changed between the two versions.
+   AFTER: Let us know what changed between the two versions.
+   STATUS: newly_changed
+   RULES: addition:recipient_information
+
+58. INPUT: Set aside ten minutes for questions at the end.
+   BEFORE: Ten minutes, set aside for queries at the end.
+   AFTER: Ten minutes, set aside for queries at the end.
+   STATUS: changed_both
+   RULES: moved 'ten minutes' to front; questions→queries
+
+59. INPUT: I would like you to explain the delay to the customer.
+   BEFORE: I would like you providing an explanation of the delay to the client.
+   AFTER: I would like you to provide an explanation of the delay to the client.
+   STATUS: changed_both
+   RULES: explain → give an explanation; customer→client
+
+60. INPUT: Before making a decision, compare the two estimates.
+   BEFORE: Compare the two estimates before making a decision.
+   AFTER: Before making a decision, make a comparison of the two estimates.
+   STATUS: changed_both
+   RULES: addition:comparison_request
+
+61. INPUT: Find the area of a triangle with base 8 cm and height 5 cm.
+   BEFORE: Find the area of a triangle with base 8 cm and height 5 cm.
+   AFTER: Determine the area of a triangle with base 8 cm and height 5 cm.
+   STATUS: newly_changed
+   RULES: addition:quantitative_determination
+
+62. INPUT: Show that the sum of two odd integers is even.
+   BEFORE: Demonstrate that the sum of two unusual integers is even.
+   AFTER: Demonstrate that the sum of two odd integers is even.
+   STATUS: changed_both
+   RULES: show→demonstrate
+
+63. INPUT: What does the slope of this line represent?
+   BEFORE: What does the slope of this line represent?
+   AFTER: What is represented by the slope of this line?
+   STATUS: newly_changed
+   RULES: addition:interrogative_passive
+
+64. INPUT: Solve the equation 3x + 7 = 22.
+   BEFORE: Resolve the equation 3x + 7 = 22.
+   AFTER: Resolve the equation 3x + 7 = 22.
+   STATUS: changed_both
+   RULES: solve→resolve
+
+65. INPUT: Which fraction is greater, 3/4 or 5/8?
+   BEFORE: Which fraction is greater, 3/4 or 5/8?
+   AFTER: Tell me which fraction is greater, 3/4 or 5/8.
+   STATUS: newly_changed
+   RULES: addition:question_embedding
+
+66. INPUT: Explain how you know that the two triangles are congruent.
+   BEFORE: Explain how you know the two triangles are congruent.
+   AFTER: Provide an explanation of how you know that the two triangles are congruent.
+   STATUS: changed_both
+   RULES: addition:directive_explanation
+
+67. INPUT: Give two examples of irrational numbers.
+   BEFORE: Give 2 instances of irrational numbers.
+   AFTER: Provide 2 instances of irrational numbers.
+   STATUS: changed_both
+   RULES: addition:informational_provision; addition:cardinal_rendering; examples→instances
+
+68. INPUT: Draw a graph of the relationship between distance and time.
+   BEFORE: Draw a graph of the relationship between distance and time.
+   AFTER: Produce a graph of the relationship between distance and time.
+   STATUS: newly_changed
+   RULES: addition:graph_drawing
+
+69. INPUT: State the conditions under which this theorem applies.
+   BEFORE: State the conditions which under which this theorem applies.
+   AFTER: Provide a statement of the conditions under which this theorem applies.
+   STATUS: changed_both
+   RULES: addition:directive_statement
+
+70. INPUT: How would doubling the radius affect the area of a circle?
+   BEFORE: How would doubling the radius affect the area of a circle?
+   AFTER: In what way would doubling the radius affect the area of a circle?
+   STATUS: newly_changed
+   RULES: addition:manner_question
+
+71. INPUT: Describe the forces acting on a book resting on a table.
+   BEFORE: Provide a description of the forces acting on a book which is taking a rest on a table.
+   AFTER: Provide a description of the forces acting on a book which is resting on a table.
+   STATUS: changed_both
+   RULES: describe → give a description; participle → relative clause; relative pronoun 'which'
+
+72. INPUT: Why does a metal spoon feel colder than a wooden spoon?
+   BEFORE: For what reason does a metal spoon feel colder than a wooden spoon?
+   AFTER: Tell me for what reason a metal spoon feels colder than a wooden spoon.
+   STATUS: changed_both
+   RULES: addition:question_embedding; addition:reason_question
+
+73. INPUT: Calculate the speed of a cyclist who travels 120 meters in 20 seconds.
+   BEFORE: Compute the speed of a cyclist that travels 120 meters in 20 seconds.
+   AFTER: Compute the speed of a cyclist that travels 120 meters in 20 seconds.
+   STATUS: changed_both
+   RULES: calculate→compute; who → that
+
+74. INPUT: Explain what happens to energy when a pendulum swings.
+   BEFORE: Explain what happens to energy when a pendulum swings.
+   AFTER: Provide an explanation of what happens to energy when a pendulum swings.
+   STATUS: newly_changed
+   RULES: addition:directive_explanation
+
+75. INPUT: Which object has the greater momentum?
+   BEFORE: Which object has the greater momentum?
+   AFTER: Tell me which object has the greater momentum.
+   STATUS: newly_changed
+   RULES: addition:question_embedding
+
+76. INPUT: Use a diagram to show the direction of the electric field.
+   BEFORE: Make use of a diagram to demonstrate the direction of the electric field.
+   AFTER: Make use of a diagram to demonstrate the direction of the electric field.
+   STATUS: changed_both
+   RULES: addition:make_use_of; show→demonstrate
+
+77. INPUT: Compare a series circuit with a parallel circuit.
+   BEFORE: Compare a series circuit with a parallel circuit.
+   AFTER: Make a comparison between a series circuit and a parallel circuit.
+   STATUS: newly_changed
+   RULES: addition:comparison_request
+
+78. INPUT: How can you tell whether the acceleration is constant?
+   BEFORE: How can you tell whether the acceleration is constant?
+   AFTER: Tell me in what way you can determine if the acceleration is constant.
+   STATUS: newly_changed
+   RULES: addition:question_embedding; addition:manner_question; addition:discernment_tell; addition:embedded_polar
+
+79. INPUT: Write down the assumptions used in your calculation.
+   BEFORE: Write down the assumptions which are employed in your calculation.
+   AFTER: Write down the assumptions which are employed in your calculation.
+   STATUS: changed_both
+   RULES: participle → relative clause; relative pronoun 'which'; use→employ
+
+80. INPUT: What would happen to the current if the resistance increased?
+   BEFORE: What would happen to the current if the resistance grew?
+   AFTER: Tell me what would happen to the current if the resistance grew.
+   STATUS: changed_both
+   RULES: addition:question_embedding; increased→grew
+
+81. INPUT: Explain the difference between an element and a compound.
+   BEFORE: Provide an explanation of the difference between an element and a compound.
+   AFTER: Provide an explanation of the difference between an element and a compound.
+   STATUS: changed_both
+   RULES: explain → give an explanation
+
+82. INPUT: Balance the equation for the reaction between hydrogen and oxygen.
+   BEFORE: Balance the equation for the reaction between hydrogen and oxygen.
+   AFTER: Put the equation for the reaction between hydrogen and oxygen into balanced form.
+   STATUS: newly_changed
+   RULES: addition:equation_balancing
+
+83. INPUT: What evidence suggests that a chemical reaction has occurred?
+   BEFORE: What evidence indicates that a chemical reaction has happened?
+   AFTER: Tell me what evidence indicates that a chemical reaction has happened.
+   STATUS: changed_both
+   RULES: addition:question_embedding; suggests→indicates; occurred→happened
+
+84. INPUT: Describe how temperature affects the rate of this reaction.
+   BEFORE: Describe how the rate of this reaction is affected by temperature.
+   AFTER: Provide a description of how temperature affects the rate of this reaction.
+   STATUS: changed_both
+   RULES: addition:directive_description
+
+85. INPUT: Which solution has the lower pH?
+   BEFORE: Which solution has the lower pH?
+   AFTER: Tell me which solution has the lower pH.
+   STATUS: newly_changed
+   RULES: addition:question_embedding
+
+86. INPUT: Give the names of the products formed in this reaction.
+   BEFORE: Give the names of the products which are formed in this reaction.
+   AFTER: Give the names of the products which are formed in this reaction.
+   STATUS: changed_both
+   RULES: participle → relative clause; relative pronoun 'which'
+
+87. INPUT: Predict whether the salt will dissolve in water.
+   BEFORE: Predict whether the salt will dissolve in water.
+   AFTER: Make a prediction about whether the salt will dissolve in water.
+   STATUS: newly_changed
+   RULES: addition:directive_prediction
+
+88. INPUT: Use the periodic table to identify the element with atomic number 12.
+   BEFORE: Make use of the periodic table to identify the element with atomic number 12.
+   AFTER: Make use of the periodic table to identify the element with atomic number 12.
+   STATUS: changed_both
+   RULES: addition:make_use_of
+
+89. INPUT: How could you separate sand from a mixture of sand and salt?
+   BEFORE: How could you separate sand from a mixture of sand and salt?
+   AFTER: Tell me in what way you could separate sand from a mixture of sand and salt.
+   STATUS: newly_changed
+   RULES: addition:question_embedding; addition:manner_question
+
+90. INPUT: Record the color of the solution before adding the indicator.
+   BEFORE: Before adding the indicator, record the color of the solution.
+   AFTER: Before adding the indicator, record the color of the solution.
+   STATUS: changed_both
+   RULES: moved 'before adding the indicator' to front
+
+91. INPUT: Explain how the structure of a leaf supports photosynthesis.
+   BEFORE: Explain how photosynthesis is supported by the structure of a leaf.
+   AFTER: Provide an explanation of how the structure of a leaf supports photosynthesis.
+   STATUS: changed_both
+   RULES: addition:directive_explanation
+
+92. INPUT: Describe the role of the cell membrane.
+   BEFORE: Provide a description of the role of the cell membrane.
+   AFTER: Provide a description of the role of the cell membrane.
+   STATUS: changed_both
+   RULES: describe → give a description
+
+93. INPUT: What is the function of red blood cells?
+   BEFORE: Explain what the function of red blood cells is.
+   AFTER: Tell me what the function of red blood cells is.
+   STATUS: changed_both
+   RULES: addition:question_embedding
+
+94. INPUT: Compare the life cycles of a butterfly and a frog.
+   BEFORE: Compare the life cycles of a butterfly and a frog.
+   AFTER: Make a comparison of the life cycles of a butterfly and a frog.
+   STATUS: newly_changed
+   RULES: addition:comparison_request
+
+95. INPUT: Which organ produces insulin?
+   BEFORE: Which organ produces insulin?
+   AFTER: Tell me which organ produces insulin.
+   STATUS: newly_changed
+   RULES: addition:question_embedding
+
+96. INPUT: Give an example of an adaptation that helps an animal survive in a desert.
+   BEFORE: Give an instance of an adaptation which assists an animal survive in a desert.
+   AFTER: Provide an instance of an adaptation that helps an animal survive in a desert.
+   STATUS: changed_both
+   RULES: addition:informational_provision; example→instance
+
+97. INPUT: Why is genetic variation important in a population?
+   BEFORE: Explain for what reason genetic variation is significant in a population.
+   AFTER: Explain for what reason genetic variation is significant in a population.
+   STATUS: changed_both
+   RULES: addition:copular_embedding; addition:reason_question; important→significant
+
+98. INPUT: Label the parts of the flower shown in the diagram.
+   BEFORE: Label the portions of the flower which is demonstrated in the diagram.
+   AFTER: Label the portions of the flower which is demonstrated in the diagram.
+   STATUS: changed_both
+   RULES: parts→portions; participle → relative clause; relative pronoun 'which'; show→demonstrate
+
+99. INPUT: Tell your lab partner how to use the microscope safely.
+   BEFORE: Tell your lab partner how to employ the microscope safely.
+   AFTER: Let your lab partner know how to employ the microscope safely.
+   STATUS: changed_both
+   RULES: addition:recipient_information; use→employ
+
+100. INPUT: How does a food web differ from a food chain?
+   BEFORE: In what way does a food web differ from a food chain?
+   AFTER: In what way does a food web differ from a food chain?
+   STATUS: changed_both
+   RULES: addition:manner_question
+
+101. INPUT: Explain why earthquakes are common near plate boundaries.
+   BEFORE: Explain why earthquakes are common near plate boundaries.
+   AFTER: Provide an explanation of why earthquakes are common near plate boundaries.
+   STATUS: newly_changed
+   RULES: addition:directive_explanation
+
+102. INPUT: Describe the process by which sediment becomes rock.
+   BEFORE: Give a description of the process by which sediment becomes rock.
+   AFTER: Provide a description of the process by which sediment becomes rock.
+   STATUS: changed_both
+   RULES: describe → give a description
+
+103. INPUT: What causes the seasons on Earth?
+   BEFORE: What brings about the seasons on Earth?
+   AFTER: Tell me what brings about the seasons on Earth.
+   STATUS: changed_both
+   RULES: addition:question_embedding; causes→brings about
+
+104. INPUT: Compare weathering with erosion.
+   BEFORE: Compare weathering with erosion.
+   AFTER: Make a comparison between weathering and erosion.
+   STATUS: newly_changed
+   RULES: addition:comparison_request
+
+105. INPUT: Which instrument measures atmospheric pressure?
+   BEFORE: Which instrument measures atmospheric pressure?
+   AFTER: Tell me which instrument measures atmospheric pressure.
+   STATUS: newly_changed
+   RULES: addition:question_embedding
+
+106. INPUT: Sketch the water cycle and label its main stages.
+   BEFORE: Sketch the water cycle and label its principal stages.
+   AFTER: Sketch the water cycle and label its principal stages.
+   STATUS: changed_both
+   RULES: main→principal
+
+107. INPUT: How can tree rings provide evidence about past climate?
+   BEFORE: How can tree rings supply evidence about past climate?
+   AFTER: Tell me in what way tree rings can supply evidence about past climate.
+   STATUS: changed_both
+   RULES: addition:question_embedding; addition:manner_question; provide→supply
+
+108. INPUT: List three factors that influence the risk of flooding.
+   BEFORE: List three factors which influence the risk of flooding.
+   AFTER: List three factors which influence the risk of flooding.
+   STATUS: changed_both
+   RULES: that → which
+
+109. INPUT: Write a paragraph about the formation of a river delta.
+   BEFORE: Write a paragraph about the formation of a river delta.
+   AFTER: Compose a paragraph about the formation of a river delta.
+   STATUS: newly_changed
+   RULES: addition:text_composition
+
+110. INPUT: Why might two nearby towns receive different amounts of rainfall?
+   BEFORE: Why might two nearby cities get different quantities of rainfall?
+   AFTER: Tell me why two nearby towns might get different quantities of rainfall.
+   STATUS: changed_both
+   RULES: addition:question_embedding; receive→get; amounts→quantities
+
+111. INPUT: Explain how the printing press affected the spread of ideas.
+   BEFORE: Explain how the spread of notions was affected by the printing press.
+   AFTER: Provide an explanation of how the printing press affected the spread of notions.
+   STATUS: changed_both
+   RULES: addition:directive_explanation; ideas→notions
+
+112. INPUT: Compare the goals of two reform movements you have studied.
+   BEFORE: Compare the objectives of two reform movements which you have studied.
+   AFTER: Compare the objectives of two reform movements which you have studied.
+   STATUS: changed_both
+   RULES: goals→objectives; added relative pronoun; relative pronoun 'which'
+
+113. INPUT: What were the main consequences of the treaty?
+   BEFORE: Explain what the principal consequences of the treaty were.
+   AFTER: Tell me what the primary consequences of the treaty were.
+   STATUS: changed_both
+   RULES: addition:question_embedding; main→primary
+
+114. INPUT: Describe the conditions faced by workers during industrialization.
+   BEFORE: Provide a description of the conditions which are faced by employees during industrialization.
+   AFTER: Provide a description of the conditions which are faced by employees during industrialization.
+   STATUS: changed_both
+   RULES: describe → give a description; participle → relative clause; relative pronoun 'which'; workers→employees
+
+115. INPUT: Which sources would help you investigate everyday life in ancient Rome?
+   BEFORE: Which sources would assist you look into everyday life in ancient Rome?
+   AFTER: Tell me which sources would help you look into everyday life in ancient Rome.
+   STATUS: changed_both
+   RULES: addition:question_embedding; investigate→look into
+
+116. INPUT: Use evidence from the letters to support your interpretation.
+   BEFORE: Employ evidence from the letters to support your interpretation.
+   AFTER: Employ evidence from the letters to support your interpretation.
+   STATUS: changed_both
+   RULES: Use→employ
+
+117. INPUT: Put these events in chronological order.
+   BEFORE: Place these events in chronological order.
+   AFTER: Place these events in chronological order.
+   STATUS: changed_both
+   RULES: put→place
+
+118. INPUT: How did migration change the growth of the city?
+   BEFORE: In what way did migration modify the growth of the city?
+   AFTER: In what way did migration modify the growth of the city?
+   STATUS: changed_both
+   RULES: addition:manner_question; change→modify
+
+119. INPUT: Write a short account of the causes of the uprising.
+   BEFORE: Write a short account of the causes of the uprising.
+   AFTER: Compose a short account of the causes of the uprising.
+   STATUS: newly_changed
+   RULES: addition:text_composition
+
+120. INPUT: Why might two historians interpret the same event differently?
+   BEFORE: Why might two historians interpret the same event differently?
+   AFTER: Tell me why two historians might interpret the same event differently.
+   STATUS: newly_changed
+   RULES: addition:question_embedding
+
+121. INPUT: Explain the purpose of separating governmental powers.
+   BEFORE: Provide an explanation of the aim of separating governmental powers.
+   AFTER: Provide an explanation of the aim of separating governmental powers.
+   STATUS: changed_both
+   RULES: explain → give an explanation; purpose→aim
+
+122. INPUT: Describe how a bill becomes a law in this system.
+   BEFORE: Describe how a bill becomes a law in this system.
+   AFTER: Provide a description of how a bill becomes a law in this system.
+   STATUS: newly_changed
+   RULES: addition:directive_description
+
+123. INPUT: What is the difference between a right and a responsibility?
+   BEFORE: What difference is there between a responsibility and a right?
+   AFTER: Tell me what the difference between a responsibility and a right is.
+   STATUS: changed_both
+   RULES: addition:question_embedding; addition:comparison_order
+
+124. INPUT: Compare direct democracy with representative democracy.
+   BEFORE: Compare direct democracy with representative democracy.
+   AFTER: Make a comparison between direct democracy and representative democracy.
+   STATUS: newly_changed
+   RULES: addition:comparison_request
+
+125. INPUT: Who can vote in the election described in the passage?
+   BEFORE: Who can vote in the election which is described in the passage?
+   AFTER: Who can vote in the election which is described in the passage?
+   STATUS: changed_both
+   RULES: participle → relative clause; relative pronoun 'which'
+
+126. INPUT: Give an example of a public service funded by local taxes.
+   BEFORE: Give an instance of a public service which is funded by local taxes.
+   AFTER: Give an instance of a public service which is funded by local taxes.
+   STATUS: changed_both
+   RULES: example→instance; participle → relative clause; relative pronoun 'which'
+
+127. INPUT: Identify the claim and the supporting evidence in the speech.
+   BEFORE: Identify the claim and the supporting evidence in the speech.
+   AFTER: Point out the claim and the supporting evidence in the speech.
+   STATUS: newly_changed
+   RULES: addition:evidence_identification
+
+128. INPUT: How could citizens express disagreement with the proposed policy?
+   BEFORE: How could citizens express disagreement with the suggested policy?
+   AFTER: Tell me in what way citizens could express disagreement with the suggested policy.
+   STATUS: changed_both
+   RULES: addition:question_embedding; addition:manner_question; proposed→suggested
+
+129. INPUT: Write a question you would ask a local council member.
+   BEFORE: Write a query you would ask a local council member.
+   AFTER: Write a query you would ask a local council member.
+   STATUS: changed_both
+   RULES: question→query
+
+130. INPUT: Which level of government is responsible for maintaining these roads?
+   BEFORE: Which level of government is responsible for maintaining these routes?
+   AFTER: Tell me which level of government is responsible for maintaining these roads.
+   STATUS: changed_both
+   RULES: addition:question_embedding
+
+131. INPUT: Explain how the narrator's point of view shapes the story.
+   BEFORE: Explain how the narrator's perspective shapes the story.
+   AFTER: Provide an explanation of how the narrator's perspective shapes the story.
+   STATUS: changed_both
+   RULES: addition:directive_explanation; addition:narrative_perspective
+
+132. INPUT: Describe the conflict between the two main characters.
+   BEFORE: Provide a description of the conflict between the two primary characters.
+   AFTER: Provide a description of the conflict between the two primary characters.
+   STATUS: changed_both
+   RULES: addition:directive_description; main→primary
+
+133. INPUT: What does the locked door symbolize in this scene?
+   BEFORE: What is symbolized by the locked door in this scene?
+   AFTER: What is symbolized by the locked door in this scene?
+   STATUS: changed_both
+   RULES: addition:wh_patient_passive
+
+134. INPUT: Compare the opening and closing images of the poem.
+   BEFORE: Compare the opening and closing pictures of the poem.
+   AFTER: Make a comparison of the opening and closing pictures of the poem.
+   STATUS: changed_both
+   RULES: addition:comparison_request; images→pictures
+
+135. INPUT: Which details suggest that the narrator is unreliable?
+   BEFORE: Which details indicate that the narrator isn't reliable?
+   AFTER: Which details indicate that the narrator isn't reliable?
+   STATUS: changed_both
+   RULES: suggest→indicate; unreliable → not reliable; contracted 'not'
+
+136. INPUT: Use a quotation to support your interpretation of the ending.
+   BEFORE: Make use of a quotation to support your interpretation of the ending.
+   AFTER: Make use of a quotation to support your interpretation of the ending.
+   STATUS: changed_both
+   RULES: addition:make_use_of
+
+137. INPUT: Identify an example of irony in the passage.
+   BEFORE: Identify an instance of irony in the passage.
+   AFTER: Identify an instance of irony in the passage.
+   STATUS: changed_both
+   RULES: example→instance
+
+138. INPUT: How does the setting contribute to the mood?
+   BEFORE: In what way does the setting contribute to the mood?
+   AFTER: Tell me in what way the setting contributes to the mood.
+   STATUS: changed_both
+   RULES: addition:question_embedding; addition:manner_question
+
+139. INPUT: Write a paragraph about the protagonist's changing priorities.
+   BEFORE: Write a paragraph about the changing priorities of the protagonist.
+   AFTER: Compose a paragraph about the protagonist's changing priorities.
+   STATUS: changed_both
+   RULES: addition:text_composition
+
+140. INPUT: Why does the author repeat this phrase?
+   BEFORE: For what reason does the writer repeat this phrase?
+   AFTER: Tell me for what reason the writer repeats this phrase.
+   STATUS: changed_both
+   RULES: addition:question_embedding; addition:reason_question; author→writer
+
+141. INPUT: Revise the introduction to make the central claim clearer.
+   BEFORE: Revise the introduction to make the central claim clearer.
+   AFTER: Make revisions to the introduction to make the central claim clearer.
+   STATUS: newly_changed
+   RULES: addition:directive_revision
+
+142. INPUT: Write a conclusion that follows from the evidence presented.
+   BEFORE: Write a conclusion which follows from the evidence which is presented.
+   AFTER: Write a conclusion which follows from the evidence which is presented.
+   STATUS: changed_both
+   RULES: that → which; participle → relative clause; relative pronoun 'which'
+
+143. INPUT: Explain why this sentence is ambiguous.
+   BEFORE: Explain why this sentence is ambiguous.
+   AFTER: Provide an explanation of why this sentence is ambiguous.
+   STATUS: newly_changed
+   RULES: addition:directive_explanation
+
+144. INPUT: Combine these two sentences without losing any information.
+   BEFORE: Combine these two sentences without losing any information.
+   AFTER: Join these two sentences without losing any information.
+   STATUS: newly_changed
+   RULES: addition:text_combination
+
+145. INPUT: Which transition best expresses the relationship between these paragraphs?
+   BEFORE: Which transition best expresses the relationship between these paragraphs?
+   AFTER: Tell me which transition best expresses the relationship between these paragraphs.
+   STATUS: newly_changed
+   RULES: addition:question_embedding
+
+146. INPUT: Give the essay a title that reflects its main argument.
+   BEFORE: Give a title which reflects its principal argument to the essay.
+   AFTER: Give a title which reflects its principal argument to the essay.
+   STATUS: changed_both
+   RULES: double object → 'to' phrase; that → which; main→principal
+
+147. INPUT: Remove unnecessary repetition from the second paragraph.
+   BEFORE: Remove unnecessary repetition from the second paragraph.
+   AFTER: Eliminate unnecessary repetition from the second paragraph.
+   STATUS: newly_changed
+   RULES: addition:redundancy_elimination
+
+148. INPUT: Could you suggest a more precise verb for this sentence?
+   BEFORE: Could you propose a more exact verb for this sentence?
+   AFTER: Could you propose a more exact verb for this sentence?
+   STATUS: changed_both
+   RULES: suggest→propose; precise→exact
+
+149. INPUT: Check whether each pronoun has a clear antecedent.
+   BEFORE: Check whether each pronoun has a clear antecedent.
+   AFTER: Verify if each pronoun has a clear antecedent.
+   STATUS: newly_changed
+   RULES: addition:verification_directive; addition:embedded_polar
+
+150. INPUT: Rewrite the instructions for an audience of younger students.
+   BEFORE: Rewrite the instructions for an audience of younger pupils.
+   AFTER: Rewrite the instructions for an audience of younger pupils.
+   STATUS: changed_both
+   RULES: students→pupils
+
+151. INPUT: Translate the following sentence into Spanish.
+   BEFORE: Translate the following sentence into Spanish.
+   AFTER: Provide a translation of the following sentence into Spanish.
+   STATUS: newly_changed
+   RULES: addition:directive_translation
+
+152. INPUT: Explain when to use the definite article in this example.
+   BEFORE: When to employ the definite article in this instance, explain.
+   AFTER: Provide an explanation of when to employ the definite article in this instance.
+   STATUS: changed_both
+   RULES: addition:directive_explanation; use→employ; example→instance
+
+153. INPUT: Give the plural form of each noun in the list.
+   BEFORE: Give the plural form of each noun in the list.
+   AFTER: Provide the plural form of each noun in the list.
+   STATUS: newly_changed
+   RULES: addition:informational_provision
+
+154. INPUT: Compare the meanings of these two expressions.
+   BEFORE: Compare the meanings of these two expressions.
+   AFTER: Make a comparison of the meanings of these two expressions.
+   STATUS: newly_changed
+   RULES: addition:comparison_request
+
+155. INPUT: Which syllable carries the stress in this word?
+   BEFORE: Which syllable carries the stress in this word?
+   AFTER: Tell me which syllable carries the stress in this word.
+   STATUS: newly_changed
+   RULES: addition:question_embedding
+
+156. INPUT: Read the dialogue and identify the speaker's request.
+   BEFORE: Read the dialogue and identify the request of the speaker.
+   AFTER: Read the dialogue and identify the request of the speaker.
+   STATUS: changed_both
+   RULES: possessive → 'of' phrase
+
+157. INPUT: Write three sentences using the past tense.
+   BEFORE: Write three sentences employing the past tense.
+   AFTER: Compose three sentences employing the past tense.
+   STATUS: changed_both
+   RULES: addition:text_composition; using→employing
+
+158. INPUT: How would you greet a teacher in a formal letter?
+   BEFORE: How would you greet an instructor in a formal letter?
+   AFTER: Tell me in what way you would greet an instructor in a formal letter.
+   STATUS: changed_both
+   RULES: addition:question_embedding; addition:manner_question; teacher→instructor
+
+159. INPUT: Tell your partner what you did over the weekend.
+   BEFORE: Tell your partner what you did over the weekend.
+   AFTER: Let your partner know what you did over the weekend.
+   STATUS: newly_changed
+   RULES: addition:recipient_information
+
+160. INPUT: What does this idiom mean in the context of the conversation?
+   BEFORE: What does this idiom mean in the context of the conversation?
+   AFTER: What is the meaning of this idiom in the context of the conversation?
+   STATUS: newly_changed
+   RULES: addition:symbolic_meaning
+
+161. INPUT: Explain how a shortage can affect the price of a product.
+   BEFORE: Explain how the cost of a product can be affected by a shortage.
+   AFTER: Provide an explanation of how a shortage can affect the price of a product.
+   STATUS: changed_both
+   RULES: addition:directive_explanation
+
+162. INPUT: Describe the opportunity cost of attending a training course.
+   BEFORE: Provide a description of the opportunity cost of attending a training course.
+   AFTER: Provide a description of the opportunity cost of attending a training course.
+   STATUS: changed_both
+   RULES: describe → give a description
+
+163. INPUT: What is the difference between revenue and profit?
+   BEFORE: What difference is there between profit and revenue?
+   AFTER: Tell me what the difference between profit and revenue is.
+   STATUS: changed_both
+   RULES: addition:question_embedding; addition:comparison_order
+
+164. INPUT: Compare fixed costs with variable costs.
+   BEFORE: Compare fixed costs with variable costs.
+   AFTER: Make a comparison between fixed costs and variable costs.
+   STATUS: newly_changed
+   RULES: addition:comparison_request
+
+165. INPUT: Which household has the higher savings rate?
+   BEFORE: Which household has the higher savings rate?
+   AFTER: Tell me which household has the higher savings rate.
+   STATUS: newly_changed
+   RULES: addition:question_embedding
+
+166. INPUT: Give an example of a good with a close substitute.
+   BEFORE: Give an instance of a good with a close substitute.
+   AFTER: Provide an instance of a good with a close substitute.
+   STATUS: changed_both
+   RULES: addition:informational_provision; example→instance
+
+167. INPUT: Calculate the percentage change in the price index.
+   BEFORE: Compute the percentage change in the price index.
+   AFTER: Compute the percentage change in the price index.
+   STATUS: changed_both
+   RULES: calculate→compute
+
+168. INPUT: How might an increase in interest rates affect borrowing?
+   BEFORE: How might a growth in interest rates affect borrowing?
+   AFTER: Tell me in what way a growth in interest rates might affect borrowing.
+   STATUS: changed_both
+   RULES: addition:question_embedding; addition:manner_question; increase→growth
+
+169. INPUT: Write a short explanation of inflation for a younger student.
+   BEFORE: Write a short explanation of inflation for a younger pupil.
+   AFTER: Compose a short explanation of inflation for a younger pupil.
+   STATUS: changed_both
+   RULES: addition:text_composition; student→pupil
+
+170. INPUT: Why might a business keep some cash in reserve?
+   BEFORE: Why might a business keep some cash in reserve?
+   AFTER: Tell me why a business might keep some cash in reserve.
+   STATUS: newly_changed
+   RULES: addition:question_embedding
+
+171. INPUT: Describe the factors that influence where people settle.
+   BEFORE: Provide a description of the factors that influence where people settle.
+   AFTER: Provide a description of the factors that influence where people settle.
+   STATUS: changed_both
+   RULES: describe → give a description
+
+172. INPUT: Explain how a mountain range can affect rainfall.
+   BEFORE: Explain how rainfall can be affected by a mountain range.
+   AFTER: Provide an explanation of how a mountain range can affect rainfall.
+   STATUS: changed_both
+   RULES: addition:directive_explanation
+
+173. INPUT: What is the population density of the region shown on the map?
+   BEFORE: Explain what the population density of the area demonstrated on the map is.
+   AFTER: Tell me what the population density of the area demonstrated on the map is.
+   STATUS: changed_both
+   RULES: addition:question_embedding; region→area; shown→demonstrated
+
+174. INPUT: Compare the transport networks of the two cities.
+   BEFORE: Compare the transport networks of the two cities.
+   AFTER: Make a comparison of the transport networks of the two cities.
+   STATUS: newly_changed
+   RULES: addition:comparison_request
+
+175. INPUT: Which direction would you travel to reach the harbor?
+   BEFORE: Which direction would you travel to reach the harbor?
+   AFTER: Tell me which direction you would travel to reach the harbor.
+   STATUS: newly_changed
+   RULES: addition:question_embedding
+
+176. INPUT: Use the scale to estimate the distance between the villages.
+   BEFORE: Make use of the scale to estimate the distance between the villages.
+   AFTER: Make use of the scale to estimate the distance between the villages.
+   STATUS: changed_both
+   RULES: addition:make_use_of
+
+177. INPUT: Identify the river that forms the eastern boundary.
+   BEFORE: Identify the river which forms the eastern boundary.
+   AFTER: Identify the river which forms the eastern boundary.
+   STATUS: changed_both
+   RULES: that → which
+
+178. INPUT: How has tourism changed employment in this coastal town?
+   BEFORE: How has tourism modified employment in this coastal city?
+   AFTER: How has tourism modified employment in this coastal town?
+   STATUS: changed_both
+   RULES: changed→modified
+
+179. INPUT: Write a paragraph about the advantages and disadvantages of urban growth.
+   BEFORE: Write a paragraph about the benefits and drawbacks of urban growth.
+   AFTER: Compose a paragraph about the benefits and drawbacks of urban growth.
+   STATUS: changed_both
+   RULES: addition:text_composition; advantages→benefits; disadvantages→drawbacks
+
+180. INPUT: Where would you place a new clinic, and why?
+   BEFORE: Where would you put a new clinic, and why?
+   AFTER: Where would you put a new clinic, and why?
+   STATUS: changed_both
+   RULES: place→put
+
+181. INPUT: Describe how the artist uses contrast in this painting.
+   BEFORE: Describe how contrast is employed by the artist in this painting.
+   AFTER: Provide a description of how the artist employs contrast in this painting.
+   STATUS: changed_both
+   RULES: addition:directive_description; uses→employs
+
+182. INPUT: Explain the effect of the repeated rhythm in the composition.
+   BEFORE: Provide an explanation of the impact of the repeated rhythm in the composition.
+   AFTER: Provide an explanation of the impact of the repeated rhythm in the composition.
+   STATUS: changed_both
+   RULES: explain → give an explanation; effect→impact
+
+183. INPUT: What materials were used to make this sculpture?
+   BEFORE: What materials were made use of to make this sculpture?
+   AFTER: Tell me what materials were made use of to make this sculpture.
+   STATUS: changed_both
+   RULES: addition:question_embedding; addition:make_use_of
+
+184. INPUT: Compare the two performances in terms of tempo.
+   BEFORE: Compare the two performances in terms of tempo.
+   AFTER: Make a comparison of the two performances in terms of tempo.
+   STATUS: newly_changed
+   RULES: addition:comparison_request
+
+185. INPUT: Which colors dominate the foreground?
+   BEFORE: Which colors dominate the foreground?
+   AFTER: Tell me which colors dominate the foreground.
+   STATUS: newly_changed
+   RULES: addition:question_embedding
+
+186. INPUT: Draw a still life using only straight lines.
+   BEFORE: Draw a still life which is employing only straight lines.
+   AFTER: Draw a still life employing only straight lines.
+   STATUS: changed_both
+   RULES: using→employing
+
+187. INPUT: Choose a photograph and explain how its framing guides attention.
+   BEFORE: Select a photo and explain how attention is guided by its framing.
+   AFTER: Select a photo and provide an explanation of how its framing guides attention.
+   STATUS: changed_both
+   RULES: Choose→select; photograph→photo; addition:directive_explanation
+
+188. INPUT: How does the lighting change the atmosphere of the scene?
+   BEFORE: In what way does the lighting modify the atmosphere of the scene?
+   AFTER: In what way does the lighting modify the atmosphere of the scene?
+   STATUS: changed_both
+   RULES: addition:manner_question; change→modify
+
+189. INPUT: Write a short review of the exhibition for the school newsletter.
+   BEFORE: Write a short review of the exhibition for the school newsletter.
+   AFTER: Compose a short review of the exhibition for the school newsletter.
+   STATUS: newly_changed
+   RULES: addition:text_composition
+
+190. INPUT: Give an example of symmetry in the design.
+   BEFORE: Give an instance of symmetry in the design.
+   AFTER: Provide an instance of symmetry in the design.
+   STATUS: changed_both
+   RULES: addition:informational_provision; example→instance
+
+191. INPUT: Explain why the beam bends under the load.
+   BEFORE: Explain why the beam bends under the load.
+   AFTER: Provide an explanation of why the beam bends under the load.
+   STATUS: newly_changed
+   RULES: addition:directive_explanation
+
+192. INPUT: Describe how the design prevents water from entering the enclosure.
+   BEFORE: Describe how water is stopped by the design from going into the enclosure.
+   AFTER: Provide a description of how the design stops water from going into the enclosure.
+   STATUS: changed_both
+   RULES: addition:directive_description; prevents→stops; entering→going into
+
+193. INPUT: What assumptions did you make when estimating the material cost?
+   BEFORE: When estimating the material cost, what assumptions did you make?
+   AFTER: Tell me what assumptions you made when estimating the material cost.
+   STATUS: changed_both
+   RULES: addition:question_embedding
+
+194. INPUT: Compare the strength of the two joints.
+   BEFORE: Compare the strength of the two joints.
+   AFTER: Make a comparison of the strength of the two joints.
+   STATUS: newly_changed
+   RULES: addition:comparison_request
+
+195. INPUT: Which component limits the maximum operating temperature?
+   BEFORE: Which component limits the maximum operating temperature?
+   AFTER: Tell me which component limits the maximum operating temperature.
+   STATUS: newly_changed
+   RULES: addition:question_embedding
+
+196. INPUT: Draw a diagram showing how the parts fit together.
+   BEFORE: Draw a diagram which is demonstrating how the portions fit together.
+   AFTER: Draw a diagram which is demonstrating how the portions fit together.
+   STATUS: changed_both
+   RULES: participle → relative clause; relative pronoun 'which'; show→demonstrate; parts→portions
+
+197. INPUT: Calculate the volume of material needed for the model.
+   BEFORE: Compute the volume of material which is required for the model.
+   AFTER: Compute the volume of material which is required for the model.
+   STATUS: changed_both
+   RULES: calculate→compute; participle → relative clause; relative pronoun 'which'; need→require
+
+198. INPUT: How could the design be changed to reduce vibration?
+   BEFORE: How could the design be changed to lower vibration?
+   AFTER: Tell me in what way the design could be changed to lower vibration.
+   STATUS: changed_both
+   RULES: addition:question_embedding; addition:manner_question; reduce→lower
+
+199. INPUT: Record the dimensions before cutting the panels.
+   BEFORE: Before cutting the panels, record the dimensions.
+   AFTER: Before cutting the panels, record the dimensions.
+   STATUS: changed_both
+   RULES: moved 'before cutting the panels' to front
+
+200. INPUT: Why is a safety margin included in the specification?
+   BEFORE: Why is a safety margin which is included in the specification?
+   AFTER: For what reason is a safety margin included in the specification?
+   STATUS: changed_both
+   RULES: addition:reason_question
+
+201. INPUT: Make a revision plan for the next two weeks.
+   BEFORE: Make a revision plan for the next 2 weeks.
+   AFTER: Make a revision plan for the next 2 weeks.
+   STATUS: changed_both
+   RULES: addition:cardinal_rendering
+
+202. INPUT: Summarize the chapter in your own words.
+   BEFORE: Summarize the chapter in your own words.
+   AFTER: Provide a summary of the chapter in your own words.
+   STATUS: newly_changed
+   RULES: addition:directive_summary
+
+203. INPUT: What question would help you check your understanding of this topic?
+   BEFORE: What query would assist you check your comprehension of this topic?
+   AFTER: Tell me what query would help you check your comprehension of this topic.
+   STATUS: changed_both
+   RULES: addition:question_embedding; question→query; understanding→comprehension
+
+204. INPUT: Compare your answer with the worked example.
+   BEFORE: Compare your answer with the worked instance.
+   AFTER: Make a comparison between your answer and the worked instance.
+   STATUS: changed_both
+   RULES: addition:comparison_request; example→instance
+
+205. INPUT: Which step in the solution needs further explanation?
+   BEFORE: Which step in the solution requires further explanation?
+   AFTER: Tell me which step in the solution requires further explanation.
+   STATUS: changed_both
+   RULES: addition:question_embedding; needs→requires
+
+206. INPUT: Give feedback that identifies one strength and one area for improvement.
+   BEFORE: Give feedback which identifies one strength and one area for improvement.
+   AFTER: Give feedback which identifies one strength and one area for improvement.
+   STATUS: changed_both
+   RULES: that → which
+
+207. INPUT: Divide the project into tasks that can be completed in one hour.
+   BEFORE: Split the project into tasks which can be finished in one hour.
+   AFTER: Split the project into tasks which can be finished in one hour.
+   STATUS: changed_both
+   RULES: divide→split; that → which; complete→finish
+
+208. INPUT: How will you know whether your practice session was effective?
+   BEFORE: How will you know whether your practice session was effective?
+   AFTER: Tell me in what way you will know if your practice session was effective.
+   STATUS: newly_changed
+   RULES: addition:question_embedding; addition:manner_question; addition:embedded_polar
+
+209. INPUT: Write down three things you learned from the experiment.
+   BEFORE: Write down three things which you learned from the experiment.
+   AFTER: Write down three things which you learned from the experiment.
+   STATUS: changed_both
+   RULES: added relative pronoun; relative pronoun 'which'
+
+210. INPUT: Ask your teacher to clarify the final part of the assignment.
+   BEFORE: Ask your instructor to clarify the last portion of the assignment.
+   AFTER: Ask your instructor to clarify the last portion of the assignment.
+   STATUS: changed_both
+   RULES: teacher→instructor; final→last; part→portion
+
+211. INPUT: Could you explain how to return a library book after closing time?
+   BEFORE: Could you explain how to return a library book after closing time?
+   AFTER: Please explain how to return a library book after closing time.
+   STATUS: newly_changed
+   RULES: addition:indirect_information_request
+
+212. INPUT: Tell me where the nearest bus stop is.
+   BEFORE: Tell me where the nearest bus stop is.
+   AFTER: Let me know where the nearest bus stop is.
+   STATUS: newly_changed
+   RULES: addition:recipient_information
+
+213. INPUT: What time should we leave to arrive before the doors open?
+   BEFORE: What time should we leave to arrive before the doors open?
+   AFTER: Tell me at what time we should leave to arrive before the doors open.
+   STATUS: newly_changed
+   RULES: addition:question_embedding; addition:temporal_query
+
+214. INPUT: Please put the fragile items in a separate box.
+   BEFORE: Please place the fragile items in a separate box.
+   AFTER: Please place the fragile items in a separate box.
+   STATUS: changed_both
+   RULES: put→place
+
+215. INPUT: Which route avoids the steep hill?
+   BEFORE: Which route avoids the steep hill?
+   AFTER: Tell me which route avoids the steep hill.
+   STATUS: newly_changed
+   RULES: addition:question_embedding
+
+216. INPUT: Make sure that the windows are closed before you leave.
+   BEFORE: Make certain that the windows are closed before you depart.
+   AFTER: Make certain that the windows are closed before you depart.
+   STATUS: changed_both
+   RULES: sure→certain; leave→depart
+
+217. INPUT: Give the visitor directions from the station to the museum.
+   BEFORE: Give the visitor directions from the station to the museum.
+   AFTER: Provide the visitor with directions from the station to the museum.
+   STATUS: newly_changed
+   RULES: addition:informational_provision
+
+218. INPUT: How can I keep the plants watered while I am away?
+   BEFORE: How can I keep the plants watered while I am away?
+   AFTER: Tell me in what way I can keep the plants watered while I am away.
+   STATUS: newly_changed
+   RULES: addition:question_embedding; addition:manner_question
+
+219. INPUT: Write a note asking the neighbors to move their car.
+   BEFORE: Write a note asking the neighbors to move their automobile.
+   AFTER: Compose a note asking the neighbors to move their automobile.
+   STATUS: changed_both
+   RULES: addition:text_composition; car→automobile
+
+220. INPUT: Why does the kettle switch off before the water boils?
+   BEFORE: For what reason does the kettle switch off before the water boils?
+   AFTER: Tell me for what reason the kettle switches off before the water boils.
+   STATUS: changed_both
+   RULES: addition:question_embedding; addition:reason_question
+
+221. INPUT: Find a source that supports the claim about local air quality.
+   BEFORE: Find a source which supports the claim about local air quality.
+   AFTER: Find a source which supports the claim about local air quality.
+   STATUS: changed_both
+   RULES: that → which
+
+222. INPUT: Explain why the date of publication matters for this investigation.
+   BEFORE: Provide an explanation of why the date of publication matters for this investigation.
+   AFTER: Provide an explanation of why the date of publication matters for this investigation.
+   STATUS: changed_both
+   RULES: explain → give an explanation
+
+223. INPUT: What information is missing from this citation?
+   BEFORE: What information is missing from this citation?
+   AFTER: Tell me what information is absent from this citation.
+   STATUS: newly_changed
+   RULES: addition:question_embedding; addition:absence_predicate
+
+224. INPUT: Compare the methods used in the two studies.
+   BEFORE: Compare the approaches which are employed in the two studies.
+   AFTER: Compare the approaches which are employed in the two studies.
+   STATUS: changed_both
+   RULES: methods→approaches; participle → relative clause; relative pronoun 'which'; use→employ
+
+225. INPUT: Which source provides the strongest evidence for the claim?
+   BEFORE: Which source supplies the strongest evidence for the claim?
+   AFTER: Tell me which source supplies the strongest evidence for the claim.
+   STATUS: changed_both
+   RULES: addition:question_embedding; provides→supplies
+
+226. INPUT: Keep a record of the search terms you use.
+   BEFORE: Keep a record of the search terms which you employ.
+   AFTER: Keep a record of the search terms which you employ.
+   STATUS: changed_both
+   RULES: added relative pronoun; relative pronoun 'which'; use→employ
+
+227. INPUT: Describe how the sample was selected.
+   BEFORE: Describe how the sample was chosen.
+   AFTER: Provide a description of how the sample was chosen.
+   STATUS: changed_both
+   RULES: addition:directive_description; selected→chosen
+
+228. INPUT: How might the wording of a survey question influence the answers?
+   BEFORE: How might the wording of a survey question influence the answers?
+   AFTER: In what way might the wording of a survey question influence the answers?
+   STATUS: newly_changed
+   RULES: addition:manner_question
+
+229. INPUT: Write a brief explanation of the limitations of the data.
+   BEFORE: Write a brief explanation of the limitations of the data.
+   AFTER: Compose a brief explanation of the limitations of the data.
+   STATUS: newly_changed
+   RULES: addition:text_composition
+
+230. INPUT: Ask the librarian whether the archive includes newspapers from 1920.
+   BEFORE: Ask the librarian whether the archive includes newspapers from 1920.
+   AFTER: Inquire of the librarian if the archive includes newspapers from 1920.
+   STATUS: newly_changed
+   RULES: addition:recipient_inquiry; addition:embedded_polar
+
+231. INPUT: Teacher, could you explain why the denominator cannot be zero?
+   BEFORE: Instructor, could you explain why the denominator can't be zero?
+   AFTER: Instructor, please explain why the denominator cannot be zero.
+   STATUS: changed_both
+   RULES: Teacher→instructor; addition:indirect_information_request
+
+232. INPUT: Sam, please check whether the projector is connected.
+   BEFORE: Sam, please check whether the projector is linked.
+   AFTER: Sam, please verify if the projector is linked.
+   STATUS: changed_both
+   RULES: addition:verification_directive; addition:embedded_polar; connected→linked
+
+233. INPUT: For the support technician: describe exactly when the screen freezes.
+   BEFORE: For the support technician: describe exactly when the screen freezes.
+   AFTER: For the support technician: provide a description of exactly when the screen freezes.
+   STATUS: newly_changed
+   RULES: addition:directive_description
+
+234. INPUT: Students, compare your predictions with the observed results.
+   BEFORE: Pupils, compare your predictions with the observed outcomes.
+   AFTER: Pupils, compare your predictions with the observed outcomes.
+   STATUS: changed_both
+   RULES: Students→pupils; results→outcomes
+
+235. INPUT: To the network administrator, which device assigns these addresses?
+   BEFORE: To the network administrator, which device assigns these addresses?
+   AFTER: To the network administrator, tell me which device assigns these addresses.
+   STATUS: newly_changed
+   RULES: addition:question_embedding
+
+236. INPUT: Tell the class how you reached your conclusion.
+   BEFORE: Tell the class how you reached your conclusion.
+   AFTER: Let the class know how you reached your conclusion.
+   STATUS: newly_changed
+   RULES: addition:recipient_information
+
+237. INPUT: Ask the author what inspired the final chapter.
+   BEFORE: Ask the writer the last chapter was inspired by what.
+   AFTER: Inquire of the writer what inspired the last chapter.
+   STATUS: changed_both
+   RULES: addition:recipient_inquiry; author→writer; final→last
+
+238. INPUT: Nurse, show the trainee where the sealed supplies are kept.
+   BEFORE: Nurse, demonstrate the trainee where the sealed supplies are kept.
+   AFTER: Nurse, point out to the trainee where the sealed supplies are kept.
+   STATUS: changed_both
+   RULES: addition:recipient_demonstration
+
+239. INPUT: Alex, write down the steps you followed.
+   BEFORE: Alex, write down the steps which you followed.
+   AFTER: Alex, write down the steps which you followed.
+   STATUS: changed_both
+   RULES: added relative pronoun; relative pronoun 'which'
+
+240. INPUT: For the lab group: what evidence would contradict your hypothesis?
+   BEFORE: For the lab group: what evidence would contradict your hypothesis?
+   AFTER: For the lab group: tell me what evidence would contradict your hypothesis.
+   STATUS: newly_changed
+   RULES: addition:question_embedding
+
+241. INPUT: Define biodiversity.
+   BEFORE: Define biodiversity.
+   AFTER: Give a definition of biodiversity.
+   STATUS: newly_changed
+   RULES: addition:directive_definition
+
+242. INPUT: Check the spelling.
+   BEFORE: Check the spelling.
+   AFTER: Verify the spelling.
+   STATUS: newly_changed
+   RULES: addition:verification_directive
+
+243. INPUT: What changed?
+   BEFORE: What changed?
+   AFTER: Tell me what became different.
+   STATUS: newly_changed
+   RULES: addition:question_embedding; addition:intransitive_change
+
+244. INPUT: Why now?
+   BEFORE: Why now?
+   AFTER: Why at this time?
+   STATUS: newly_changed
+   RULES: addition:elliptical_time
+
+245. INPUT: Whose notes are these?
+   BEFORE: Whose notes are these?
+   AFTER: Tell me whose notes these are.
+   STATUS: newly_changed
+   RULES: addition:question_embedding
+
+246. INPUT: If the first test fails, repeat it after checking the connections.
+   BEFORE: If the first test fails, repeat it after checking the connections.
+   AFTER: If the first test fails, do it again after checking the connections.
+   STATUS: newly_changed
+   RULES: addition:action_repetition
+
+247. INPUT: Do not delete the original files unless the backup has been verified.
+   BEFORE: Do not delete the original files if the backup hasn't been verified.
+   AFTER: Do not delete the original files if the backup hasn't been verified.
+   STATUS: changed_both
+   RULES: unless → if … not; contracted 'not'
+
+248. INPUT: Explain whether the two results agree, and identify any assumptions you use.
+   BEFORE: Explain whether the two outcomes agree, and identify any assumptions which you employ.
+   AFTER: Provide an explanation of whether the two outcomes agree, and point out any assumptions you employ.
+   STATUS: changed_both
+   RULES: addition:directive_explanation; results→outcomes; addition:evidence_identification; use→employ
+
+249. INPUT: Given the same starting conditions, which model makes the more accurate prediction?
+   BEFORE: Given the same starting conditions, which model makes the more correct prediction?
+   AFTER: Given the same starting conditions, which model makes the more correct prediction?
+   STATUS: changed_both
+   RULES: accurate→correct
+
+250. INPUT: List the risks, rank them by severity, and explain your top choice.
+   BEFORE: List the risks, rank them by severity, and provide an explanation of your top option.
+   AFTER: List the risks, rank them by severity, and provide an explanation of your top option.
+   STATUS: changed_both
+   RULES: explain → give an explanation; choice→option

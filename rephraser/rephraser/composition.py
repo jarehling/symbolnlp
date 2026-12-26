@@ -2,7 +2,7 @@
 from .lattice import Alt, Lit, Seq
 
 # A copied question slot cannot become a directive under a question wrapper.
-MOOD_CHANGERS={'explanation_request','copular_embedding','prefixed_embedding'}
+MOOD_CHANGERS={'explanation_request','copular_embedding','prefixed_embedding','question_embedding'}
 INCOMPATIBLE_CHILDREN={
     'shared_possessive':{'possessor_distribution'},
     'shared_condition_questions':{'possessor_distribution','paired_correlative'},

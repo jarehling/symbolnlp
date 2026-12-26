@@ -1,0 +1,85 @@
+1. Could you tell me why the printer keeps disconnecting?
+2. Please restart the laptop after saving your work.
+8. Would you explain what this error message means?
+15. When should the expired certificate be replaced?
+26. Check whether the input is valid before storing it.
+28. Replace the repeated code with a helper function.
+31. Sort the records by date, from oldest to newest.
+35. Which column contains the measurement units?
+38. Compare the median with the arithmetic mean.
+40. Why might a sample average differ from the population average?
+43. Check that the backup can be restored in an isolated test environment.
+46. Describe how to report a lost work phone.
+47. Do not include passwords in the incident report.
+49. Where should we store the recovery codes?
+53. Ask Jordan whether Friday afternoon is convenient.
+57. Tell us what changed between the two versions.
+61. Find the area of a triangle with base 8 cm and height 5 cm.
+63. What does the slope of this line represent?
+65. Which fraction is greater, 3/4 or 5/8?
+68. Draw a graph of the relationship between distance and time.
+70. How would doubling the radius affect the area of a circle?
+74. Explain what happens to energy when a pendulum swings.
+75. Which object has the greater momentum?
+77. Compare a series circuit with a parallel circuit.
+78. How can you tell whether the acceleration is constant?
+82. Balance the equation for the reaction between hydrogen and oxygen.
+85. Which solution has the lower pH?
+87. Predict whether the salt will dissolve in water.
+89. How could you separate sand from a mixture of sand and salt?
+94. Compare the life cycles of a butterfly and a frog.
+95. Which organ produces insulin?
+101. Explain why earthquakes are common near plate boundaries.
+104. Compare weathering with erosion.
+105. Which instrument measures atmospheric pressure?
+109. Write a paragraph about the formation of a river delta.
+119. Write a short account of the causes of the uprising.
+120. Why might two historians interpret the same event differently?
+122. Describe how a bill becomes a law in this system.
+124. Compare direct democracy with representative democracy.
+127. Identify the claim and the supporting evidence in the speech.
+141. Revise the introduction to make the central claim clearer.
+143. Explain why this sentence is ambiguous.
+144. Combine these two sentences without losing any information.
+145. Which transition best expresses the relationship between these paragraphs?
+147. Remove unnecessary repetition from the second paragraph.
+149. Check whether each pronoun has a clear antecedent.
+151. Translate the following sentence into Spanish.
+153. Give the plural form of each noun in the list.
+154. Compare the meanings of these two expressions.
+155. Which syllable carries the stress in this word?
+159. Tell your partner what you did over the weekend.
+160. What does this idiom mean in the context of the conversation?
+164. Compare fixed costs with variable costs.
+165. Which household has the higher savings rate?
+170. Why might a business keep some cash in reserve?
+174. Compare the transport networks of the two cities.
+175. Which direction would you travel to reach the harbor?
+184. Compare the two performances in terms of tempo.
+185. Which colors dominate the foreground?
+189. Write a short review of the exhibition for the school newsletter.
+191. Explain why the beam bends under the load.
+194. Compare the strength of the two joints.
+195. Which component limits the maximum operating temperature?
+202. Summarize the chapter in your own words.
+208. How will you know whether your practice session was effective?
+211. Could you explain how to return a library book after closing time?
+212. Tell me where the nearest bus stop is.
+213. What time should we leave to arrive before the doors open?
+215. Which route avoids the steep hill?
+217. Give the visitor directions from the station to the museum.
+218. How can I keep the plants watered while I am away?
+223. What information is missing from this citation?
+228. How might the wording of a survey question influence the answers?
+229. Write a brief explanation of the limitations of the data.
+230. Ask the librarian whether the archive includes newspapers from 1920.
+233. For the support technician: describe exactly when the screen freezes.
+235. To the network administrator, which device assigns these addresses?
+236. Tell the class how you reached your conclusion.
+240. For the lab group: what evidence would contradict your hypothesis?
+241. Define biodiversity.
+242. Check the spelling.
+243. What changed?
+244. Why now?
+245. Whose notes are these?
+246. If the first test fails, repeat it after checking the connections.

@@ -414,3 +414,11 @@ now changes 50/50 entries (previously 29/50). See [rules, safeguards and the
 before/after evaluation](docs/cooperative-human-rules.md), or run
 `python -m symbolnlp rewrite-cooperative-rules`. Batch evaluation accepts
 `--prompt-tsv` to discard answer-keyword columns before rewriting.
+
+A [250-prompt Codex-authored corpus](data/prompts_codex_250.txt) now exercises 25
+subject/task groups. The cross-domain update adds 37 registered construction
+families and extends three existing families. It changes 250/250 prompts versus
+165/250 before; this is development coverage, not independently assessed fidelity
+or an untouched held-out result. See [rules, guards and evaluation methodology](docs/general-directive-rules.md)
+and the [before/after review](outputs/codex250_comparison/review.txt). List the new
+registry with `python -m symbolnlp rewrite-general-rules`.

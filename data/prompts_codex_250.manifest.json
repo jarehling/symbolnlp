@@ -1,0 +1,1508 @@
+{
+  "authorship": "Codex-generated prompts; no LLM calls in rewriting",
+  "sha256": "f3baaca9d6b3d0514ceefffcbc51e115d333e954dcf79e57eaefb6078d99153e",
+  "split_policy": "Every fifth line is reserved for validation; rule-gap analysis uses development rows only. Authored together; not an independent external benchmark.",
+  "rows": [
+    {
+      "line": 1,
+      "topic": "it_support",
+      "split": "development",
+      "prompt": "Could you tell me why the printer keeps disconnecting?"
+    },
+    {
+      "line": 2,
+      "topic": "it_support",
+      "split": "development",
+      "prompt": "Please restart the laptop after saving your work."
+    },
+    {
+      "line": 3,
+      "topic": "it_support",
+      "split": "development",
+      "prompt": "Help me find the folder that contains yesterday's backup."
+    },
+    {
+      "line": 4,
+      "topic": "it_support",
+      "split": "development",
+      "prompt": "How can I connect this tablet to the office Wi-Fi?"
+    },
+    {
+      "line": 5,
+      "topic": "it_support",
+      "split": "validation",
+      "prompt": "Which cable should I use for this monitor?"
+    },
+    {
+      "line": 6,
+      "topic": "it_support",
+      "split": "development",
+      "prompt": "Show the new employee how to reset a forgotten password."
+    },
+    {
+      "line": 7,
+      "topic": "it_support",
+      "split": "development",
+      "prompt": "I need instructions for changing the default browser."
+    },
+    {
+      "line": 8,
+      "topic": "it_support",
+      "split": "development",
+      "prompt": "Would you explain what this error message means?"
+    },
+    {
+      "line": 9,
+      "topic": "it_support",
+      "split": "development",
+      "prompt": "Before you unplug the router, check the status lights."
+    },
+    {
+      "line": 10,
+      "topic": "it_support",
+      "split": "validation",
+      "prompt": "Tell the help desk whether the problem affects every user."
+    },
+    {
+      "line": 11,
+      "topic": "systems",
+      "split": "development",
+      "prompt": "List the services that start automatically on this server."
+    },
+    {
+      "line": 12,
+      "topic": "systems",
+      "split": "development",
+      "prompt": "Find out how much disk space remains on the backup volume."
+    },
+    {
+      "line": 13,
+      "topic": "systems",
+      "split": "development",
+      "prompt": "Make sure the nightly backup completed successfully."
+    },
+    {
+      "line": 14,
+      "topic": "systems",
+      "split": "development",
+      "prompt": "What is the purpose of a reverse proxy?"
+    },
+    {
+      "line": 15,
+      "topic": "systems",
+      "split": "validation",
+      "prompt": "When should the expired certificate be replaced?"
+    },
+    {
+      "line": 16,
+      "topic": "systems",
+      "split": "development",
+      "prompt": "Keep the old configuration until the replacement passes its checks."
+    },
+    {
+      "line": 17,
+      "topic": "systems",
+      "split": "development",
+      "prompt": "Describe the steps required to add a new user account."
+    },
+    {
+      "line": 18,
+      "topic": "systems",
+      "split": "development",
+      "prompt": "Is there a way to schedule this job without administrator privileges?"
+    },
+    {
+      "line": 19,
+      "topic": "systems",
+      "split": "development",
+      "prompt": "After the update finishes, verify that the application starts."
+    },
+    {
+      "line": 20,
+      "topic": "systems",
+      "split": "validation",
+      "prompt": "Ask the administrator which machines still need patches."
+    },
+    {
+      "line": 21,
+      "topic": "programming",
+      "split": "development",
+      "prompt": "Explain the difference between a list and a tuple in Python."
+    },
+    {
+      "line": 22,
+      "topic": "programming",
+      "split": "development",
+      "prompt": "Write a function that returns the smallest value in a sequence."
+    },
+    {
+      "line": 23,
+      "topic": "programming",
+      "split": "development",
+      "prompt": "Can you show me how to handle a missing configuration file?"
+    },
+    {
+      "line": 24,
+      "topic": "programming",
+      "split": "development",
+      "prompt": "Refactor this loop without changing its output."
+    },
+    {
+      "line": 25,
+      "topic": "programming",
+      "split": "validation",
+      "prompt": "Why does this function return an empty string?"
+    },
+    {
+      "line": 26,
+      "topic": "programming",
+      "split": "development",
+      "prompt": "Check whether the input is valid before storing it."
+    },
+    {
+      "line": 27,
+      "topic": "programming",
+      "split": "development",
+      "prompt": "Give an example of a recursive function."
+    },
+    {
+      "line": 28,
+      "topic": "programming",
+      "split": "development",
+      "prompt": "Replace the repeated code with a helper function."
+    },
+    {
+      "line": 29,
+      "topic": "programming",
+      "split": "development",
+      "prompt": "What happens if two threads update the same counter?"
+    },
+    {
+      "line": 30,
+      "topic": "programming",
+      "split": "validation",
+      "prompt": "Document the assumptions made by this parser."
+    },
+    {
+      "line": 31,
+      "topic": "data",
+      "split": "development",
+      "prompt": "Sort the records by date, from oldest to newest."
+    },
+    {
+      "line": 32,
+      "topic": "data",
+      "split": "development",
+      "prompt": "Remove rows that have no customer identifier."
+    },
+    {
+      "line": 33,
+      "topic": "data",
+      "split": "development",
+      "prompt": "How many entries contain a missing postal code?"
+    },
+    {
+      "line": 34,
+      "topic": "data",
+      "split": "development",
+      "prompt": "Summarize the sales figures for each quarter."
+    },
+    {
+      "line": 35,
+      "topic": "data",
+      "split": "validation",
+      "prompt": "Which column contains the measurement units?"
+    },
+    {
+      "line": 36,
+      "topic": "data",
+      "split": "development",
+      "prompt": "Calculate the average response time for each region."
+    },
+    {
+      "line": 37,
+      "topic": "data",
+      "split": "development",
+      "prompt": "Show me the rows where the invoice total exceeds 500."
+    },
+    {
+      "line": 38,
+      "topic": "data",
+      "split": "development",
+      "prompt": "Compare the median with the arithmetic mean."
+    },
+    {
+      "line": 39,
+      "topic": "data",
+      "split": "development",
+      "prompt": "Make a copy of the original spreadsheet before editing it."
+    },
+    {
+      "line": 40,
+      "topic": "data",
+      "split": "validation",
+      "prompt": "Why might a sample average differ from the population average?"
+    },
+    {
+      "line": 41,
+      "topic": "defensive_security",
+      "split": "development",
+      "prompt": "Explain why password reuse creates a security risk."
+    },
+    {
+      "line": 42,
+      "topic": "defensive_security",
+      "split": "development",
+      "prompt": "Turn on automatic updates for the team's laptops."
+    },
+    {
+      "line": 43,
+      "topic": "defensive_security",
+      "split": "development",
+      "prompt": "Check that the backup can be restored in an isolated test environment."
+    },
+    {
+      "line": 44,
+      "topic": "defensive_security",
+      "split": "development",
+      "prompt": "What should an employee do after receiving a suspicious attachment?"
+    },
+    {
+      "line": 45,
+      "topic": "defensive_security",
+      "split": "validation",
+      "prompt": "Who is responsible for approving access to the payroll system?"
+    },
+    {
+      "line": 46,
+      "topic": "defensive_security",
+      "split": "development",
+      "prompt": "Describe how to report a lost work phone."
+    },
+    {
+      "line": 47,
+      "topic": "defensive_security",
+      "split": "development",
+      "prompt": "Do not include passwords in the incident report."
+    },
+    {
+      "line": 48,
+      "topic": "defensive_security",
+      "split": "development",
+      "prompt": "Review the account permissions and remove access that is no longer needed."
+    },
+    {
+      "line": 49,
+      "topic": "defensive_security",
+      "split": "development",
+      "prompt": "Where should we store the recovery codes?"
+    },
+    {
+      "line": 50,
+      "topic": "defensive_security",
+      "split": "validation",
+      "prompt": "Tell the security team when the unexpected login occurred."
+    },
+    {
+      "line": 51,
+      "topic": "workplace",
+      "split": "development",
+      "prompt": "Draft a short message asking the team to confirm the meeting time."
+    },
+    {
+      "line": 52,
+      "topic": "workplace",
+      "split": "development",
+      "prompt": "Could you give me a summary of the main decisions?"
+    },
+    {
+      "line": 53,
+      "topic": "workplace",
+      "split": "development",
+      "prompt": "Ask Jordan whether Friday afternoon is convenient."
+    },
+    {
+      "line": 54,
+      "topic": "workplace",
+      "split": "development",
+      "prompt": "Make a list of the questions that remain unanswered."
+    },
+    {
+      "line": 55,
+      "topic": "workplace",
+      "split": "validation",
+      "prompt": "Which proposal best fits the client's stated requirements?"
+    },
+    {
+      "line": 56,
+      "topic": "workplace",
+      "split": "development",
+      "prompt": "Rewrite this paragraph so that a new colleague can understand it."
+    },
+    {
+      "line": 57,
+      "topic": "workplace",
+      "split": "development",
+      "prompt": "Tell us what changed between the two versions."
+    },
+    {
+      "line": 58,
+      "topic": "workplace",
+      "split": "development",
+      "prompt": "Set aside ten minutes for questions at the end."
+    },
+    {
+      "line": 59,
+      "topic": "workplace",
+      "split": "development",
+      "prompt": "I would like you to explain the delay to the customer."
+    },
+    {
+      "line": 60,
+      "topic": "workplace",
+      "split": "validation",
+      "prompt": "Before making a decision, compare the two estimates."
+    },
+    {
+      "line": 61,
+      "topic": "mathematics",
+      "split": "development",
+      "prompt": "Find the area of a triangle with base 8 cm and height 5 cm."
+    },
+    {
+      "line": 62,
+      "topic": "mathematics",
+      "split": "development",
+      "prompt": "Show that the sum of two odd integers is even."
+    },
+    {
+      "line": 63,
+      "topic": "mathematics",
+      "split": "development",
+      "prompt": "What does the slope of this line represent?"
+    },
+    {
+      "line": 64,
+      "topic": "mathematics",
+      "split": "development",
+      "prompt": "Solve the equation 3x + 7 = 22."
+    },
+    {
+      "line": 65,
+      "topic": "mathematics",
+      "split": "validation",
+      "prompt": "Which fraction is greater, 3/4 or 5/8?"
+    },
+    {
+      "line": 66,
+      "topic": "mathematics",
+      "split": "development",
+      "prompt": "Explain how you know that the two triangles are congruent."
+    },
+    {
+      "line": 67,
+      "topic": "mathematics",
+      "split": "development",
+      "prompt": "Give two examples of irrational numbers."
+    },
+    {
+      "line": 68,
+      "topic": "mathematics",
+      "split": "development",
+      "prompt": "Draw a graph of the relationship between distance and time."
+    },
+    {
+      "line": 69,
+      "topic": "mathematics",
+      "split": "development",
+      "prompt": "State the conditions under which this theorem applies."
+    },
+    {
+      "line": 70,
+      "topic": "mathematics",
+      "split": "validation",
+      "prompt": "How would doubling the radius affect the area of a circle?"
+    },
+    {
+      "line": 71,
+      "topic": "physics",
+      "split": "development",
+      "prompt": "Describe the forces acting on a book resting on a table."
+    },
+    {
+      "line": 72,
+      "topic": "physics",
+      "split": "development",
+      "prompt": "Why does a metal spoon feel colder than a wooden spoon?"
+    },
+    {
+      "line": 73,
+      "topic": "physics",
+      "split": "development",
+      "prompt": "Calculate the speed of a cyclist who travels 120 meters in 20 seconds."
+    },
+    {
+      "line": 74,
+      "topic": "physics",
+      "split": "development",
+      "prompt": "Explain what happens to energy when a pendulum swings."
+    },
+    {
+      "line": 75,
+      "topic": "physics",
+      "split": "validation",
+      "prompt": "Which object has the greater momentum?"
+    },
+    {
+      "line": 76,
+      "topic": "physics",
+      "split": "development",
+      "prompt": "Use a diagram to show the direction of the electric field."
+    },
+    {
+      "line": 77,
+      "topic": "physics",
+      "split": "development",
+      "prompt": "Compare a series circuit with a parallel circuit."
+    },
+    {
+      "line": 78,
+      "topic": "physics",
+      "split": "development",
+      "prompt": "How can you tell whether the acceleration is constant?"
+    },
+    {
+      "line": 79,
+      "topic": "physics",
+      "split": "development",
+      "prompt": "Write down the assumptions used in your calculation."
+    },
+    {
+      "line": 80,
+      "topic": "physics",
+      "split": "validation",
+      "prompt": "What would happen to the current if the resistance increased?"
+    },
+    {
+      "line": 81,
+      "topic": "chemistry",
+      "split": "development",
+      "prompt": "Explain the difference between an element and a compound."
+    },
+    {
+      "line": 82,
+      "topic": "chemistry",
+      "split": "development",
+      "prompt": "Balance the equation for the reaction between hydrogen and oxygen."
+    },
+    {
+      "line": 83,
+      "topic": "chemistry",
+      "split": "development",
+      "prompt": "What evidence suggests that a chemical reaction has occurred?"
+    },
+    {
+      "line": 84,
+      "topic": "chemistry",
+      "split": "development",
+      "prompt": "Describe how temperature affects the rate of this reaction."
+    },
+    {
+      "line": 85,
+      "topic": "chemistry",
+      "split": "validation",
+      "prompt": "Which solution has the lower pH?"
+    },
+    {
+      "line": 86,
+      "topic": "chemistry",
+      "split": "development",
+      "prompt": "Give the names of the products formed in this reaction."
+    },
+    {
+      "line": 87,
+      "topic": "chemistry",
+      "split": "development",
+      "prompt": "Predict whether the salt will dissolve in water."
+    },
+    {
+      "line": 88,
+      "topic": "chemistry",
+      "split": "development",
+      "prompt": "Use the periodic table to identify the element with atomic number 12."
+    },
+    {
+      "line": 89,
+      "topic": "chemistry",
+      "split": "development",
+      "prompt": "How could you separate sand from a mixture of sand and salt?"
+    },
+    {
+      "line": 90,
+      "topic": "chemistry",
+      "split": "validation",
+      "prompt": "Record the color of the solution before adding the indicator."
+    },
+    {
+      "line": 91,
+      "topic": "biology",
+      "split": "development",
+      "prompt": "Explain how the structure of a leaf supports photosynthesis."
+    },
+    {
+      "line": 92,
+      "topic": "biology",
+      "split": "development",
+      "prompt": "Describe the role of the cell membrane."
+    },
+    {
+      "line": 93,
+      "topic": "biology",
+      "split": "development",
+      "prompt": "What is the function of red blood cells?"
+    },
+    {
+      "line": 94,
+      "topic": "biology",
+      "split": "development",
+      "prompt": "Compare the life cycles of a butterfly and a frog."
+    },
+    {
+      "line": 95,
+      "topic": "biology",
+      "split": "validation",
+      "prompt": "Which organ produces insulin?"
+    },
+    {
+      "line": 96,
+      "topic": "biology",
+      "split": "development",
+      "prompt": "Give an example of an adaptation that helps an animal survive in a desert."
+    },
+    {
+      "line": 97,
+      "topic": "biology",
+      "split": "development",
+      "prompt": "Why is genetic variation important in a population?"
+    },
+    {
+      "line": 98,
+      "topic": "biology",
+      "split": "development",
+      "prompt": "Label the parts of the flower shown in the diagram."
+    },
+    {
+      "line": 99,
+      "topic": "biology",
+      "split": "development",
+      "prompt": "Tell your lab partner how to use the microscope safely."
+    },
+    {
+      "line": 100,
+      "topic": "biology",
+      "split": "validation",
+      "prompt": "How does a food web differ from a food chain?"
+    },
+    {
+      "line": 101,
+      "topic": "earth_science",
+      "split": "development",
+      "prompt": "Explain why earthquakes are common near plate boundaries."
+    },
+    {
+      "line": 102,
+      "topic": "earth_science",
+      "split": "development",
+      "prompt": "Describe the process by which sediment becomes rock."
+    },
+    {
+      "line": 103,
+      "topic": "earth_science",
+      "split": "development",
+      "prompt": "What causes the seasons on Earth?"
+    },
+    {
+      "line": 104,
+      "topic": "earth_science",
+      "split": "development",
+      "prompt": "Compare weathering with erosion."
+    },
+    {
+      "line": 105,
+      "topic": "earth_science",
+      "split": "validation",
+      "prompt": "Which instrument measures atmospheric pressure?"
+    },
+    {
+      "line": 106,
+      "topic": "earth_science",
+      "split": "development",
+      "prompt": "Sketch the water cycle and label its main stages."
+    },
+    {
+      "line": 107,
+      "topic": "earth_science",
+      "split": "development",
+      "prompt": "How can tree rings provide evidence about past climate?"
+    },
+    {
+      "line": 108,
+      "topic": "earth_science",
+      "split": "development",
+      "prompt": "List three factors that influence the risk of flooding."
+    },
+    {
+      "line": 109,
+      "topic": "earth_science",
+      "split": "development",
+      "prompt": "Write a paragraph about the formation of a river delta."
+    },
+    {
+      "line": 110,
+      "topic": "earth_science",
+      "split": "validation",
+      "prompt": "Why might two nearby towns receive different amounts of rainfall?"
+    },
+    {
+      "line": 111,
+      "topic": "history",
+      "split": "development",
+      "prompt": "Explain how the printing press affected the spread of ideas."
+    },
+    {
+      "line": 112,
+      "topic": "history",
+      "split": "development",
+      "prompt": "Compare the goals of two reform movements you have studied."
+    },
+    {
+      "line": 113,
+      "topic": "history",
+      "split": "development",
+      "prompt": "What were the main consequences of the treaty?"
+    },
+    {
+      "line": 114,
+      "topic": "history",
+      "split": "development",
+      "prompt": "Describe the conditions faced by workers during industrialization."
+    },
+    {
+      "line": 115,
+      "topic": "history",
+      "split": "validation",
+      "prompt": "Which sources would help you investigate everyday life in ancient Rome?"
+    },
+    {
+      "line": 116,
+      "topic": "history",
+      "split": "development",
+      "prompt": "Use evidence from the letters to support your interpretation."
+    },
+    {
+      "line": 117,
+      "topic": "history",
+      "split": "development",
+      "prompt": "Put these events in chronological order."
+    },
+    {
+      "line": 118,
+      "topic": "history",
+      "split": "development",
+      "prompt": "How did migration change the growth of the city?"
+    },
+    {
+      "line": 119,
+      "topic": "history",
+      "split": "development",
+      "prompt": "Write a short account of the causes of the uprising."
+    },
+    {
+      "line": 120,
+      "topic": "history",
+      "split": "validation",
+      "prompt": "Why might two historians interpret the same event differently?"
+    },
+    {
+      "line": 121,
+      "topic": "civics",
+      "split": "development",
+      "prompt": "Explain the purpose of separating governmental powers."
+    },
+    {
+      "line": 122,
+      "topic": "civics",
+      "split": "development",
+      "prompt": "Describe how a bill becomes a law in this system."
+    },
+    {
+      "line": 123,
+      "topic": "civics",
+      "split": "development",
+      "prompt": "What is the difference between a right and a responsibility?"
+    },
+    {
+      "line": 124,
+      "topic": "civics",
+      "split": "development",
+      "prompt": "Compare direct democracy with representative democracy."
+    },
+    {
+      "line": 125,
+      "topic": "civics",
+      "split": "validation",
+      "prompt": "Who can vote in the election described in the passage?"
+    },
+    {
+      "line": 126,
+      "topic": "civics",
+      "split": "development",
+      "prompt": "Give an example of a public service funded by local taxes."
+    },
+    {
+      "line": 127,
+      "topic": "civics",
+      "split": "development",
+      "prompt": "Identify the claim and the supporting evidence in the speech."
+    },
+    {
+      "line": 128,
+      "topic": "civics",
+      "split": "development",
+      "prompt": "How could citizens express disagreement with the proposed policy?"
+    },
+    {
+      "line": 129,
+      "topic": "civics",
+      "split": "development",
+      "prompt": "Write a question you would ask a local council member."
+    },
+    {
+      "line": 130,
+      "topic": "civics",
+      "split": "validation",
+      "prompt": "Which level of government is responsible for maintaining these roads?"
+    },
+    {
+      "line": 131,
+      "topic": "literature",
+      "split": "development",
+      "prompt": "Explain how the narrator's point of view shapes the story."
+    },
+    {
+      "line": 132,
+      "topic": "literature",
+      "split": "development",
+      "prompt": "Describe the conflict between the two main characters."
+    },
+    {
+      "line": 133,
+      "topic": "literature",
+      "split": "development",
+      "prompt": "What does the locked door symbolize in this scene?"
+    },
+    {
+      "line": 134,
+      "topic": "literature",
+      "split": "development",
+      "prompt": "Compare the opening and closing images of the poem."
+    },
+    {
+      "line": 135,
+      "topic": "literature",
+      "split": "validation",
+      "prompt": "Which details suggest that the narrator is unreliable?"
+    },
+    {
+      "line": 136,
+      "topic": "literature",
+      "split": "development",
+      "prompt": "Use a quotation to support your interpretation of the ending."
+    },
+    {
+      "line": 137,
+      "topic": "literature",
+      "split": "development",
+      "prompt": "Identify an example of irony in the passage."
+    },
+    {
+      "line": 138,
+      "topic": "literature",
+      "split": "development",
+      "prompt": "How does the setting contribute to the mood?"
+    },
+    {
+      "line": 139,
+      "topic": "literature",
+      "split": "development",
+      "prompt": "Write a paragraph about the protagonist's changing priorities."
+    },
+    {
+      "line": 140,
+      "topic": "literature",
+      "split": "validation",
+      "prompt": "Why does the author repeat this phrase?"
+    },
+    {
+      "line": 141,
+      "topic": "writing",
+      "split": "development",
+      "prompt": "Revise the introduction to make the central claim clearer."
+    },
+    {
+      "line": 142,
+      "topic": "writing",
+      "split": "development",
+      "prompt": "Write a conclusion that follows from the evidence presented."
+    },
+    {
+      "line": 143,
+      "topic": "writing",
+      "split": "development",
+      "prompt": "Explain why this sentence is ambiguous."
+    },
+    {
+      "line": 144,
+      "topic": "writing",
+      "split": "development",
+      "prompt": "Combine these two sentences without losing any information."
+    },
+    {
+      "line": 145,
+      "topic": "writing",
+      "split": "validation",
+      "prompt": "Which transition best expresses the relationship between these paragraphs?"
+    },
+    {
+      "line": 146,
+      "topic": "writing",
+      "split": "development",
+      "prompt": "Give the essay a title that reflects its main argument."
+    },
+    {
+      "line": 147,
+      "topic": "writing",
+      "split": "development",
+      "prompt": "Remove unnecessary repetition from the second paragraph."
+    },
+    {
+      "line": 148,
+      "topic": "writing",
+      "split": "development",
+      "prompt": "Could you suggest a more precise verb for this sentence?"
+    },
+    {
+      "line": 149,
+      "topic": "writing",
+      "split": "development",
+      "prompt": "Check whether each pronoun has a clear antecedent."
+    },
+    {
+      "line": 150,
+      "topic": "writing",
+      "split": "validation",
+      "prompt": "Rewrite the instructions for an audience of younger students."
+    },
+    {
+      "line": 151,
+      "topic": "languages",
+      "split": "development",
+      "prompt": "Translate the following sentence into Spanish."
+    },
+    {
+      "line": 152,
+      "topic": "languages",
+      "split": "development",
+      "prompt": "Explain when to use the definite article in this example."
+    },
+    {
+      "line": 153,
+      "topic": "languages",
+      "split": "development",
+      "prompt": "Give the plural form of each noun in the list."
+    },
+    {
+      "line": 154,
+      "topic": "languages",
+      "split": "development",
+      "prompt": "Compare the meanings of these two expressions."
+    },
+    {
+      "line": 155,
+      "topic": "languages",
+      "split": "validation",
+      "prompt": "Which syllable carries the stress in this word?"
+    },
+    {
+      "line": 156,
+      "topic": "languages",
+      "split": "development",
+      "prompt": "Read the dialogue and identify the speaker's request."
+    },
+    {
+      "line": 157,
+      "topic": "languages",
+      "split": "development",
+      "prompt": "Write three sentences using the past tense."
+    },
+    {
+      "line": 158,
+      "topic": "languages",
+      "split": "development",
+      "prompt": "How would you greet a teacher in a formal letter?"
+    },
+    {
+      "line": 159,
+      "topic": "languages",
+      "split": "development",
+      "prompt": "Tell your partner what you did over the weekend."
+    },
+    {
+      "line": 160,
+      "topic": "languages",
+      "split": "validation",
+      "prompt": "What does this idiom mean in the context of the conversation?"
+    },
+    {
+      "line": 161,
+      "topic": "economics",
+      "split": "development",
+      "prompt": "Explain how a shortage can affect the price of a product."
+    },
+    {
+      "line": 162,
+      "topic": "economics",
+      "split": "development",
+      "prompt": "Describe the opportunity cost of attending a training course."
+    },
+    {
+      "line": 163,
+      "topic": "economics",
+      "split": "development",
+      "prompt": "What is the difference between revenue and profit?"
+    },
+    {
+      "line": 164,
+      "topic": "economics",
+      "split": "development",
+      "prompt": "Compare fixed costs with variable costs."
+    },
+    {
+      "line": 165,
+      "topic": "economics",
+      "split": "validation",
+      "prompt": "Which household has the higher savings rate?"
+    },
+    {
+      "line": 166,
+      "topic": "economics",
+      "split": "development",
+      "prompt": "Give an example of a good with a close substitute."
+    },
+    {
+      "line": 167,
+      "topic": "economics",
+      "split": "development",
+      "prompt": "Calculate the percentage change in the price index."
+    },
+    {
+      "line": 168,
+      "topic": "economics",
+      "split": "development",
+      "prompt": "How might an increase in interest rates affect borrowing?"
+    },
+    {
+      "line": 169,
+      "topic": "economics",
+      "split": "development",
+      "prompt": "Write a short explanation of inflation for a younger student."
+    },
+    {
+      "line": 170,
+      "topic": "economics",
+      "split": "validation",
+      "prompt": "Why might a business keep some cash in reserve?"
+    },
+    {
+      "line": 171,
+      "topic": "geography",
+      "split": "development",
+      "prompt": "Describe the factors that influence where people settle."
+    },
+    {
+      "line": 172,
+      "topic": "geography",
+      "split": "development",
+      "prompt": "Explain how a mountain range can affect rainfall."
+    },
+    {
+      "line": 173,
+      "topic": "geography",
+      "split": "development",
+      "prompt": "What is the population density of the region shown on the map?"
+    },
+    {
+      "line": 174,
+      "topic": "geography",
+      "split": "development",
+      "prompt": "Compare the transport networks of the two cities."
+    },
+    {
+      "line": 175,
+      "topic": "geography",
+      "split": "validation",
+      "prompt": "Which direction would you travel to reach the harbor?"
+    },
+    {
+      "line": 176,
+      "topic": "geography",
+      "split": "development",
+      "prompt": "Use the scale to estimate the distance between the villages."
+    },
+    {
+      "line": 177,
+      "topic": "geography",
+      "split": "development",
+      "prompt": "Identify the river that forms the eastern boundary."
+    },
+    {
+      "line": 178,
+      "topic": "geography",
+      "split": "development",
+      "prompt": "How has tourism changed employment in this coastal town?"
+    },
+    {
+      "line": 179,
+      "topic": "geography",
+      "split": "development",
+      "prompt": "Write a paragraph about the advantages and disadvantages of urban growth."
+    },
+    {
+      "line": 180,
+      "topic": "geography",
+      "split": "validation",
+      "prompt": "Where would you place a new clinic, and why?"
+    },
+    {
+      "line": 181,
+      "topic": "arts",
+      "split": "development",
+      "prompt": "Describe how the artist uses contrast in this painting."
+    },
+    {
+      "line": 182,
+      "topic": "arts",
+      "split": "development",
+      "prompt": "Explain the effect of the repeated rhythm in the composition."
+    },
+    {
+      "line": 183,
+      "topic": "arts",
+      "split": "development",
+      "prompt": "What materials were used to make this sculpture?"
+    },
+    {
+      "line": 184,
+      "topic": "arts",
+      "split": "development",
+      "prompt": "Compare the two performances in terms of tempo."
+    },
+    {
+      "line": 185,
+      "topic": "arts",
+      "split": "validation",
+      "prompt": "Which colors dominate the foreground?"
+    },
+    {
+      "line": 186,
+      "topic": "arts",
+      "split": "development",
+      "prompt": "Draw a still life using only straight lines."
+    },
+    {
+      "line": 187,
+      "topic": "arts",
+      "split": "development",
+      "prompt": "Choose a photograph and explain how its framing guides attention."
+    },
+    {
+      "line": 188,
+      "topic": "arts",
+      "split": "development",
+      "prompt": "How does the lighting change the atmosphere of the scene?"
+    },
+    {
+      "line": 189,
+      "topic": "arts",
+      "split": "development",
+      "prompt": "Write a short review of the exhibition for the school newsletter."
+    },
+    {
+      "line": 190,
+      "topic": "arts",
+      "split": "validation",
+      "prompt": "Give an example of symmetry in the design."
+    },
+    {
+      "line": 191,
+      "topic": "engineering",
+      "split": "development",
+      "prompt": "Explain why the beam bends under the load."
+    },
+    {
+      "line": 192,
+      "topic": "engineering",
+      "split": "development",
+      "prompt": "Describe how the design prevents water from entering the enclosure."
+    },
+    {
+      "line": 193,
+      "topic": "engineering",
+      "split": "development",
+      "prompt": "What assumptions did you make when estimating the material cost?"
+    },
+    {
+      "line": 194,
+      "topic": "engineering",
+      "split": "development",
+      "prompt": "Compare the strength of the two joints."
+    },
+    {
+      "line": 195,
+      "topic": "engineering",
+      "split": "validation",
+      "prompt": "Which component limits the maximum operating temperature?"
+    },
+    {
+      "line": 196,
+      "topic": "engineering",
+      "split": "development",
+      "prompt": "Draw a diagram showing how the parts fit together."
+    },
+    {
+      "line": 197,
+      "topic": "engineering",
+      "split": "development",
+      "prompt": "Calculate the volume of material needed for the model."
+    },
+    {
+      "line": 198,
+      "topic": "engineering",
+      "split": "development",
+      "prompt": "How could the design be changed to reduce vibration?"
+    },
+    {
+      "line": 199,
+      "topic": "engineering",
+      "split": "development",
+      "prompt": "Record the dimensions before cutting the panels."
+    },
+    {
+      "line": 200,
+      "topic": "engineering",
+      "split": "validation",
+      "prompt": "Why is a safety margin included in the specification?"
+    },
+    {
+      "line": 201,
+      "topic": "study_skills",
+      "split": "development",
+      "prompt": "Make a revision plan for the next two weeks."
+    },
+    {
+      "line": 202,
+      "topic": "study_skills",
+      "split": "development",
+      "prompt": "Summarize the chapter in your own words."
+    },
+    {
+      "line": 203,
+      "topic": "study_skills",
+      "split": "development",
+      "prompt": "What question would help you check your understanding of this topic?"
+    },
+    {
+      "line": 204,
+      "topic": "study_skills",
+      "split": "development",
+      "prompt": "Compare your answer with the worked example."
+    },
+    {
+      "line": 205,
+      "topic": "study_skills",
+      "split": "validation",
+      "prompt": "Which step in the solution needs further explanation?"
+    },
+    {
+      "line": 206,
+      "topic": "study_skills",
+      "split": "development",
+      "prompt": "Give feedback that identifies one strength and one area for improvement."
+    },
+    {
+      "line": 207,
+      "topic": "study_skills",
+      "split": "development",
+      "prompt": "Divide the project into tasks that can be completed in one hour."
+    },
+    {
+      "line": 208,
+      "topic": "study_skills",
+      "split": "development",
+      "prompt": "How will you know whether your practice session was effective?"
+    },
+    {
+      "line": 209,
+      "topic": "study_skills",
+      "split": "development",
+      "prompt": "Write down three things you learned from the experiment."
+    },
+    {
+      "line": 210,
+      "topic": "study_skills",
+      "split": "validation",
+      "prompt": "Ask your teacher to clarify the final part of the assignment."
+    },
+    {
+      "line": 211,
+      "topic": "everyday",
+      "split": "development",
+      "prompt": "Could you explain how to return a library book after closing time?"
+    },
+    {
+      "line": 212,
+      "topic": "everyday",
+      "split": "development",
+      "prompt": "Tell me where the nearest bus stop is."
+    },
+    {
+      "line": 213,
+      "topic": "everyday",
+      "split": "development",
+      "prompt": "What time should we leave to arrive before the doors open?"
+    },
+    {
+      "line": 214,
+      "topic": "everyday",
+      "split": "development",
+      "prompt": "Please put the fragile items in a separate box."
+    },
+    {
+      "line": 215,
+      "topic": "everyday",
+      "split": "validation",
+      "prompt": "Which route avoids the steep hill?"
+    },
+    {
+      "line": 216,
+      "topic": "everyday",
+      "split": "development",
+      "prompt": "Make sure that the windows are closed before you leave."
+    },
+    {
+      "line": 217,
+      "topic": "everyday",
+      "split": "development",
+      "prompt": "Give the visitor directions from the station to the museum."
+    },
+    {
+      "line": 218,
+      "topic": "everyday",
+      "split": "development",
+      "prompt": "How can I keep the plants watered while I am away?"
+    },
+    {
+      "line": 219,
+      "topic": "everyday",
+      "split": "development",
+      "prompt": "Write a note asking the neighbors to move their car."
+    },
+    {
+      "line": 220,
+      "topic": "everyday",
+      "split": "validation",
+      "prompt": "Why does the kettle switch off before the water boils?"
+    },
+    {
+      "line": 221,
+      "topic": "research",
+      "split": "development",
+      "prompt": "Find a source that supports the claim about local air quality."
+    },
+    {
+      "line": 222,
+      "topic": "research",
+      "split": "development",
+      "prompt": "Explain why the date of publication matters for this investigation."
+    },
+    {
+      "line": 223,
+      "topic": "research",
+      "split": "development",
+      "prompt": "What information is missing from this citation?"
+    },
+    {
+      "line": 224,
+      "topic": "research",
+      "split": "development",
+      "prompt": "Compare the methods used in the two studies."
+    },
+    {
+      "line": 225,
+      "topic": "research",
+      "split": "validation",
+      "prompt": "Which source provides the strongest evidence for the claim?"
+    },
+    {
+      "line": 226,
+      "topic": "research",
+      "split": "development",
+      "prompt": "Keep a record of the search terms you use."
+    },
+    {
+      "line": 227,
+      "topic": "research",
+      "split": "development",
+      "prompt": "Describe how the sample was selected."
+    },
+    {
+      "line": 228,
+      "topic": "research",
+      "split": "development",
+      "prompt": "How might the wording of a survey question influence the answers?"
+    },
+    {
+      "line": 229,
+      "topic": "research",
+      "split": "development",
+      "prompt": "Write a brief explanation of the limitations of the data."
+    },
+    {
+      "line": 230,
+      "topic": "research",
+      "split": "validation",
+      "prompt": "Ask the librarian whether the archive includes newspapers from 1920."
+    },
+    {
+      "line": 231,
+      "topic": "directed_dialogue",
+      "split": "development",
+      "prompt": "Teacher, could you explain why the denominator cannot be zero?"
+    },
+    {
+      "line": 232,
+      "topic": "directed_dialogue",
+      "split": "development",
+      "prompt": "Sam, please check whether the projector is connected."
+    },
+    {
+      "line": 233,
+      "topic": "directed_dialogue",
+      "split": "development",
+      "prompt": "For the support technician: describe exactly when the screen freezes."
+    },
+    {
+      "line": 234,
+      "topic": "directed_dialogue",
+      "split": "development",
+      "prompt": "Students, compare your predictions with the observed results."
+    },
+    {
+      "line": 235,
+      "topic": "directed_dialogue",
+      "split": "validation",
+      "prompt": "To the network administrator, which device assigns these addresses?"
+    },
+    {
+      "line": 236,
+      "topic": "directed_dialogue",
+      "split": "development",
+      "prompt": "Tell the class how you reached your conclusion."
+    },
+    {
+      "line": 237,
+      "topic": "directed_dialogue",
+      "split": "development",
+      "prompt": "Ask the author what inspired the final chapter."
+    },
+    {
+      "line": 238,
+      "topic": "directed_dialogue",
+      "split": "development",
+      "prompt": "Nurse, show the trainee where the sealed supplies are kept."
+    },
+    {
+      "line": 239,
+      "topic": "directed_dialogue",
+      "split": "development",
+      "prompt": "Alex, write down the steps you followed."
+    },
+    {
+      "line": 240,
+      "topic": "directed_dialogue",
+      "split": "validation",
+      "prompt": "For the lab group: what evidence would contradict your hypothesis?"
+    },
+    {
+      "line": 241,
+      "topic": "compact_and_complex",
+      "split": "development",
+      "prompt": "Define biodiversity."
+    },
+    {
+      "line": 242,
+      "topic": "compact_and_complex",
+      "split": "development",
+      "prompt": "Check the spelling."
+    },
+    {
+      "line": 243,
+      "topic": "compact_and_complex",
+      "split": "development",
+      "prompt": "What changed?"
+    },
+    {
+      "line": 244,
+      "topic": "compact_and_complex",
+      "split": "development",
+      "prompt": "Why now?"
+    },
+    {
+      "line": 245,
+      "topic": "compact_and_complex",
+      "split": "validation",
+      "prompt": "Whose notes are these?"
+    },
+    {
+      "line": 246,
+      "topic": "compact_and_complex",
+      "split": "development",
+      "prompt": "If the first test fails, repeat it after checking the connections."
+    },
+    {
+      "line": 247,
+      "topic": "compact_and_complex",
+      "split": "development",
+      "prompt": "Do not delete the original files unless the backup has been verified."
+    },
+    {
+      "line": 248,
+      "topic": "compact_and_complex",
+      "split": "development",
+      "prompt": "Explain whether the two results agree, and identify any assumptions you use."
+    },
+    {
+      "line": 249,
+      "topic": "compact_and_complex",
+      "split": "development",
+      "prompt": "Given the same starting conditions, which model makes the more accurate prediction?"
+    },
+    {
+      "line": 250,
+      "topic": "compact_and_complex",
+      "split": "validation",
+      "prompt": "List the risks, rank them by severity, and explain your top choice."
+    }
+  ],
+  "validation_usage": "Reserved through the first rule freeze. Later inspected for coverage and correctness fixes; the final run is a development evaluation, not an untouched held-out test."
+}

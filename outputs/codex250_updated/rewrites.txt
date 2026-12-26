@@ -1,0 +1,250 @@
+Please tell me why the printer keeps disconnecting.
+Please reboot the laptop after saving your work.
+Help me find the folder which contains the backup of yesterday.
+Tell me in what way I can link this tablet to the office Wi-Fi.
+Tell me which cable I should employ for this monitor.
+Demonstrate to the new worker how to reset a forgotten password.
+I require instructions for modifying the default browser.
+Please explain what this error message means.
+Check the status lights before you unplug the router.
+Tell the help desk whether every user is affected by the difficulty.
+Provide a list of the services that commence automatically on this server.
+Learn how much disk space stays on the backup volume.
+Make sure the nightly backup successfully finished.
+Tell me what the aim of a reverse proxy is.
+Tell me when the expired certificate should be replaced.
+Till the replacement passes its checks, keep the old configuration.
+Provide a description of the steps which are required to add a new user account.
+Is it possible to schedule this job without administrator privileges?
+After the update finishes, verify that the application commences.
+Inquire of the administrator which machines still require patches.
+Provide an explanation of the difference between a list and a tuple in Python.
+Write a function which returns the smallest value in a sequence.
+Please show me how to manage a missing configuration file.
+Refactor this loop without modifying its output.
+Tell me for what reason this function returns an empty string.
+Verify if the input is valid before storing it.
+Provide an instance of a recursive function.
+Substitute a helper function for the repeated code.
+Tell me what occurs if two threads update the same counter.
+Document the assumptions which are made by this parser.
+Order the records by date, from oldest to newest.
+Remove rows which have no client identifier.
+Tell me how many entries contain a missing postal code.
+Provide a summary of the sales figures for each quarter.
+Tell me which column contains the measurement units.
+Compute the average response time for each area.
+Point out to me the rows where the invoice total exceeds 500.
+Make a comparison between the median and the arithmetic mean.
+Before editing it, make a copy of the original spreadsheet.
+Tell me why a sample average might differ from the population average.
+Provide an explanation of why password reuse generates a security risk.
+Turn on automatic updates for the laptops of the team.
+Verify that the backup can be restored in an isolated test environment.
+Tell me what a worker should do after getting a suspicious attachment.
+Tell me who is responsible for approving access to the payroll system.
+Provide a description of how to report a lost work phone.
+Leave passwords out of the incident report.
+Carry out a review of the account permissions and remove access which is no longer required.
+Tell me at what location we should store the recovery codes.
+Let the security team know when the unexpected login happened.
+Draft a short message which is asking the team to verify the meeting time.
+Could you give me a summary of the principal decisions?
+Inquire of Jordan if Friday afternoon is convenient.
+Make a list of the queries which stay unanswered.
+Tell me which proposal best fits the customer's stated requirements.
+Rewrite this paragraph so that a new colleague can grasp it.
+Let us know what changed between the two versions.
+Ten minutes, set aside for queries at the end.
+I would like you to provide an explanation of the delay to the client.
+Before making a decision, make a comparison of the two estimates.
+Determine the area of a triangle with base 8 cm and height 5 cm.
+Demonstrate that the sum of two odd integers is even.
+What is represented by the slope of this line?
+Resolve the equation 3x + 7 = 22.
+Tell me which fraction is greater, 3/4 or 5/8.
+Provide an explanation of how you know that the two triangles are congruent.
+Provide 2 instances of irrational numbers.
+Produce a graph of the relationship between distance and time.
+Provide a statement of the conditions under which this theorem applies.
+In what way would doubling the radius affect the area of a circle?
+Provide a description of the forces acting on a book which is resting on a table.
+Tell me for what reason a metal spoon feels colder than a wooden spoon.
+Compute the speed of a cyclist that travels 120 meters in 20 seconds.
+Provide an explanation of what happens to energy when a pendulum swings.
+Tell me which object has the greater momentum.
+Make use of a diagram to demonstrate the direction of the electric field.
+Make a comparison between a series circuit and a parallel circuit.
+Tell me in what way you can determine if the acceleration is constant.
+Write down the assumptions which are employed in your calculation.
+Tell me what would happen to the current if the resistance grew.
+Provide an explanation of the difference between an element and a compound.
+Put the equation for the reaction between hydrogen and oxygen into balanced form.
+Tell me what evidence indicates that a chemical reaction has happened.
+Provide a description of how temperature affects the rate of this reaction.
+Tell me which solution has the lower pH.
+Give the names of the products which are formed in this reaction.
+Make a prediction about whether the salt will dissolve in water.
+Make use of the periodic table to identify the element with atomic number 12.
+Tell me in what way you could separate sand from a mixture of sand and salt.
+Before adding the indicator, record the color of the solution.
+Provide an explanation of how the structure of a leaf supports photosynthesis.
+Provide a description of the role of the cell membrane.
+Tell me what the function of red blood cells is.
+Make a comparison of the life cycles of a butterfly and a frog.
+Tell me which organ produces insulin.
+Provide an instance of an adaptation that helps an animal survive in a desert.
+Explain for what reason genetic variation is significant in a population.
+Label the portions of the flower which is demonstrated in the diagram.
+Let your lab partner know how to employ the microscope safely.
+In what way does a food web differ from a food chain?
+Provide an explanation of why earthquakes are common near plate boundaries.
+Provide a description of the process by which sediment becomes rock.
+Tell me what brings about the seasons on Earth.
+Make a comparison between weathering and erosion.
+Tell me which instrument measures atmospheric pressure.
+Sketch the water cycle and label its principal stages.
+Tell me in what way tree rings can supply evidence about past climate.
+List three factors which influence the risk of flooding.
+Compose a paragraph about the formation of a river delta.
+Tell me why two nearby towns might get different quantities of rainfall.
+Provide an explanation of how the printing press affected the spread of notions.
+Compare the objectives of two reform movements which you have studied.
+Tell me what the primary consequences of the treaty were.
+Provide a description of the conditions which are faced by employees during industrialization.
+Tell me which sources would help you look into everyday life in ancient Rome.
+Employ evidence from the letters to support your interpretation.
+Place these events in chronological order.
+In what way did migration modify the growth of the city?
+Compose a short account of the causes of the uprising.
+Tell me why two historians might interpret the same event differently.
+Provide an explanation of the aim of separating governmental powers.
+Provide a description of how a bill becomes a law in this system.
+Tell me what the difference between a responsibility and a right is.
+Make a comparison between direct democracy and representative democracy.
+Who can vote in the election which is described in the passage?
+Give an instance of a public service which is funded by local taxes.
+Point out the claim and the supporting evidence in the speech.
+Tell me in what way citizens could express disagreement with the suggested policy.
+Write a query you would ask a local council member.
+Tell me which level of government is responsible for maintaining these roads.
+Provide an explanation of how the narrator's perspective shapes the story.
+Provide a description of the conflict between the two primary characters.
+What is symbolized by the locked door in this scene?
+Make a comparison of the opening and closing pictures of the poem.
+Which details indicate that the narrator isn't reliable?
+Make use of a quotation to support your interpretation of the ending.
+Identify an instance of irony in the passage.
+Tell me in what way the setting contributes to the mood.
+Compose a paragraph about the protagonist's changing priorities.
+Tell me for what reason the writer repeats this phrase.
+Make revisions to the introduction to make the central claim clearer.
+Write a conclusion which follows from the evidence which is presented.
+Provide an explanation of why this sentence is ambiguous.
+Join these two sentences without losing any information.
+Tell me which transition best expresses the relationship between these paragraphs.
+Give a title which reflects its principal argument to the essay.
+Eliminate unnecessary repetition from the second paragraph.
+Could you propose a more exact verb for this sentence?
+Verify if each pronoun has a clear antecedent.
+Rewrite the instructions for an audience of younger pupils.
+Provide a translation of the following sentence into Spanish.
+Provide an explanation of when to employ the definite article in this instance.
+Provide the plural form of each noun in the list.
+Make a comparison of the meanings of these two expressions.
+Tell me which syllable carries the stress in this word.
+Read the dialogue and identify the request of the speaker.
+Compose three sentences employing the past tense.
+Tell me in what way you would greet an instructor in a formal letter.
+Let your partner know what you did over the weekend.
+What is the meaning of this idiom in the context of the conversation?
+Provide an explanation of how a shortage can affect the price of a product.
+Provide a description of the opportunity cost of attending a training course.
+Tell me what the difference between profit and revenue is.
+Make a comparison between fixed costs and variable costs.
+Tell me which household has the higher savings rate.
+Provide an instance of a good with a close substitute.
+Compute the percentage change in the price index.
+Tell me in what way a growth in interest rates might affect borrowing.
+Compose a short explanation of inflation for a younger pupil.
+Tell me why a business might keep some cash in reserve.
+Provide a description of the factors that influence where people settle.
+Provide an explanation of how a mountain range can affect rainfall.
+Tell me what the population density of the area demonstrated on the map is.
+Make a comparison of the transport networks of the two cities.
+Tell me which direction you would travel to reach the harbor.
+Make use of the scale to estimate the distance between the villages.
+Identify the river which forms the eastern boundary.
+How has tourism modified employment in this coastal town?
+Compose a paragraph about the benefits and drawbacks of urban growth.
+Where would you put a new clinic, and why?
+Provide a description of how the artist employs contrast in this painting.
+Provide an explanation of the impact of the repeated rhythm in the composition.
+Tell me what materials were made use of to make this sculpture.
+Make a comparison of the two performances in terms of tempo.
+Tell me which colors dominate the foreground.
+Draw a still life employing only straight lines.
+Select a photo and provide an explanation of how its framing guides attention.
+In what way does the lighting modify the atmosphere of the scene?
+Compose a short review of the exhibition for the school newsletter.
+Provide an instance of symmetry in the design.
+Provide an explanation of why the beam bends under the load.
+Provide a description of how the design stops water from going into the enclosure.
+Tell me what assumptions you made when estimating the material cost.
+Make a comparison of the strength of the two joints.
+Tell me which component limits the maximum operating temperature.
+Draw a diagram which is demonstrating how the portions fit together.
+Compute the volume of material which is required for the model.
+Tell me in what way the design could be changed to lower vibration.
+Before cutting the panels, record the dimensions.
+For what reason is a safety margin included in the specification?
+Make a revision plan for the next 2 weeks.
+Provide a summary of the chapter in your own words.
+Tell me what query would help you check your comprehension of this topic.
+Make a comparison between your answer and the worked instance.
+Tell me which step in the solution requires further explanation.
+Give feedback which identifies one strength and one area for improvement.
+Split the project into tasks which can be finished in one hour.
+Tell me in what way you will know if your practice session was effective.
+Write down three things which you learned from the experiment.
+Ask your instructor to clarify the last portion of the assignment.
+Please explain how to return a library book after closing time.
+Let me know where the nearest bus stop is.
+Tell me at what time we should leave to arrive before the doors open.
+Please place the fragile items in a separate box.
+Tell me which route avoids the steep hill.
+Make certain that the windows are closed before you depart.
+Provide the visitor with directions from the station to the museum.
+Tell me in what way I can keep the plants watered while I am away.
+Compose a note asking the neighbors to move their automobile.
+Tell me for what reason the kettle switches off before the water boils.
+Find a source which supports the claim about local air quality.
+Provide an explanation of why the date of publication matters for this investigation.
+Tell me what information is absent from this citation.
+Compare the approaches which are employed in the two studies.
+Tell me which source supplies the strongest evidence for the claim.
+Keep a record of the search terms which you employ.
+Provide a description of how the sample was chosen.
+In what way might the wording of a survey question influence the answers?
+Compose a brief explanation of the limitations of the data.
+Inquire of the librarian if the archive includes newspapers from 1920.
+Instructor, please explain why the denominator cannot be zero.
+Sam, please verify if the projector is linked.
+For the support technician: provide a description of exactly when the screen freezes.
+Pupils, compare your predictions with the observed outcomes.
+To the network administrator, tell me which device assigns these addresses.
+Let the class know how you reached your conclusion.
+Inquire of the writer what inspired the last chapter.
+Nurse, point out to the trainee where the sealed supplies are kept.
+Alex, write down the steps which you followed.
+For the lab group: tell me what evidence would contradict your hypothesis.
+Give a definition of biodiversity.
+Verify the spelling.
+Tell me what became different.
+Why at this time?
+Tell me whose notes these are.
+If the first test fails, do it again after checking the connections.
+Do not delete the original files if the backup hasn't been verified.
+Provide an explanation of whether the two outcomes agree, and point out any assumptions you employ.
+Given the same starting conditions, which model makes the more correct prediction?
+List the risks, rank them by severity, and provide an explanation of your top option.

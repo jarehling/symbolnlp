@@ -1,0 +1,232 @@
+{
+  "new_rule_count": 37,
+  "new_rules": [
+    {
+      "id": "directive_explanation",
+      "name": "explain directive to an event-noun request",
+      "requires_information_requests": false,
+      "requires_synonyms": false
+    },
+    {
+      "id": "directive_description",
+      "name": "describe directive to an event-noun request",
+      "requires_information_requests": false,
+      "requires_synonyms": false
+    },
+    {
+      "id": "directive_summary",
+      "name": "summarize directive to an event-noun request",
+      "requires_information_requests": false,
+      "requires_synonyms": false
+    },
+    {
+      "id": "directive_definition",
+      "name": "define directive to an event-noun request",
+      "requires_information_requests": false,
+      "requires_synonyms": false
+    },
+    {
+      "id": "directive_listing",
+      "name": "list directive to an event-noun request",
+      "requires_information_requests": false,
+      "requires_synonyms": false
+    },
+    {
+      "id": "directive_translation",
+      "name": "translate directive to an event-noun request",
+      "requires_information_requests": false,
+      "requires_synonyms": false
+    },
+    {
+      "id": "directive_prediction",
+      "name": "predict directive to an event-noun request",
+      "requires_information_requests": false,
+      "requires_synonyms": false
+    },
+    {
+      "id": "directive_revision",
+      "name": "revise directive to an event-noun request",
+      "requires_information_requests": false,
+      "requires_synonyms": false
+    },
+    {
+      "id": "directive_statement",
+      "name": "state directive to an event-noun request",
+      "requires_information_requests": false,
+      "requires_synonyms": false
+    },
+    {
+      "id": "comparison_request",
+      "name": "Comparison request with explicit comparison noun",
+      "requires_information_requests": false,
+      "requires_synonyms": false
+    },
+    {
+      "id": "indirect_information_request",
+      "name": "Licensed modal information request to polite imperative",
+      "requires_information_requests": true,
+      "requires_synonyms": false
+    },
+    {
+      "id": "recipient_information",
+      "name": "Tell recipient a wh-complement to let recipient know",
+      "requires_information_requests": true,
+      "requires_synonyms": false
+    },
+    {
+      "id": "recipient_inquiry",
+      "name": "Ask recipient an indirect question to inquire of recipient",
+      "requires_information_requests": false,
+      "requires_synonyms": false
+    },
+    {
+      "id": "recipient_demonstration",
+      "name": "Show recipient how/where with explicit recipient preposition",
+      "requires_information_requests": false,
+      "requires_synonyms": false
+    },
+    {
+      "id": "informational_provision",
+      "name": "Give informational content to provide content",
+      "requires_information_requests": false,
+      "requires_synonyms": true
+    },
+    {
+      "id": "verification_directive",
+      "name": "Check an explicit proposition or verifiable artifact",
+      "requires_information_requests": false,
+      "requires_synonyms": true
+    },
+    {
+      "id": "replacement_converse",
+      "name": "Replace X with Y to substitute Y for X",
+      "requires_information_requests": false,
+      "requires_synonyms": false
+    },
+    {
+      "id": "technical_restart",
+      "name": "Restart a computer device to reboot that device",
+      "requires_information_requests": false,
+      "requires_synonyms": true
+    },
+    {
+      "id": "data_ordering",
+      "name": "Sort data objects by a key to order them by that key",
+      "requires_information_requests": false,
+      "requires_synonyms": true
+    },
+    {
+      "id": "quantitative_determination",
+      "name": "Find an explicit mathematical quantity to determine it",
+      "requires_information_requests": false,
+      "requires_synonyms": true
+    },
+    {
+      "id": "equation_balancing",
+      "name": "Balance an equation to put it into balanced form",
+      "requires_information_requests": false,
+      "requires_synonyms": false
+    },
+    {
+      "id": "text_composition",
+      "name": "Write a textual artifact to compose that artifact",
+      "requires_information_requests": false,
+      "requires_synonyms": true
+    },
+    {
+      "id": "graph_drawing",
+      "name": "Draw a graph to produce a graph",
+      "requires_information_requests": false,
+      "requires_synonyms": false
+    },
+    {
+      "id": "text_combination",
+      "name": "Combine sentences or paragraphs to join them",
+      "requires_information_requests": false,
+      "requires_synonyms": true
+    },
+    {
+      "id": "redundancy_elimination",
+      "name": "Remove textual redundancy to eliminate it",
+      "requires_information_requests": false,
+      "requires_synonyms": true
+    },
+    {
+      "id": "evidence_identification",
+      "name": "Identify discourse evidence to point it out",
+      "requires_information_requests": false,
+      "requires_synonyms": true
+    },
+    {
+      "id": "negative_inclusion",
+      "name": "Do not include X in Y to leave X out of Y",
+      "requires_information_requests": false,
+      "requires_synonyms": false
+    },
+    {
+      "id": "spatial_query",
+      "name": "Locative where question to at what location question",
+      "requires_information_requests": true,
+      "requires_synonyms": false
+    },
+    {
+      "id": "temporal_query",
+      "name": "Adverbial what-time question with explicit preposition",
+      "requires_information_requests": true,
+      "requires_synonyms": false
+    },
+    {
+      "id": "absence_predicate",
+      "name": "Missing information to absent information in a from-frame",
+      "requires_information_requests": false,
+      "requires_synonyms": true
+    },
+    {
+      "id": "intransitive_change",
+      "name": "Nonagentive change to become different",
+      "requires_information_requests": false,
+      "requires_synonyms": false
+    },
+    {
+      "id": "elliptical_time",
+      "name": "Elliptical why now/then to explicit deictic time",
+      "requires_information_requests": false,
+      "requires_synonyms": false
+    },
+    {
+      "id": "action_repetition",
+      "name": "Repeat an explicit action to do that action again",
+      "requires_information_requests": false,
+      "requires_synonyms": false
+    },
+    {
+      "id": "embedded_polar",
+      "name": "Finite embedded whether/if question alternation",
+      "requires_information_requests": false,
+      "requires_synonyms": false
+    },
+    {
+      "id": "discernment_tell",
+      "name": "Tell whether without recipient to determine whether",
+      "requires_information_requests": false,
+      "requires_synonyms": true
+    },
+    {
+      "id": "question_embedding",
+      "name": "Parsed wh-question to licensed indirect information request",
+      "requires_information_requests": true,
+      "requires_synonyms": false
+    },
+    {
+      "id": "feasibility_query",
+      "name": "Existence of a way to act to practical-possibility query",
+      "requires_information_requests": true,
+      "requires_synonyms": false
+    }
+  ],
+  "extended_existing_rules": [
+    "interrogative_passive",
+    "manner_question",
+    "symbolic_meaning"
+  ]
+}

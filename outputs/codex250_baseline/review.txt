@@ -1,0 +1,1929 @@
+1. INPUT: Could you tell me why the printer keeps disconnecting?
+   OUTPUT: Could you tell me why the printer keeps disconnecting?
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+2. INPUT: Please restart the laptop after saving your work.
+   OUTPUT: Please restart the laptop after saving your work.
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+3. INPUT: Help me find the folder that contains yesterday's backup.
+   OUTPUT: Assist me find the folder which contains the backup of yesterday.
+   Candidate 1: Assist me find the folder which contains the backup of yesterday.
+     Rules: help→assist; that → which; possessive → 'of' phrase
+   Candidate 2: Assist me find the folder that contains the backup of yesterday.
+     Rules: help→assist; possessive → 'of' phrase
+   Candidate 3: Assist me find the folder which contains yesterday's backup.
+     Rules: help→assist; that → which
+   Candidate 4: Help me find the folder which contains the backup of yesterday.
+     Rules: that → which; possessive → 'of' phrase
+   Candidate 5: Help me find the folder that contains the backup of yesterday.
+     Rules: possessive → 'of' phrase
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+4. INPUT: How can I connect this tablet to the office Wi-Fi?
+   OUTPUT: How can I link this tablet to the office Wi-Fi?
+   Candidate 1: How can I link this tablet to the office Wi-Fi?
+     Rules: connect→link
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+5. INPUT: Which cable should I use for this monitor?
+   OUTPUT: Which cable should I employ for this monitor?
+   Candidate 1: Which cable should I employ for this monitor?
+     Rules: use→employ
+   Candidate 2: Which cable should I make use of for this monitor?
+     Rules: addition:make_use_of
+   Candidate 3: Which cable should I utilize for this monitor?
+     Rules: use→utilize
+   Attempts: 5; rejected: 0; stop: path_space_exhausted
+
+6. INPUT: Show the new employee how to reset a forgotten password.
+   OUTPUT: Demonstrate the new worker how to reset a forgotten password.
+   Candidate 1: Demonstrate the new worker how to reset a forgotten password.
+     Rules: show→demonstrate; employee→worker
+   Candidate 2: Show the new worker how to reset a forgotten password.
+     Rules: employee→worker
+   Candidate 3: Demonstrate the new employee how to reset a forgotten password.
+     Rules: show→demonstrate
+   Attempts: 3; rejected: 0; stop: path_space_exhausted
+
+7. INPUT: I need instructions for changing the default browser.
+   OUTPUT: I require instructions for modifying the default browser.
+   Candidate 1: I require instructions for modifying the default browser.
+     Rules: need→require; changing→modifying
+   Candidate 2: I require instructions for altering the default browser.
+     Rules: need→require; changing→altering
+   Candidate 3: I require instructions for changing the default browser.
+     Rules: need→require
+   Candidate 4: I need instructions for altering the default browser.
+     Rules: changing→altering
+   Candidate 5: I need instructions for modifying the default browser.
+     Rules: changing→modifying
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+8. INPUT: Would you explain what this error message means?
+   OUTPUT: Would you explain what this error message means?
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+9. INPUT: Before you unplug the router, check the status lights.
+   OUTPUT: Check the status lights before you unplug the router.
+   Candidate 1: Check the status lights before you unplug the router.
+     Rules: moved 'Before you unplug the…' to end
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+10. INPUT: Tell the help desk whether the problem affects every user.
+   OUTPUT: Tell the assistance desk whether every user is affected by the difficulty.
+   Candidate 1: Tell the assistance desk whether every user is affected by the difficulty.
+     Rules: help→assistance; passive voice; problem→difficulty
+   Candidate 2: Tell the assistance desk whether every user is affected by the issue.
+     Rules: help→assistance; passive voice; problem→issue
+   Candidate 3: Tell the assistance desk whether the issue affects every user.
+     Rules: help→assistance; problem→issue
+   Candidate 4: Tell the assistance desk whether every user is affected by the problem.
+     Rules: help→assistance; passive voice
+   Candidate 5: Tell the help desk whether every user is affected by the issue.
+     Rules: passive voice; problem→issue
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+11. INPUT: List the services that start automatically on this server.
+   OUTPUT: List the services which commence automatically on this server.
+   Candidate 1: List the services which commence automatically on this server.
+     Rules: that → which; start→commence
+   Candidate 2: List the services which begin automatically on this server.
+     Rules: that → which; start→begin
+   Candidate 3: List the services which start automatically on this server.
+     Rules: that → which
+   Candidate 4: List the services that begin automatically on this server.
+     Rules: start→begin
+   Candidate 5: List the services that commence automatically on this server.
+     Rules: start→commence
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+12. INPUT: Find out how much disk space remains on the backup volume.
+   OUTPUT: Learn how much disk space stays on the backup volume.
+   Candidate 1: Learn how much disk space stays on the backup volume.
+     Rules: find out→learn; remain→stay
+   Candidate 2: Discover how much disk space stays on the backup volume.
+     Rules: find out→discover; remain→stay
+   Candidate 3: Find out how much disk space stays on the backup volume.
+     Rules: remain→stay
+   Candidate 4: Discover how much disk space remains on the backup volume.
+     Rules: find out→discover
+   Candidate 5: Learn how much disk space remains on the backup volume.
+     Rules: find out→learn
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+13. INPUT: Make sure the nightly backup completed successfully.
+   OUTPUT: Make sure the nightly backup successfully finished.
+   Candidate 1: Make sure the nightly backup successfully finished.
+     Rules: moved 'successfully' to mid; complete→finish
+   Candidate 2: Make sure the nightly backup successfully completed.
+     Rules: moved 'successfully' to mid
+   Candidate 3: Make sure the nightly backup finished successfully.
+     Rules: complete→finish
+   Attempts: 3; rejected: 0; stop: path_space_exhausted
+
+14. INPUT: What is the purpose of a reverse proxy?
+   OUTPUT: Explain what the aim of a reverse proxy is.
+   Candidate 1: Explain what the aim of a reverse proxy is.
+     Rules: addition:copular_embedding; purpose→aim
+   Candidate 2: What is the aim of a reverse proxy?
+     Rules: purpose→aim
+   Candidate 3: Explain what the purpose of a reverse proxy is.
+     Rules: addition:copular_embedding
+   Attempts: 4; rejected: 0; stop: path_space_exhausted
+
+15. INPUT: When should the expired certificate be replaced?
+   OUTPUT: When should the expired certificate be replaced?
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+16. INPUT: Keep the old configuration until the replacement passes its checks.
+   OUTPUT: Till the replacement passes its checks, keep the old configuration.
+   Candidate 1: Till the replacement passes its checks, keep the old configuration.
+     Rules: moved 'until the replacement passes…' to front; until→till
+   Candidate 2: Until the replacement passes its checks, keep the old configuration.
+     Rules: moved 'until the replacement passes…' to front
+   Candidate 3: Keep the old configuration till the replacement passes its checks.
+     Rules: until→till
+   Attempts: 3; rejected: 0; stop: path_space_exhausted
+
+17. INPUT: Describe the steps required to add a new user account.
+   OUTPUT: Provide a description of the steps which are required to add a new user account.
+   Candidate 1: Provide a description of the steps which are required to add a new user account.
+     Rules: describe → give a description; participle → relative clause; relative pronoun 'which'
+   Candidate 2: Give a description of the steps which are required to add a new user account.
+     Rules: describe → give a description; participle → relative clause; relative pronoun 'which'
+   Candidate 3: Describe the steps which are required to add a new user account.
+     Rules: participle → relative clause; relative pronoun 'which'
+   Candidate 4: Give a description of the steps that are required to add a new user account.
+     Rules: describe → give a description; participle → relative clause
+   Candidate 5: Provide a description of the steps that are required to add a new user account.
+     Rules: describe → give a description; participle → relative clause
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+18. INPUT: Is there a way to schedule this job without administrator privileges?
+   OUTPUT: Is there a way to schedule this position without administrator privileges?
+   Candidate 1: Is there a way to schedule this position without administrator privileges?
+     Rules: job→position
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+19. INPUT: After the update finishes, verify that the application starts.
+   OUTPUT: After the update finishes, verify that the application commences.
+   Candidate 1: After the update finishes, verify that the application commences.
+     Rules: start→commence
+   Candidate 2: After the update finishes, verify that the application begins.
+     Rules: start→begin
+   Attempts: 2; rejected: 0; stop: path_space_exhausted
+
+20. INPUT: Ask the administrator which machines still need patches.
+   OUTPUT: Ask the administrator that machines still require patches.
+   Candidate 1: Ask the administrator that machines still require patches.
+     Rules: which → that; need→require
+   Candidate 2: Ask the administrator which machines still require patches.
+     Rules: need→require
+   Candidate 3: Ask the administrator that machines still need patches.
+     Rules: which → that
+   Attempts: 3; rejected: 0; stop: path_space_exhausted
+
+21. INPUT: Explain the difference between a list and a tuple in Python.
+   OUTPUT: Provide an explanation of the difference between a list and a tuple in Python.
+   Candidate 1: Provide an explanation of the difference between a list and a tuple in Python.
+     Rules: explain → give an explanation
+   Candidate 2: Give an explanation of the difference between a list and a tuple in Python.
+     Rules: explain → give an explanation
+   Attempts: 2; rejected: 0; stop: path_space_exhausted
+
+22. INPUT: Write a function that returns the smallest value in a sequence.
+   OUTPUT: Write a function which returns the smallest value in a sequence.
+   Candidate 1: Write a function which returns the smallest value in a sequence.
+     Rules: that → which
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+23. INPUT: Can you show me how to handle a missing configuration file?
+   OUTPUT: Can you demonstrate me how to manage a missing configuration file?
+   Candidate 1: Can you demonstrate me how to manage a missing configuration file?
+     Rules: show→demonstrate; handle→manage
+   Candidate 2: Can you demonstrate me how to deal with a missing configuration file?
+     Rules: show→demonstrate; handle→deal with
+   Candidate 3: Can you demonstrate me how to handle a missing configuration file?
+     Rules: show→demonstrate
+   Candidate 4: Can you show me how to deal with a missing configuration file?
+     Rules: handle→deal with
+   Candidate 5: Can you show me how to manage a missing configuration file?
+     Rules: handle→manage
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+24. INPUT: Refactor this loop without changing its output.
+   OUTPUT: Refactor this loop without modifying its output.
+   Candidate 1: Refactor this loop without modifying its output.
+     Rules: changing→modifying
+   Candidate 2: Refactor this loop without altering its output.
+     Rules: changing→altering
+   Attempts: 2; rejected: 0; stop: path_space_exhausted
+
+25. INPUT: Why does this function return an empty string?
+   OUTPUT: For what reason does this function return an empty string?
+   Candidate 1: For what reason does this function return an empty string?
+     Rules: addition:reason_question
+   Candidate 2: Explain why this function returns an empty string.
+     Rules: addition:explanation_request
+   Attempts: 2; rejected: 0; stop: path_space_exhausted
+
+26. INPUT: Check whether the input is valid before storing it.
+   OUTPUT: Check whether the input is valid before storing it.
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+27. INPUT: Give an example of a recursive function.
+   OUTPUT: Give an instance of a recursive function.
+   Candidate 1: Give an instance of a recursive function.
+     Rules: example→instance
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+28. INPUT: Replace the repeated code with a helper function.
+   OUTPUT: Replace the repeated code with a helper function.
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+29. INPUT: What happens if two threads update the same counter?
+   OUTPUT: What occurs if the same counter is updated by two threads?
+   Candidate 1: What occurs if the same counter is updated by two threads?
+     Rules: happens→occurs; passive voice
+   Candidate 2: What happens if the same counter is updated by two threads?
+     Rules: passive voice
+   Candidate 3: What occurs if two threads update the same counter?
+     Rules: happens→occurs
+   Attempts: 3; rejected: 0; stop: path_space_exhausted
+
+30. INPUT: Document the assumptions made by this parser.
+   OUTPUT: Document the assumptions which are made by this parser.
+   Candidate 1: Document the assumptions which are made by this parser.
+     Rules: participle → relative clause; relative pronoun 'which'
+   Candidate 2: Document the assumptions that are made by this parser.
+     Rules: participle → relative clause
+   Attempts: 2; rejected: 0; stop: path_space_exhausted
+
+31. INPUT: Sort the records by date, from oldest to newest.
+   OUTPUT: Sort the records by date, from oldest to newest.
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+32. INPUT: Remove rows that have no customer identifier.
+   OUTPUT: Remove rows which have no client identifier.
+   Candidate 1: Remove rows which have no client identifier.
+     Rules: that → which; customer→client
+   Candidate 2: Remove rows that have no client identifier.
+     Rules: customer→client
+   Candidate 3: Remove rows which have no customer identifier.
+     Rules: that → which
+   Attempts: 3; rejected: 0; stop: path_space_exhausted
+
+33. INPUT: How many entries contain a missing postal code?
+   OUTPUT: How numerous entries contain a missing postal code?
+   Candidate 1: How numerous entries contain a missing postal code?
+     Rules: many→numerous
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+34. INPUT: Summarize the sales figures for each quarter.
+   OUTPUT: For each quarter, summarize the sales figures.
+   Candidate 1: For each quarter, summarize the sales figures.
+     Rules: moved 'for each quarter' to front
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+35. INPUT: Which column contains the measurement units?
+   OUTPUT: Which column contains the measurement units?
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+36. INPUT: Calculate the average response time for each region.
+   OUTPUT: Compute the average response time for each area.
+   Candidate 1: Compute the average response time for each area.
+     Rules: calculate→compute; region→area
+   Candidate 2: Calculate the average response time for each area.
+     Rules: region→area
+   Candidate 3: Compute the average response time for each region.
+     Rules: calculate→compute
+   Attempts: 3; rejected: 0; stop: path_space_exhausted
+
+37. INPUT: Show me the rows where the invoice total exceeds 500.
+   OUTPUT: Show the rows where the invoice total exceeds 500 to me.
+   Candidate 1: Show the rows where the invoice total exceeds 500 to me.
+     Rules: double object → 'to' phrase
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+38. INPUT: Compare the median with the arithmetic mean.
+   OUTPUT: Compare the median with the arithmetic mean.
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+39. INPUT: Make a copy of the original spreadsheet before editing it.
+   OUTPUT: Before editing it, make a copy of the original spreadsheet.
+   Candidate 1: Before editing it, make a copy of the original spreadsheet.
+     Rules: moved 'before editing it' to front
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+40. INPUT: Why might a sample average differ from the population average?
+   OUTPUT: Why might a sample average differ from the population average?
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+41. INPUT: Explain why password reuse creates a security risk.
+   OUTPUT: Explain why a security risk is generated by password reuse.
+   Candidate 1: Explain why a security risk is generated by password reuse.
+     Rules: passive voice; create→generate
+   Candidate 2: Explain why a security risk is made by password reuse.
+     Rules: passive voice; create→make
+   Candidate 3: Explain why password reuse makes a security risk.
+     Rules: create→make
+   Candidate 4: Explain why password reuse generates a security risk.
+     Rules: create→generate
+   Candidate 5: Explain why a security risk is created by password reuse.
+     Rules: passive voice
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+42. INPUT: Turn on automatic updates for the team's laptops.
+   OUTPUT: Turn on automatic updates for the laptops of the team.
+   Candidate 1: Turn on automatic updates for the laptops of the team.
+     Rules: possessive → 'of' phrase
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+43. INPUT: Check that the backup can be restored in an isolated test environment.
+   OUTPUT: Check that the backup can be restored in an isolated test environment.
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+44. INPUT: What should an employee do after receiving a suspicious attachment?
+   OUTPUT: What should a worker do after getting a suspicious attachment?
+   Candidate 1: What should a worker do after getting a suspicious attachment?
+     Rules: employee→worker; receiving→getting
+   Candidate 2: What should an employee do after getting a suspicious attachment?
+     Rules: receiving→getting
+   Candidate 3: What should a worker do after receiving a suspicious attachment?
+     Rules: employee→worker
+   Attempts: 3; rejected: 0; stop: path_space_exhausted
+
+45. INPUT: Who is responsible for approving access to the payroll system?
+   OUTPUT: Who is responsible for accepting access to the payroll system?
+   Candidate 1: Who is responsible for accepting access to the payroll system?
+     Rules: approving→accepting
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+46. INPUT: Describe how to report a lost work phone.
+   OUTPUT: Describe how to report a lost work phone.
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+47. INPUT: Do not include passwords in the incident report.
+   OUTPUT: Do not include passwords in the incident report.
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+48. INPUT: Review the account permissions and remove access that is no longer needed.
+   OUTPUT: Carry out a review of the account permissions and remove access which is no longer required.
+   Candidate 1: Carry out a review of the account permissions and remove access which is no longer required.
+     Rules: review → conduct a review; that → which; need→require
+   Candidate 2: Conduct a review of the account permissions and remove access which is no longer required.
+     Rules: review → conduct a review; that → which; need→require
+   Candidate 3: Review the account permissions and remove access which is no longer required.
+     Rules: that → which; need→require
+   Candidate 4: Conduct a review of the account permissions and remove access that is no longer required.
+     Rules: review → conduct a review; need→require
+   Candidate 5: Carry out a review of the account permissions and remove access which is no longer needed.
+     Rules: review → conduct a review; that → which
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+49. INPUT: Where should we store the recovery codes?
+   OUTPUT: Where should we store the recovery codes?
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+50. INPUT: Tell the security team when the unexpected login occurred.
+   OUTPUT: Tell the security team when the unexpected login happened.
+   Candidate 1: Tell the security team when the unexpected login happened.
+     Rules: occur→happen
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+51. INPUT: Draft a short message asking the team to confirm the meeting time.
+   OUTPUT: Draft a short message which is asking the team to verify the meeting time.
+   Candidate 1: Draft a short message which is asking the team to verify the meeting time.
+     Rules: participle → relative clause; relative pronoun 'which'; confirm→verify
+   Candidate 2: Draft a short message that is asking the team to verify the meeting time.
+     Rules: participle → relative clause; confirm→verify
+   Candidate 3: Draft a short message which is asking the team to confirm the meeting time.
+     Rules: participle → relative clause; relative pronoun 'which'
+   Candidate 4: Draft a short message that is asking the team to confirm the meeting time.
+     Rules: participle → relative clause
+   Candidate 5: Draft a short message asking the team to verify the meeting time.
+     Rules: confirm→verify
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+52. INPUT: Could you give me a summary of the main decisions?
+   OUTPUT: Could you give me a summary of the principal decisions?
+   Candidate 1: Could you give me a summary of the principal decisions?
+     Rules: main→principal
+   Candidate 2: Could you give me a summary of the chief decisions?
+     Rules: main→chief
+   Candidate 3: Could you give me a summary of the primary decisions?
+     Rules: main→primary
+   Attempts: 3; rejected: 0; stop: path_space_exhausted
+
+53. INPUT: Ask Jordan whether Friday afternoon is convenient.
+   OUTPUT: Ask Jordan whether Friday afternoon is convenient.
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+54. INPUT: Make a list of the questions that remain unanswered.
+   OUTPUT: Make a list of the queries which stay unanswered.
+   Candidate 1: Make a list of the queries which stay unanswered.
+     Rules: questions→queries; that → which; remain→stay
+   Candidate 2: Make a list of the queries that stay unanswered.
+     Rules: questions→queries; remain→stay
+   Candidate 3: Make a list of the queries which remain unanswered.
+     Rules: questions→queries; that → which
+   Candidate 4: Make a list of the questions which stay unanswered.
+     Rules: that → which; remain→stay
+   Candidate 5: Make a list of the questions that stay unanswered.
+     Rules: remain→stay
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+55. INPUT: Which proposal best fits the client's stated requirements?
+   OUTPUT: Which proposal best fits the customer's stated requirements?
+   Candidate 1: Which proposal best fits the customer's stated requirements?
+     Rules: client→customer
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+56. INPUT: Rewrite this paragraph so that a new colleague can understand it.
+   OUTPUT: Rewrite this paragraph so that a new colleague can grasp it.
+   Candidate 1: Rewrite this paragraph so that a new colleague can grasp it.
+     Rules: understand→grasp
+   Candidate 2: Rewrite this paragraph so that a new colleague can comprehend it.
+     Rules: understand→comprehend
+   Attempts: 2; rejected: 0; stop: path_space_exhausted
+
+57. INPUT: Tell us what changed between the two versions.
+   OUTPUT: Tell us what changed between the two versions.
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+58. INPUT: Set aside ten minutes for questions at the end.
+   OUTPUT: Ten minutes, set aside for queries at the end.
+   Candidate 1: Ten minutes, set aside for queries at the end.
+     Rules: moved 'ten minutes' to front; questions→queries
+   Candidate 2: Ten minutes, set aside for questions at the end.
+     Rules: moved 'ten minutes' to front
+   Candidate 3: Set aside ten minutes for queries at the end.
+     Rules: questions→queries
+   Attempts: 3; rejected: 0; stop: path_space_exhausted
+
+59. INPUT: I would like you to explain the delay to the customer.
+   OUTPUT: I would like you providing an explanation of the delay to the client.
+   Candidate 1: I would like you providing an explanation of the delay to the client.
+     Rules: infinitive → gerund; explain → give an explanation; customer→client
+   Candidate 2: I would like you giving an explanation of the delay to the client.
+     Rules: infinitive → gerund; explain → give an explanation; customer→client
+   Candidate 3: I would like you to give an explanation of the delay to the client.
+     Rules: explain → give an explanation; customer→client
+   Candidate 4: I would like you explaining the delay to the client.
+     Rules: infinitive → gerund; customer→client
+   Candidate 5: I would like you giving an explanation of the delay to the customer.
+     Rules: infinitive → gerund; explain → give an explanation
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+60. INPUT: Before making a decision, compare the two estimates.
+   OUTPUT: Compare the two estimates before making a decision.
+   Candidate 1: Compare the two estimates before making a decision.
+     Rules: moved 'Before making a decision' to end
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+61. INPUT: Find the area of a triangle with base 8 cm and height 5 cm.
+   OUTPUT: Find the area of a triangle with base 8 cm and height 5 cm.
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+62. INPUT: Show that the sum of two odd integers is even.
+   OUTPUT: Demonstrate that the sum of two unusual integers is even.
+   Candidate 1: Demonstrate that the sum of two unusual integers is even.
+     Rules: show→demonstrate; odd→unusual
+   Candidate 2: Demonstrate that the sum of two peculiar integers is even.
+     Rules: show→demonstrate; odd→peculiar
+   Candidate 3: Demonstrate that the sum of two strange integers is even.
+     Rules: show→demonstrate; odd→strange
+   Candidate 4: Show that the sum of two unusual integers is even.
+     Rules: odd→unusual
+   Candidate 5: Show that the sum of two peculiar integers is even.
+     Rules: odd→peculiar
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+63. INPUT: What does the slope of this line represent?
+   OUTPUT: What does the slope of this line represent?
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+64. INPUT: Solve the equation 3x + 7 = 22.
+   OUTPUT: Resolve the equation 3x + 7 = 22.
+   Candidate 1: Resolve the equation 3x + 7 = 22.
+     Rules: solve→resolve
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+65. INPUT: Which fraction is greater, 3/4 or 5/8?
+   OUTPUT: Which fraction is greater, 3/4 or 5/8?
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+66. INPUT: Explain how you know that the two triangles are congruent.
+   OUTPUT: Explain how you know the two triangles are congruent.
+   Candidate 1: Explain how you know the two triangles are congruent.
+     Rules: dropped 'that'
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+67. INPUT: Give two examples of irrational numbers.
+   OUTPUT: Give 2 instances of irrational numbers.
+   Candidate 1: Give 2 instances of irrational numbers.
+     Rules: addition:cardinal_rendering; examples→instances
+   Candidate 2: Give two instances of irrational numbers.
+     Rules: examples→instances
+   Candidate 3: Give 2 examples of irrational numbers.
+     Rules: addition:cardinal_rendering
+   Attempts: 4; rejected: 0; stop: path_space_exhausted
+
+68. INPUT: Draw a graph of the relationship between distance and time.
+   OUTPUT: Draw a graph of the relationship between distance and time.
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+69. INPUT: State the conditions under which this theorem applies.
+   OUTPUT: State the conditions which under which this theorem applies.
+   Candidate 1: State the conditions which under which this theorem applies.
+     Rules: added relative pronoun; relative pronoun 'which'
+   Candidate 2: State the conditions that under which this theorem applies.
+     Rules: added relative pronoun
+   Attempts: 2; rejected: 0; stop: path_space_exhausted
+
+70. INPUT: How would doubling the radius affect the area of a circle?
+   OUTPUT: How would doubling the radius affect the area of a circle?
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+71. INPUT: Describe the forces acting on a book resting on a table.
+   OUTPUT: Provide a description of the forces acting on a book which is taking a rest on a table.
+   Candidate 1: Provide a description of the forces acting on a book which is taking a rest on a table.
+     Rules: describe → give a description; rest → take a rest; participle → relative clause; relative pronoun 'which'
+   Candidate 2: Give a description of the forces acting on a book which is taking a rest on a table.
+     Rules: describe → give a description; rest → take a rest; participle → relative clause; relative pronoun 'which'
+   Candidate 3: Give a description of the forces acting on a book which is resting on a table.
+     Rules: describe → give a description; participle → relative clause; relative pronoun 'which'
+   Candidate 4: Provide a description of the forces acting on a book which is resting on a table.
+     Rules: describe → give a description; participle → relative clause; relative pronoun 'which'
+   Candidate 5: Provide a description of the forces acting on a book that is taking a rest on a table.
+     Rules: describe → give a description; rest → take a rest; participle → relative clause
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+72. INPUT: Why does a metal spoon feel colder than a wooden spoon?
+   OUTPUT: For what reason does a metal spoon feel colder than a wooden spoon?
+   Candidate 1: For what reason does a metal spoon feel colder than a wooden spoon?
+     Rules: addition:reason_question
+   Candidate 2: Explain why a metal spoon feels colder than a wooden spoon.
+     Rules: addition:explanation_request
+   Attempts: 2; rejected: 0; stop: path_space_exhausted
+
+73. INPUT: Calculate the speed of a cyclist who travels 120 meters in 20 seconds.
+   OUTPUT: Compute the speed of a cyclist that travels 120 meters in 20 seconds.
+   Candidate 1: Compute the speed of a cyclist that travels 120 meters in 20 seconds.
+     Rules: calculate→compute; who → that
+   Candidate 2: Calculate the speed of a cyclist that travels 120 meters in 20 seconds.
+     Rules: who → that
+   Candidate 3: Compute the speed of a cyclist who travels 120 meters in 20 seconds.
+     Rules: calculate→compute
+   Attempts: 3; rejected: 0; stop: path_space_exhausted
+
+74. INPUT: Explain what happens to energy when a pendulum swings.
+   OUTPUT: Explain what happens to energy when a pendulum swings.
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+75. INPUT: Which object has the greater momentum?
+   OUTPUT: Which object has the greater momentum?
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+76. INPUT: Use a diagram to show the direction of the electric field.
+   OUTPUT: Make use of a diagram to demonstrate the direction of the electric field.
+   Candidate 1: Make use of a diagram to demonstrate the direction of the electric field.
+     Rules: addition:make_use_of; show→demonstrate
+   Candidate 2: Use a diagram to demonstrate the direction of the electric field.
+     Rules: show→demonstrate
+   Candidate 3: Make use of a diagram to show the direction of the electric field.
+     Rules: addition:make_use_of
+   Attempts: 4; rejected: 0; stop: path_space_exhausted
+
+77. INPUT: Compare a series circuit with a parallel circuit.
+   OUTPUT: Compare a series circuit with a parallel circuit.
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+78. INPUT: How can you tell whether the acceleration is constant?
+   OUTPUT: How can you tell whether the acceleration is constant?
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+79. INPUT: Write down the assumptions used in your calculation.
+   OUTPUT: Write down the assumptions which are employed in your calculation.
+   Candidate 1: Write down the assumptions which are employed in your calculation.
+     Rules: participle → relative clause; relative pronoun 'which'; use→employ
+   Candidate 2: Write down the assumptions which are utilized in your calculation.
+     Rules: participle → relative clause; relative pronoun 'which'; use→utilize
+   Candidate 3: Write down the assumptions which are used in your calculation.
+     Rules: participle → relative clause; relative pronoun 'which'
+   Candidate 4: Write down the assumptions that are utilized in your calculation.
+     Rules: participle → relative clause; use→utilize
+   Candidate 5: Write down the assumptions that are employed in your calculation.
+     Rules: participle → relative clause; use→employ
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+80. INPUT: What would happen to the current if the resistance increased?
+   OUTPUT: What would happen to the current if the resistance grew?
+   Candidate 1: What would happen to the current if the resistance grew?
+     Rules: increase→grow
+   Candidate 2: What would happen to the current if the resistance rose?
+     Rules: increase→rise
+   Attempts: 2; rejected: 0; stop: path_space_exhausted
+
+81. INPUT: Explain the difference between an element and a compound.
+   OUTPUT: Provide an explanation of the difference between an element and a compound.
+   Candidate 1: Provide an explanation of the difference between an element and a compound.
+     Rules: explain → give an explanation
+   Candidate 2: Give an explanation of the difference between an element and a compound.
+     Rules: explain → give an explanation
+   Attempts: 2; rejected: 0; stop: path_space_exhausted
+
+82. INPUT: Balance the equation for the reaction between hydrogen and oxygen.
+   OUTPUT: Balance the equation for the reaction between hydrogen and oxygen.
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+83. INPUT: What evidence suggests that a chemical reaction has occurred?
+   OUTPUT: What evidence indicates that a chemical reaction has happened?
+   Candidate 1: What evidence indicates that a chemical reaction has happened?
+     Rules: suggests→indicates; occur→happen
+   Candidate 2: What evidence suggests that a chemical reaction has happened?
+     Rules: occur→happen
+   Candidate 3: What evidence indicates that a chemical reaction has occurred?
+     Rules: suggests→indicates
+   Attempts: 3; rejected: 0; stop: path_space_exhausted
+
+84. INPUT: Describe how temperature affects the rate of this reaction.
+   OUTPUT: Describe how the rate of this reaction is affected by temperature.
+   Candidate 1: Describe how the rate of this reaction is affected by temperature.
+     Rules: passive voice
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+85. INPUT: Which solution has the lower pH?
+   OUTPUT: Which solution has the lower pH?
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+86. INPUT: Give the names of the products formed in this reaction.
+   OUTPUT: Give the names of the products which are formed in this reaction.
+   Candidate 1: Give the names of the products which are formed in this reaction.
+     Rules: participle → relative clause; relative pronoun 'which'
+   Candidate 2: Give the names of the products that are formed in this reaction.
+     Rules: participle → relative clause
+   Attempts: 2; rejected: 0; stop: path_space_exhausted
+
+87. INPUT: Predict whether the salt will dissolve in water.
+   OUTPUT: Predict whether the salt will dissolve in water.
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+88. INPUT: Use the periodic table to identify the element with atomic number 12.
+   OUTPUT: Make use of the periodic table to identify the element with atomic number 12.
+   Candidate 1: Make use of the periodic table to identify the element with atomic number 12.
+     Rules: addition:make_use_of
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+89. INPUT: How could you separate sand from a mixture of sand and salt?
+   OUTPUT: How could you separate sand from a mixture of sand and salt?
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+90. INPUT: Record the color of the solution before adding the indicator.
+   OUTPUT: Before adding the indicator, record the color of the solution.
+   Candidate 1: Before adding the indicator, record the color of the solution.
+     Rules: moved 'before adding the indicator' to front
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+91. INPUT: Explain how the structure of a leaf supports photosynthesis.
+   OUTPUT: Explain how photosynthesis is supported by the structure of a leaf.
+   Candidate 1: Explain how photosynthesis is supported by the structure of a leaf.
+     Rules: passive voice
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+92. INPUT: Describe the role of the cell membrane.
+   OUTPUT: Provide a description of the role of the cell membrane.
+   Candidate 1: Provide a description of the role of the cell membrane.
+     Rules: describe → give a description
+   Candidate 2: Give a description of the role of the cell membrane.
+     Rules: describe → give a description
+   Attempts: 2; rejected: 0; stop: path_space_exhausted
+
+93. INPUT: What is the function of red blood cells?
+   OUTPUT: Explain what the function of red blood cells is.
+   Candidate 1: Explain what the function of red blood cells is.
+     Rules: addition:copular_embedding
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+94. INPUT: Compare the life cycles of a butterfly and a frog.
+   OUTPUT: Compare the life cycles of a butterfly and a frog.
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+95. INPUT: Which organ produces insulin?
+   OUTPUT: Which organ produces insulin?
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+96. INPUT: Give an example of an adaptation that helps an animal survive in a desert.
+   OUTPUT: Give an instance of an adaptation which assists an animal survive in a desert.
+   Candidate 1: Give an instance of an adaptation which assists an animal survive in a desert.
+     Rules: example→instance; that → which; help→assist
+   Candidate 2: Give an instance of an adaptation that assists an animal survive in a desert.
+     Rules: example→instance; help→assist
+   Candidate 3: Give an instance of an adaptation which helps an animal survive in a desert.
+     Rules: example→instance; that → which
+   Candidate 4: Give an example of an adaptation which assists an animal survive in a desert.
+     Rules: that → which; help→assist
+   Candidate 5: Give an example of an adaptation that assists an animal survive in a desert.
+     Rules: help→assist
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+97. INPUT: Why is genetic variation important in a population?
+   OUTPUT: Explain for what reason genetic variation is significant in a population.
+   Candidate 1: Explain for what reason genetic variation is significant in a population.
+     Rules: addition:copular_embedding; addition:reason_question; important→significant
+   Candidate 2: Explain for what reason genetic variation is important in a population.
+     Rules: addition:copular_embedding; addition:reason_question
+   Candidate 3: For what reason is genetic variation significant in a population?
+     Rules: addition:reason_question; important→significant
+   Candidate 4: Explain why genetic variation is significant in a population.
+     Rules: addition:copular_embedding; important→significant
+   Candidate 5: Explain why genetic variation is important in a population.
+     Rules: addition:copular_embedding
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+98. INPUT: Label the parts of the flower shown in the diagram.
+   OUTPUT: Label the portions of the flower which is demonstrated in the diagram.
+   Candidate 1: Label the portions of the flower which is demonstrated in the diagram.
+     Rules: parts→portions; participle → relative clause; relative pronoun 'which'; show→demonstrate
+   Candidate 2: Label the portions of the flower that is demonstrated in the diagram.
+     Rules: parts→portions; participle → relative clause; show→demonstrate
+   Candidate 3: Label the portions of the flower which is shown in the diagram.
+     Rules: parts→portions; participle → relative clause; relative pronoun 'which'
+   Candidate 4: Label the parts of the flower which is demonstrated in the diagram.
+     Rules: participle → relative clause; relative pronoun 'which'; show→demonstrate
+   Candidate 5: Label the parts of the flower that is demonstrated in the diagram.
+     Rules: participle → relative clause; show→demonstrate
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+99. INPUT: Tell your lab partner how to use the microscope safely.
+   OUTPUT: Tell your lab partner how to employ the microscope safely.
+   Candidate 1: Tell your lab partner how to employ the microscope safely.
+     Rules: use→employ
+   Candidate 2: Tell your lab partner how to make use of the microscope safely.
+     Rules: addition:make_use_of
+   Candidate 3: Tell your lab partner how to utilize the microscope safely.
+     Rules: use→utilize
+   Attempts: 5; rejected: 0; stop: path_space_exhausted
+
+100. INPUT: How does a food web differ from a food chain?
+   OUTPUT: In what way does a food web differ from a food chain?
+   Candidate 1: In what way does a food web differ from a food chain?
+     Rules: addition:manner_question
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+101. INPUT: Explain why earthquakes are common near plate boundaries.
+   OUTPUT: Explain why earthquakes are common near plate boundaries.
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+102. INPUT: Describe the process by which sediment becomes rock.
+   OUTPUT: Give a description of the process by which sediment becomes rock.
+   Candidate 1: Give a description of the process by which sediment becomes rock.
+     Rules: describe → give a description
+   Candidate 2: Provide a description of the process by which sediment becomes rock.
+     Rules: describe → give a description
+   Attempts: 8; rejected: 6; stop: path_space_exhausted
+   Rejected: Provide a description of the process which by which sediment becomes rock.
+     Reasons: duplicated_relative_pronoun
+   Rejected: Give a description of the process which by which sediment becomes rock.
+     Reasons: duplicated_relative_pronoun
+   Rejected: Describe the process which by which sediment becomes rock.
+     Reasons: duplicated_relative_pronoun
+   Rejected: Give a description of the process that by which sediment becomes rock.
+     Reasons: duplicated_relative_pronoun
+   Rejected: Provide a description of the process that by which sediment becomes rock.
+     Reasons: duplicated_relative_pronoun
+   Rejected: Describe the process that by which sediment becomes rock.
+     Reasons: duplicated_relative_pronoun
+
+103. INPUT: What causes the seasons on Earth?
+   OUTPUT: What brings about the seasons on Earth?
+   Candidate 1: What brings about the seasons on Earth?
+     Rules: causes→brings about
+   Candidate 2: What results in the seasons on Earth?
+     Rules: causes→results in
+   Candidate 3: What leads to the seasons on Earth?
+     Rules: causes→leads to
+   Attempts: 3; rejected: 0; stop: path_space_exhausted
+
+104. INPUT: Compare weathering with erosion.
+   OUTPUT: Compare weathering with erosion.
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+105. INPUT: Which instrument measures atmospheric pressure?
+   OUTPUT: Which instrument measures atmospheric pressure?
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+106. INPUT: Sketch the water cycle and label its main stages.
+   OUTPUT: Sketch the water cycle and label its principal stages.
+   Candidate 1: Sketch the water cycle and label its principal stages.
+     Rules: main→principal
+   Candidate 2: Sketch the water cycle and label its chief stages.
+     Rules: main→chief
+   Candidate 3: Sketch the water cycle and label its primary stages.
+     Rules: main→primary
+   Attempts: 3; rejected: 0; stop: path_space_exhausted
+
+107. INPUT: How can tree rings provide evidence about past climate?
+   OUTPUT: How can tree rings supply evidence about past climate?
+   Candidate 1: How can tree rings supply evidence about past climate?
+     Rules: provide→supply
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+108. INPUT: List three factors that influence the risk of flooding.
+   OUTPUT: List three factors which influence the risk of flooding.
+   Candidate 1: List three factors which influence the risk of flooding.
+     Rules: that → which
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+109. INPUT: Write a paragraph about the formation of a river delta.
+   OUTPUT: Write a paragraph about the formation of a river delta.
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+110. INPUT: Why might two nearby towns receive different amounts of rainfall?
+   OUTPUT: Why might two nearby cities get different quantities of rainfall?
+   Candidate 1: Why might two nearby cities get different quantities of rainfall?
+     Rules: towns→cities; receive→get; amounts→quantities
+   Candidate 2: Why might two nearby cities receive different quantities of rainfall?
+     Rules: towns→cities; amounts→quantities
+   Candidate 3: Why might two nearby cities get different amounts of rainfall?
+     Rules: towns→cities; receive→get
+   Candidate 4: Why might two nearby towns get different quantities of rainfall?
+     Rules: receive→get; amounts→quantities
+   Candidate 5: Why might two nearby towns receive different quantities of rainfall?
+     Rules: amounts→quantities
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+111. INPUT: Explain how the printing press affected the spread of ideas.
+   OUTPUT: Explain how the spread of notions was affected by the printing press.
+   Candidate 1: Explain how the spread of notions was affected by the printing press.
+     Rules: passive voice; ideas→notions
+   Candidate 2: Explain how the spread of ideas was affected by the printing press.
+     Rules: passive voice
+   Candidate 3: Explain how the printing press affected the spread of notions.
+     Rules: ideas→notions
+   Attempts: 3; rejected: 0; stop: path_space_exhausted
+
+112. INPUT: Compare the goals of two reform movements you have studied.
+   OUTPUT: Compare the objectives of two reform movements which you have studied.
+   Candidate 1: Compare the objectives of two reform movements which you have studied.
+     Rules: goals→objectives; added relative pronoun; relative pronoun 'which'
+   Candidate 2: Compare the aims of two reform movements which you have studied.
+     Rules: goals→aims; added relative pronoun; relative pronoun 'which'
+   Candidate 3: Compare the aims of two reform movements that you have studied.
+     Rules: goals→aims; added relative pronoun
+   Candidate 4: Compare the objectives of two reform movements that you have studied.
+     Rules: goals→objectives; added relative pronoun
+   Candidate 5: Compare the goals of two reform movements which you have studied.
+     Rules: added relative pronoun; relative pronoun 'which'
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+113. INPUT: What were the main consequences of the treaty?
+   OUTPUT: Explain what the principal consequences of the treaty were.
+   Candidate 1: Explain what the principal consequences of the treaty were.
+     Rules: addition:copular_embedding; main→principal
+   Candidate 2: Explain what the chief consequences of the treaty were.
+     Rules: addition:copular_embedding; main→chief
+   Candidate 3: Explain what the primary consequences of the treaty were.
+     Rules: addition:copular_embedding; main→primary
+   Candidate 4: What were the chief consequences of the treaty?
+     Rules: main→chief
+   Candidate 5: What were the principal consequences of the treaty?
+     Rules: main→principal
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+114. INPUT: Describe the conditions faced by workers during industrialization.
+   OUTPUT: Provide a description of the conditions which are faced by employees during industrialization.
+   Candidate 1: Provide a description of the conditions which are faced by employees during industrialization.
+     Rules: describe → give a description; participle → relative clause; relative pronoun 'which'; workers→employees
+   Candidate 2: Give a description of the conditions which are faced by employees during industrialization.
+     Rules: describe → give a description; participle → relative clause; relative pronoun 'which'; workers→employees
+   Candidate 3: Describe the conditions which are faced by employees during industrialization.
+     Rules: participle → relative clause; relative pronoun 'which'; workers→employees
+   Candidate 4: Give a description of the conditions that are faced by employees during industrialization.
+     Rules: describe → give a description; participle → relative clause; workers→employees
+   Candidate 5: Provide a description of the conditions which are faced by workers during industrialization.
+     Rules: describe → give a description; participle → relative clause; relative pronoun 'which'
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+115. INPUT: Which sources would help you investigate everyday life in ancient Rome?
+   OUTPUT: Which sources would assist you look into everyday life in ancient Rome?
+   Candidate 1: Which sources would assist you look into everyday life in ancient Rome?
+     Rules: help→assist; investigate→look into
+   Candidate 2: Which sources would assist you probe everyday life in ancient Rome?
+     Rules: help→assist; investigate→probe
+   Candidate 3: Which sources would assist you examine everyday life in ancient Rome?
+     Rules: help→assist; investigate→examine
+   Candidate 4: Which sources would help you look into everyday life in ancient Rome?
+     Rules: investigate→look into
+   Candidate 5: Which sources would help you probe everyday life in ancient Rome?
+     Rules: investigate→probe
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+116. INPUT: Use evidence from the letters to support your interpretation.
+   OUTPUT: Employ evidence from the letters to support your interpretation.
+   Candidate 1: Employ evidence from the letters to support your interpretation.
+     Rules: Use→employ
+   Candidate 2: Make use of evidence from the letters to support your interpretation.
+     Rules: addition:make_use_of
+   Candidate 3: Utilize evidence from the letters to support your interpretation.
+     Rules: use→utilize
+   Attempts: 5; rejected: 0; stop: path_space_exhausted
+
+117. INPUT: Put these events in chronological order.
+   OUTPUT: Place these events in chronological order.
+   Candidate 1: Place these events in chronological order.
+     Rules: put→place
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+118. INPUT: How did migration change the growth of the city?
+   OUTPUT: In what way did migration modify the growth of the city?
+   Candidate 1: In what way did migration modify the growth of the city?
+     Rules: addition:manner_question; change→modify
+   Candidate 2: In what way did migration alter the growth of the city?
+     Rules: addition:manner_question; change→alter
+   Candidate 3: How did migration alter the growth of the city?
+     Rules: change→alter
+   Candidate 4: How did migration modify the growth of the city?
+     Rules: change→modify
+   Candidate 5: Explain how migration changed the growth of the city.
+     Rules: addition:explanation_request
+   Attempts: 7; rejected: 0; stop: requested_candidates_reached
+
+119. INPUT: Write a short account of the causes of the uprising.
+   OUTPUT: Write a short account of the causes of the uprising.
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+120. INPUT: Why might two historians interpret the same event differently?
+   OUTPUT: Why might two historians interpret the same event differently?
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+121. INPUT: Explain the purpose of separating governmental powers.
+   OUTPUT: Provide an explanation of the aim of separating governmental powers.
+   Candidate 1: Provide an explanation of the aim of separating governmental powers.
+     Rules: explain → give an explanation; purpose→aim
+   Candidate 2: Give an explanation of the aim of separating governmental powers.
+     Rules: explain → give an explanation; purpose→aim
+   Candidate 3: Explain the aim of separating governmental powers.
+     Rules: purpose→aim
+   Candidate 4: Give an explanation of the purpose of separating governmental powers.
+     Rules: explain → give an explanation
+   Candidate 5: Provide an explanation of the purpose of separating governmental powers.
+     Rules: explain → give an explanation
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+122. INPUT: Describe how a bill becomes a law in this system.
+   OUTPUT: Describe how a bill becomes a law in this system.
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+123. INPUT: What is the difference between a right and a responsibility?
+   OUTPUT: What difference is there between a responsibility and a right?
+   Candidate 1: What difference is there between a responsibility and a right?
+     Rules: addition:existential_difference; addition:comparison_order
+   Candidate 2: Explain what the difference between a responsibility and a right is.
+     Rules: addition:copular_embedding; addition:comparison_order
+   Candidate 3: How do a responsibility and a right differ?
+     Rules: addition:difference_question; addition:comparison_order
+   Candidate 4: What distinguishes a right from a responsibility?
+     Rules: addition:distinguishing_question
+   Candidate 5: What difference is there between a right and a responsibility?
+     Rules: addition:existential_difference
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+124. INPUT: Compare direct democracy with representative democracy.
+   OUTPUT: Compare direct democracy with representative democracy.
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+125. INPUT: Who can vote in the election described in the passage?
+   OUTPUT: Who can vote in the election which is described in the passage?
+   Candidate 1: Who can vote in the election which is described in the passage?
+     Rules: participle → relative clause; relative pronoun 'which'
+   Candidate 2: Who can vote in the election that is described in the passage?
+     Rules: participle → relative clause
+   Attempts: 2; rejected: 0; stop: path_space_exhausted
+
+126. INPUT: Give an example of a public service funded by local taxes.
+   OUTPUT: Give an instance of a public service which is funded by local taxes.
+   Candidate 1: Give an instance of a public service which is funded by local taxes.
+     Rules: example→instance; participle → relative clause; relative pronoun 'which'
+   Candidate 2: Give an example of a public service which is funded by local taxes.
+     Rules: participle → relative clause; relative pronoun 'which'
+   Candidate 3: Give an instance of a public service that is funded by local taxes.
+     Rules: example→instance; participle → relative clause
+   Candidate 4: Give an example of a public service that is funded by local taxes.
+     Rules: participle → relative clause
+   Candidate 5: Give an instance of a public service funded by local taxes.
+     Rules: example→instance
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+127. INPUT: Identify the claim and the supporting evidence in the speech.
+   OUTPUT: Identify the claim and the supporting evidence in the speech.
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+128. INPUT: How could citizens express disagreement with the proposed policy?
+   OUTPUT: How could citizens express disagreement with the suggested policy?
+   Candidate 1: How could citizens express disagreement with the suggested policy?
+     Rules: proposed→suggested
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+129. INPUT: Write a question you would ask a local council member.
+   OUTPUT: Write a query you would ask a local council member.
+   Candidate 1: Write a query you would ask a local council member.
+     Rules: question→query
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+130. INPUT: Which level of government is responsible for maintaining these roads?
+   OUTPUT: Which level of government is responsible for maintaining these routes?
+   Candidate 1: Which level of government is responsible for maintaining these routes?
+     Rules: roads→routes
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+131. INPUT: Explain how the narrator's point of view shapes the story.
+   OUTPUT: Explain how the narrator's perspective shapes the story.
+   Candidate 1: Explain how the narrator's perspective shapes the story.
+     Rules: addition:narrative_perspective
+   Candidate 2: Explain how the story is shaped by the narrator's point of view.
+     Rules: passive voice
+   Attempts: 2; rejected: 0; stop: path_space_exhausted
+
+132. INPUT: Describe the conflict between the two main characters.
+   OUTPUT: Provide a description of the conflict between the two primary characters.
+   Candidate 1: Provide a description of the conflict between the two primary characters.
+     Rules: describe → give a description; main→primary
+   Candidate 2: Provide a description of the conflict between the two chief characters.
+     Rules: describe → give a description; main→chief
+   Candidate 3: Give a description of the conflict between the two primary characters.
+     Rules: describe → give a description; main→primary
+   Candidate 4: Give a description of the conflict between the two principal characters.
+     Rules: describe → give a description; main→principal
+   Candidate 5: Give a description of the conflict between the two chief characters.
+     Rules: describe → give a description; main→chief
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+133. INPUT: What does the locked door symbolize in this scene?
+   OUTPUT: What is symbolized by the locked door in this scene?
+   Candidate 1: What is symbolized by the locked door in this scene?
+     Rules: addition:wh_patient_passive
+   Candidate 2: Explain what the locked door symbolizes in this scene.
+     Rules: addition:explanation_request
+   Candidate 3: What does the locked door represent symbolically in this scene?
+     Rules: addition:symbolic_representation
+   Attempts: 3; rejected: 0; stop: path_space_exhausted
+
+134. INPUT: Compare the opening and closing images of the poem.
+   OUTPUT: Compare the opening and closing pictures of the poem.
+   Candidate 1: Compare the opening and closing pictures of the poem.
+     Rules: images→pictures
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+135. INPUT: Which details suggest that the narrator is unreliable?
+   OUTPUT: Which details indicate that the narrator isn't reliable?
+   Candidate 1: Which details indicate that the narrator isn't reliable?
+     Rules: suggest→indicate; unreliable → not reliable; contracted 'not'
+   Candidate 2: Which details suggest that the narrator isn't reliable?
+     Rules: unreliable → not reliable; contracted 'not'
+   Candidate 3: Which details indicate that the narrator is not reliable?
+     Rules: suggest→indicate; unreliable → not reliable
+   Candidate 4: Which details suggest that the narrator is not reliable?
+     Rules: unreliable → not reliable
+   Candidate 5: Which details indicate that the narrator is unreliable?
+     Rules: suggest→indicate
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+136. INPUT: Use a quotation to support your interpretation of the ending.
+   OUTPUT: Make use of a quotation to support your interpretation of the ending.
+   Candidate 1: Make use of a quotation to support your interpretation of the ending.
+     Rules: addition:make_use_of
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+137. INPUT: Identify an example of irony in the passage.
+   OUTPUT: Identify an instance of irony in the passage.
+   Candidate 1: Identify an instance of irony in the passage.
+     Rules: example→instance
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+138. INPUT: How does the setting contribute to the mood?
+   OUTPUT: In what way does the setting contribute to the mood?
+   Candidate 1: In what way does the setting contribute to the mood?
+     Rules: addition:manner_question
+   Candidate 2: Explain how the setting contributes to the mood.
+     Rules: addition:explanation_request
+   Attempts: 2; rejected: 0; stop: path_space_exhausted
+
+139. INPUT: Write a paragraph about the protagonist's changing priorities.
+   OUTPUT: Write a paragraph about the changing priorities of the protagonist.
+   Candidate 1: Write a paragraph about the changing priorities of the protagonist.
+     Rules: possessive → 'of' phrase
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+140. INPUT: Why does the author repeat this phrase?
+   OUTPUT: For what reason does the writer repeat this phrase?
+   Candidate 1: For what reason does the writer repeat this phrase?
+     Rules: addition:reason_question; author→writer
+   Candidate 2: Explain why the writer repeats this phrase.
+     Rules: addition:explanation_request; author→writer
+   Candidate 3: Why does the writer repeat this phrase?
+     Rules: author→writer
+   Candidate 4: Explain why the author repeats this phrase.
+     Rules: addition:explanation_request
+   Candidate 5: For what reason does the author repeat this phrase?
+     Rules: addition:reason_question
+   Attempts: 6; rejected: 0; stop: requested_candidates_reached
+
+141. INPUT: Revise the introduction to make the central claim clearer.
+   OUTPUT: Revise the introduction to make the central claim clearer.
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+142. INPUT: Write a conclusion that follows from the evidence presented.
+   OUTPUT: Write a conclusion which follows from the evidence which is presented.
+   Candidate 1: Write a conclusion which follows from the evidence which is presented.
+     Rules: that → which; participle → relative clause; relative pronoun 'which'
+   Candidate 2: Write a conclusion that follows from the evidence which is presented.
+     Rules: participle → relative clause; relative pronoun 'which'
+   Candidate 3: Write a conclusion which follows from the evidence that is presented.
+     Rules: that → which; participle → relative clause
+   Candidate 4: Write a conclusion that follows from the evidence that is presented.
+     Rules: participle → relative clause
+   Candidate 5: Write a conclusion which follows from the evidence presented.
+     Rules: that → which
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+143. INPUT: Explain why this sentence is ambiguous.
+   OUTPUT: Explain why this sentence is ambiguous.
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+144. INPUT: Combine these two sentences without losing any information.
+   OUTPUT: Combine these two sentences without losing any information.
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+145. INPUT: Which transition best expresses the relationship between these paragraphs?
+   OUTPUT: Which transition best expresses the relationship between these paragraphs?
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+146. INPUT: Give the essay a title that reflects its main argument.
+   OUTPUT: Give a title which reflects its principal argument to the essay.
+   Candidate 1: Give a title which reflects its principal argument to the essay.
+     Rules: double object → 'to' phrase; that → which; main→principal
+   Candidate 2: Give a title which reflects its chief argument to the essay.
+     Rules: double object → 'to' phrase; that → which; main→chief
+   Candidate 3: Give a title which reflects its primary argument to the essay.
+     Rules: double object → 'to' phrase; that → which; main→primary
+   Candidate 4: Give the essay a title which reflects its chief argument.
+     Rules: that → which; main→chief
+   Candidate 5: Give a title that reflects its primary argument to the essay.
+     Rules: double object → 'to' phrase; main→primary
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+147. INPUT: Remove unnecessary repetition from the second paragraph.
+   OUTPUT: Remove unnecessary repetition from the second paragraph.
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+148. INPUT: Could you suggest a more precise verb for this sentence?
+   OUTPUT: Could you propose a more exact verb for this sentence?
+   Candidate 1: Could you propose a more exact verb for this sentence?
+     Rules: suggest→propose; precise→exact
+   Candidate 2: Could you suggest a more exact verb for this sentence?
+     Rules: precise→exact
+   Candidate 3: Could you propose a more precise verb for this sentence?
+     Rules: suggest→propose
+   Attempts: 3; rejected: 0; stop: path_space_exhausted
+
+149. INPUT: Check whether each pronoun has a clear antecedent.
+   OUTPUT: Check whether each pronoun has a clear antecedent.
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+150. INPUT: Rewrite the instructions for an audience of younger students.
+   OUTPUT: Rewrite the instructions for an audience of younger pupils.
+   Candidate 1: Rewrite the instructions for an audience of younger pupils.
+     Rules: students→pupils
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+151. INPUT: Translate the following sentence into Spanish.
+   OUTPUT: Translate the following sentence into Spanish.
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+152. INPUT: Explain when to use the definite article in this example.
+   OUTPUT: When to employ the definite article in this instance, explain.
+   Candidate 1: When to employ the definite article in this instance, explain.
+     Rules: moved 'when to use the…' to front; use→employ; example→instance
+   Candidate 2: When to utilize the definite article in this instance, explain.
+     Rules: moved 'when to use the…' to front; use→utilize; example→instance
+   Candidate 3: Explain when to utilize the definite article in this instance.
+     Rules: use→utilize; example→instance
+   Candidate 4: When to utilize the definite article in this example, explain.
+     Rules: moved 'when to use the…' to front; use→utilize
+   Candidate 5: When to use the definite article in this instance, explain.
+     Rules: moved 'when to use the…' to front; example→instance
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+153. INPUT: Give the plural form of each noun in the list.
+   OUTPUT: Give the plural form of each noun in the list.
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+154. INPUT: Compare the meanings of these two expressions.
+   OUTPUT: Compare the meanings of these two expressions.
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+155. INPUT: Which syllable carries the stress in this word?
+   OUTPUT: Which syllable carries the stress in this word?
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+156. INPUT: Read the dialogue and identify the speaker's request.
+   OUTPUT: Read the dialogue and identify the request of the speaker.
+   Candidate 1: Read the dialogue and identify the request of the speaker.
+     Rules: possessive → 'of' phrase
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+157. INPUT: Write three sentences using the past tense.
+   OUTPUT: Write three sentences employing the past tense.
+   Candidate 1: Write three sentences employing the past tense.
+     Rules: using→employing
+   Candidate 2: Write three sentences making use of the past tense.
+     Rules: addition:make_use_of
+   Candidate 3: Write three sentences utilizing the past tense.
+     Rules: use→utilize
+   Attempts: 5; rejected: 0; stop: path_space_exhausted
+
+158. INPUT: How would you greet a teacher in a formal letter?
+   OUTPUT: How would you greet an instructor in a formal letter?
+   Candidate 1: How would you greet an instructor in a formal letter?
+     Rules: teacher→instructor
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+159. INPUT: Tell your partner what you did over the weekend.
+   OUTPUT: Tell your partner what you did over the weekend.
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+160. INPUT: What does this idiom mean in the context of the conversation?
+   OUTPUT: What does this idiom mean in the context of the conversation?
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+161. INPUT: Explain how a shortage can affect the price of a product.
+   OUTPUT: Explain how the cost of a product can be affected by a shortage.
+   Candidate 1: Explain how the cost of a product can be affected by a shortage.
+     Rules: passive voice; price→cost
+   Candidate 2: Explain how the price of a product can be affected by a shortage.
+     Rules: passive voice
+   Candidate 3: Explain how a shortage can affect the cost of a product.
+     Rules: price→cost
+   Attempts: 3; rejected: 0; stop: path_space_exhausted
+
+162. INPUT: Describe the opportunity cost of attending a training course.
+   OUTPUT: Provide a description of the opportunity cost of attending a training course.
+   Candidate 1: Provide a description of the opportunity cost of attending a training course.
+     Rules: describe → give a description
+   Candidate 2: Give a description of the opportunity cost of attending a training course.
+     Rules: describe → give a description
+   Attempts: 2; rejected: 0; stop: path_space_exhausted
+
+163. INPUT: What is the difference between revenue and profit?
+   OUTPUT: What difference is there between profit and revenue?
+   Candidate 1: What difference is there between profit and revenue?
+     Rules: addition:existential_difference; addition:comparison_order
+   Candidate 2: Explain what the difference between profit and revenue is.
+     Rules: addition:copular_embedding; addition:comparison_order
+   Candidate 3: How do profit and revenue differ?
+     Rules: addition:difference_question; addition:comparison_order
+   Candidate 4: What distinguishes revenue from profit?
+     Rules: addition:distinguishing_question
+   Candidate 5: What difference is there between revenue and profit?
+     Rules: addition:existential_difference
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+164. INPUT: Compare fixed costs with variable costs.
+   OUTPUT: Compare fixed costs with variable costs.
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+165. INPUT: Which household has the higher savings rate?
+   OUTPUT: Which household has the higher savings rate?
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+166. INPUT: Give an example of a good with a close substitute.
+   OUTPUT: Give an instance of a good with a close substitute.
+   Candidate 1: Give an instance of a good with a close substitute.
+     Rules: example→instance
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+167. INPUT: Calculate the percentage change in the price index.
+   OUTPUT: Compute the percentage change in the price index.
+   Candidate 1: Compute the percentage change in the price index.
+     Rules: calculate→compute
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+168. INPUT: How might an increase in interest rates affect borrowing?
+   OUTPUT: How might a growth in interest rates affect borrowing?
+   Candidate 1: How might a growth in interest rates affect borrowing?
+     Rules: increase→growth
+   Candidate 2: How might a rise in interest rates affect borrowing?
+     Rules: increase→rise
+   Attempts: 2; rejected: 0; stop: path_space_exhausted
+
+169. INPUT: Write a short explanation of inflation for a younger student.
+   OUTPUT: Write a short explanation of inflation for a younger pupil.
+   Candidate 1: Write a short explanation of inflation for a younger pupil.
+     Rules: student→pupil
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+170. INPUT: Why might a business keep some cash in reserve?
+   OUTPUT: Why might a business keep some cash in reserve?
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+171. INPUT: Describe the factors that influence where people settle.
+   OUTPUT: Provide a description of the factors that influence where people settle.
+   Candidate 1: Provide a description of the factors that influence where people settle.
+     Rules: describe → give a description
+   Candidate 2: Give a description of the factors that influence where people settle.
+     Rules: describe → give a description
+   Attempts: 2; rejected: 0; stop: path_space_exhausted
+
+172. INPUT: Explain how a mountain range can affect rainfall.
+   OUTPUT: Explain how rainfall can be affected by a mountain range.
+   Candidate 1: Explain how rainfall can be affected by a mountain range.
+     Rules: passive voice
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+173. INPUT: What is the population density of the region shown on the map?
+   OUTPUT: Explain what the population density of the area demonstrated on the map is.
+   Candidate 1: Explain what the population density of the area demonstrated on the map is.
+     Rules: addition:copular_embedding; region→area; shown→demonstrated
+   Candidate 2: Explain what the population density of the region demonstrated on the map is.
+     Rules: addition:copular_embedding; shown→demonstrated
+   Candidate 3: What is the population density of the area demonstrated on the map?
+     Rules: region→area; show→demonstrate
+   Candidate 4: Explain what the population density of the area shown on the map is.
+     Rules: addition:copular_embedding; region→area
+   Candidate 5: What is the population density of the region demonstrated on the map?
+     Rules: shown→demonstrated
+   Attempts: 6; rejected: 0; stop: requested_candidates_reached
+
+174. INPUT: Compare the transport networks of the two cities.
+   OUTPUT: Compare the transport networks of the two cities.
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+175. INPUT: Which direction would you travel to reach the harbor?
+   OUTPUT: Which direction would you travel to reach the harbor?
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+176. INPUT: Use the scale to estimate the distance between the villages.
+   OUTPUT: Make use of the scale to estimate the distance between the villages.
+   Candidate 1: Make use of the scale to estimate the distance between the villages.
+     Rules: addition:make_use_of
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+177. INPUT: Identify the river that forms the eastern boundary.
+   OUTPUT: Identify the river which forms the eastern boundary.
+   Candidate 1: Identify the river which forms the eastern boundary.
+     Rules: that → which
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+178. INPUT: How has tourism changed employment in this coastal town?
+   OUTPUT: How has tourism modified employment in this coastal city?
+   Candidate 1: How has tourism modified employment in this coastal city?
+     Rules: changed→modified; town→city
+   Candidate 2: How has tourism altered employment in this coastal city?
+     Rules: changed→altered; town→city
+   Candidate 3: How has tourism altered employment in this coastal town?
+     Rules: changed→altered
+   Candidate 4: How has tourism modified employment in this coastal town?
+     Rules: changed→modified
+   Candidate 5: How has tourism changed employment in this coastal city?
+     Rules: town→city
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+179. INPUT: Write a paragraph about the advantages and disadvantages of urban growth.
+   OUTPUT: Write a paragraph about the benefits and drawbacks of urban growth.
+   Candidate 1: Write a paragraph about the benefits and drawbacks of urban growth.
+     Rules: advantages→benefits; disadvantages→drawbacks
+   Candidate 2: Write a paragraph about the advantages and drawbacks of urban growth.
+     Rules: disadvantages→drawbacks
+   Candidate 3: Write a paragraph about the benefits and disadvantages of urban growth.
+     Rules: advantages→benefits
+   Attempts: 3; rejected: 0; stop: path_space_exhausted
+
+180. INPUT: Where would you place a new clinic, and why?
+   OUTPUT: Where would you put a new clinic, and why?
+   Candidate 1: Where would you put a new clinic, and why?
+     Rules: place→put
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+181. INPUT: Describe how the artist uses contrast in this painting.
+   OUTPUT: Describe how contrast is employed by the artist in this painting.
+   Candidate 1: Describe how contrast is employed by the artist in this painting.
+     Rules: passive voice; use→employ
+   Candidate 2: Describe how contrast is utilized by the artist in this painting.
+     Rules: passive voice; use→utilize
+   Candidate 3: Describe how the artist utilizes contrast in this painting.
+     Rules: use→utilize
+   Candidate 4: Describe how contrast is used by the artist in this painting.
+     Rules: passive voice
+   Candidate 5: Describe how the artist employs contrast in this painting.
+     Rules: use→employ
+   Attempts: 6; rejected: 0; stop: requested_candidates_reached
+
+182. INPUT: Explain the effect of the repeated rhythm in the composition.
+   OUTPUT: Provide an explanation of the impact of the repeated rhythm in the composition.
+   Candidate 1: Provide an explanation of the impact of the repeated rhythm in the composition.
+     Rules: explain → give an explanation; effect→impact
+   Candidate 2: Give an explanation of the impact of the repeated rhythm in the composition.
+     Rules: explain → give an explanation; effect→impact
+   Candidate 3: Explain the impact of the repeated rhythm in the composition.
+     Rules: effect→impact
+   Candidate 4: Give an explanation of the effect of the repeated rhythm in the composition.
+     Rules: explain → give an explanation
+   Candidate 5: Provide an explanation of the effect of the repeated rhythm in the composition.
+     Rules: explain → give an explanation
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+183. INPUT: What materials were used to make this sculpture?
+   OUTPUT: What materials were made use of to make this sculpture?
+   Candidate 1: What materials were made use of to make this sculpture?
+     Rules: addition:make_use_of
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+184. INPUT: Compare the two performances in terms of tempo.
+   OUTPUT: Compare the two performances in terms of tempo.
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+185. INPUT: Which colors dominate the foreground?
+   OUTPUT: Which colors dominate the foreground?
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+186. INPUT: Draw a still life using only straight lines.
+   OUTPUT: Draw a still life which is employing only straight lines.
+   Candidate 1: Draw a still life which is employing only straight lines.
+     Rules: participle → relative clause; relative pronoun 'which'; use→employ
+   Candidate 2: Draw a still life which is utilizing only straight lines.
+     Rules: participle → relative clause; relative pronoun 'which'; use→utilize
+   Candidate 3: Draw a still life which is using only straight lines.
+     Rules: participle → relative clause; relative pronoun 'which'
+   Candidate 4: Draw a still life that is utilizing only straight lines.
+     Rules: participle → relative clause; use→utilize
+   Candidate 5: Draw a still life that is employing only straight lines.
+     Rules: participle → relative clause; use→employ
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+187. INPUT: Choose a photograph and explain how its framing guides attention.
+   OUTPUT: Select a photo and explain how attention is guided by its framing.
+   Candidate 1: Select a photo and explain how attention is guided by its framing.
+     Rules: choose→select; photograph→photo; passive voice
+   Candidate 2: Select a photograph and explain how attention is guided by its framing.
+     Rules: choose→select; passive voice
+   Candidate 3: Select a photo and explain how its framing guides attention.
+     Rules: choose→select; photograph→photo
+   Candidate 4: Choose a photo and explain how attention is guided by its framing.
+     Rules: photograph→photo; passive voice
+   Candidate 5: Choose a photograph and explain how attention is guided by its framing.
+     Rules: passive voice
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+188. INPUT: How does the lighting change the atmosphere of the scene?
+   OUTPUT: In what way does the lighting modify the atmosphere of the scene?
+   Candidate 1: In what way does the lighting modify the atmosphere of the scene?
+     Rules: addition:manner_question; change→modify
+   Candidate 2: In what way does the lighting alter the atmosphere of the scene?
+     Rules: addition:manner_question; change→alter
+   Candidate 3: How does the lighting alter the atmosphere of the scene?
+     Rules: change→alter
+   Candidate 4: How does the lighting modify the atmosphere of the scene?
+     Rules: change→modify
+   Candidate 5: Explain how the lighting changes the atmosphere of the scene.
+     Rules: addition:explanation_request
+   Attempts: 7; rejected: 0; stop: requested_candidates_reached
+
+189. INPUT: Write a short review of the exhibition for the school newsletter.
+   OUTPUT: Write a short review of the exhibition for the school newsletter.
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+190. INPUT: Give an example of symmetry in the design.
+   OUTPUT: Give an instance of symmetry in the design.
+   Candidate 1: Give an instance of symmetry in the design.
+     Rules: example→instance
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+191. INPUT: Explain why the beam bends under the load.
+   OUTPUT: Explain why the beam bends under the load.
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+192. INPUT: Describe how the design prevents water from entering the enclosure.
+   OUTPUT: Describe how water is stopped by the design from going into the enclosure.
+   Candidate 1: Describe how water is stopped by the design from going into the enclosure.
+     Rules: passive voice; prevent→stop; entering→going into
+   Candidate 2: Describe how water is stopped by the design from entering the enclosure.
+     Rules: passive voice; prevent→stop
+   Candidate 3: Describe how the design stops water from going into the enclosure.
+     Rules: prevent→stop; entering→going into
+   Candidate 4: Describe how water is prevented by the design from going into the enclosure.
+     Rules: passive voice; entering→going into
+   Candidate 5: Describe how water is prevented by the design from entering the enclosure.
+     Rules: passive voice
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+193. INPUT: What assumptions did you make when estimating the material cost?
+   OUTPUT: When estimating the material cost, what assumptions did you make?
+   Candidate 1: When estimating the material cost, what assumptions did you make?
+     Rules: addition:conditional_fronting
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+194. INPUT: Compare the strength of the two joints.
+   OUTPUT: Compare the strength of the two joints.
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+195. INPUT: Which component limits the maximum operating temperature?
+   OUTPUT: Which component limits the maximum operating temperature?
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+196. INPUT: Draw a diagram showing how the parts fit together.
+   OUTPUT: Draw a diagram which is demonstrating how the portions fit together.
+   Candidate 1: Draw a diagram which is demonstrating how the portions fit together.
+     Rules: participle → relative clause; relative pronoun 'which'; show→demonstrate; parts→portions
+   Candidate 2: Make a drawing of a diagram demonstrating how the portions fit together.
+     Rules: addition:drawing_light; showing→demonstrating; parts→portions
+   Candidate 3: Draw a diagram which is demonstrating how the parts fit together.
+     Rules: participle → relative clause; relative pronoun 'which'; show→demonstrate
+   Candidate 4: Draw a diagram which is showing how the portions fit together.
+     Rules: participle → relative clause; relative pronoun 'which'; parts→portions
+   Candidate 5: Draw a diagram that is demonstrating how the portions fit together.
+     Rules: participle → relative clause; show→demonstrate; parts→portions
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+197. INPUT: Calculate the volume of material needed for the model.
+   OUTPUT: Compute the volume of material which is required for the model.
+   Candidate 1: Compute the volume of material which is required for the model.
+     Rules: calculate→compute; participle → relative clause; relative pronoun 'which'; need→require
+   Candidate 2: Compute the volume of material that is required for the model.
+     Rules: calculate→compute; participle → relative clause; need→require
+   Candidate 3: Compute the volume of material which is needed for the model.
+     Rules: calculate→compute; participle → relative clause; relative pronoun 'which'
+   Candidate 4: Calculate the volume of material which is required for the model.
+     Rules: participle → relative clause; relative pronoun 'which'; need→require
+   Candidate 5: Calculate the volume of material that is required for the model.
+     Rules: participle → relative clause; need→require
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+198. INPUT: How could the design be changed to reduce vibration?
+   OUTPUT: How could the design be changed to lower vibration?
+   Candidate 1: How could the design be changed to lower vibration?
+     Rules: reduce→lower
+   Candidate 2: How could the design be changed to decrease vibration?
+     Rules: reduce→decrease
+   Candidate 3: How could the design be changed to cut vibration?
+     Rules: reduce→cut
+   Attempts: 3; rejected: 0; stop: path_space_exhausted
+
+199. INPUT: Record the dimensions before cutting the panels.
+   OUTPUT: Before cutting the panels, record the dimensions.
+   Candidate 1: Before cutting the panels, record the dimensions.
+     Rules: moved 'before cutting the panels' to front
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+200. INPUT: Why is a safety margin included in the specification?
+   OUTPUT: Why is a safety margin which is included in the specification?
+   Candidate 1: Why is a safety margin which is included in the specification?
+     Rules: participle → relative clause; relative pronoun 'which'
+   Candidate 2: For what reason is a safety margin included in the specification?
+     Rules: addition:reason_question
+   Candidate 3: Why is a safety margin that is included in the specification?
+     Rules: participle → relative clause
+   Attempts: 3; rejected: 0; stop: path_space_exhausted
+
+201. INPUT: Make a revision plan for the next two weeks.
+   OUTPUT: Make a revision plan for the next 2 weeks.
+   Candidate 1: Make a revision plan for the next 2 weeks.
+     Rules: addition:cardinal_rendering
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+202. INPUT: Summarize the chapter in your own words.
+   OUTPUT: Summarize the chapter in your own words.
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+203. INPUT: What question would help you check your understanding of this topic?
+   OUTPUT: What query would assist you check your comprehension of this topic?
+   Candidate 1: What query would assist you check your comprehension of this topic?
+     Rules: question→query; help→assist; understanding→comprehension
+   Candidate 2: What query would help you check your comprehension of this topic?
+     Rules: question→query; understanding→comprehension
+   Candidate 3: What query would assist you check your understanding of this topic?
+     Rules: question→query; help→assist
+   Candidate 4: What question would assist you check your comprehension of this topic?
+     Rules: help→assist; understanding→comprehension
+   Candidate 5: What question would help you check your comprehension of this topic?
+     Rules: understanding→comprehension
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+204. INPUT: Compare your answer with the worked example.
+   OUTPUT: Compare your answer with the worked instance.
+   Candidate 1: Compare your answer with the worked instance.
+     Rules: example→instance
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+205. INPUT: Which step in the solution needs further explanation?
+   OUTPUT: Which step in the solution requires further explanation?
+   Candidate 1: Which step in the solution requires further explanation?
+     Rules: needs→requires
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+206. INPUT: Give feedback that identifies one strength and one area for improvement.
+   OUTPUT: Give feedback which identifies one strength and one area for improvement.
+   Candidate 1: Give feedback which identifies one strength and one area for improvement.
+     Rules: that → which
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+207. INPUT: Divide the project into tasks that can be completed in one hour.
+   OUTPUT: Split the project into tasks which can be finished in one hour.
+   Candidate 1: Split the project into tasks which can be finished in one hour.
+     Rules: divide→split; that → which; complete→finish
+   Candidate 2: Split the project into tasks that can be finished in one hour.
+     Rules: divide→split; complete→finish
+   Candidate 3: Split the project into tasks which can be completed in one hour.
+     Rules: divide→split; that → which
+   Candidate 4: Divide the project into tasks which can be finished in one hour.
+     Rules: that → which; complete→finish
+   Candidate 5: Divide the project into tasks that can be finished in one hour.
+     Rules: complete→finish
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+208. INPUT: How will you know whether your practice session was effective?
+   OUTPUT: How will you know whether your practice session was effective?
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+209. INPUT: Write down three things you learned from the experiment.
+   OUTPUT: Write down three things which you learned from the experiment.
+   Candidate 1: Write down three things which you learned from the experiment.
+     Rules: added relative pronoun; relative pronoun 'which'
+   Candidate 2: Write down three things that you learned from the experiment.
+     Rules: added relative pronoun
+   Attempts: 2; rejected: 0; stop: path_space_exhausted
+
+210. INPUT: Ask your teacher to clarify the final part of the assignment.
+   OUTPUT: Ask your instructor to clarify the last portion of the assignment.
+   Candidate 1: Ask your instructor to clarify the last portion of the assignment.
+     Rules: teacher→instructor; final→last; part→portion
+   Candidate 2: Ask your instructor to clarify the final portion of the assignment.
+     Rules: teacher→instructor; part→portion
+   Candidate 3: Ask your instructor to clarify the last part of the assignment.
+     Rules: teacher→instructor; final→last
+   Candidate 4: Ask your teacher to clarify the last portion of the assignment.
+     Rules: final→last; part→portion
+   Candidate 5: Ask your teacher to clarify the final portion of the assignment.
+     Rules: part→portion
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+211. INPUT: Could you explain how to return a library book after closing time?
+   OUTPUT: Could you explain how to return a library book after closing time?
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+212. INPUT: Tell me where the nearest bus stop is.
+   OUTPUT: Tell me where the nearest bus stop is.
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+213. INPUT: What time should we leave to arrive before the doors open?
+   OUTPUT: What time should we leave to arrive before the doors open?
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+214. INPUT: Please put the fragile items in a separate box.
+   OUTPUT: Please place the fragile items in a separate box.
+   Candidate 1: Please place the fragile items in a separate box.
+     Rules: put→place
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+215. INPUT: Which route avoids the steep hill?
+   OUTPUT: Which route avoids the steep hill?
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+216. INPUT: Make sure that the windows are closed before you leave.
+   OUTPUT: Make certain that the windows are closed before you depart.
+   Candidate 1: Make certain that the windows are closed before you depart.
+     Rules: sure→certain; leave→depart
+   Candidate 2: Make sure that the windows are closed before you depart.
+     Rules: leave→depart
+   Candidate 3: Make certain that the windows are closed before you leave.
+     Rules: sure→certain
+   Attempts: 3; rejected: 0; stop: path_space_exhausted
+
+217. INPUT: Give the visitor directions from the station to the museum.
+   OUTPUT: Give the visitor directions from the station to the museum.
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+218. INPUT: How can I keep the plants watered while I am away?
+   OUTPUT: How can I keep the plants watered while I am away?
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+219. INPUT: Write a note asking the neighbors to move their car.
+   OUTPUT: Write a note asking the neighbors to move their automobile.
+   Candidate 1: Write a note asking the neighbors to move their automobile.
+     Rules: car→automobile
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+220. INPUT: Why does the kettle switch off before the water boils?
+   OUTPUT: For what reason does the kettle switch off before the water boils?
+   Candidate 1: For what reason does the kettle switch off before the water boils?
+     Rules: addition:reason_question
+   Candidate 2: Explain why the kettle switches off before the water boils.
+     Rules: addition:explanation_request
+   Attempts: 2; rejected: 0; stop: path_space_exhausted
+
+221. INPUT: Find a source that supports the claim about local air quality.
+   OUTPUT: Find a source which supports the claim about local air quality.
+   Candidate 1: Find a source which supports the claim about local air quality.
+     Rules: that → which
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+222. INPUT: Explain why the date of publication matters for this investigation.
+   OUTPUT: Provide an explanation of why the date of publication matters for this investigation.
+   Candidate 1: Provide an explanation of why the date of publication matters for this investigation.
+     Rules: explain → give an explanation
+   Candidate 2: Give an explanation of why the date of publication matters for this investigation.
+     Rules: explain → give an explanation
+   Attempts: 2; rejected: 0; stop: path_space_exhausted
+
+223. INPUT: What information is missing from this citation?
+   OUTPUT: What information is missing from this citation?
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+224. INPUT: Compare the methods used in the two studies.
+   OUTPUT: Compare the approaches which are employed in the two studies.
+   Candidate 1: Compare the approaches which are employed in the two studies.
+     Rules: methods→approaches; participle → relative clause; relative pronoun 'which'; use→employ
+   Candidate 2: Compare the techniques which are employed in the two studies.
+     Rules: methods→techniques; participle → relative clause; relative pronoun 'which'; use→employ
+   Candidate 3: Compare the techniques which are utilized in the two studies.
+     Rules: methods→techniques; participle → relative clause; relative pronoun 'which'; use→utilize
+   Candidate 4: Compare the approaches which are utilized in the two studies.
+     Rules: methods→approaches; participle → relative clause; relative pronoun 'which'; use→utilize
+   Candidate 5: Compare the methods which are employed in the two studies.
+     Rules: participle → relative clause; relative pronoun 'which'; use→employ
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+225. INPUT: Which source provides the strongest evidence for the claim?
+   OUTPUT: Which source supplies the strongest evidence for the claim?
+   Candidate 1: Which source supplies the strongest evidence for the claim?
+     Rules: provides→supplies
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+226. INPUT: Keep a record of the search terms you use.
+   OUTPUT: Keep a record of the search terms which you employ.
+   Candidate 1: Keep a record of the search terms which you employ.
+     Rules: added relative pronoun; relative pronoun 'which'; use→employ
+   Candidate 2: Keep a record of the search terms which you utilize.
+     Rules: added relative pronoun; relative pronoun 'which'; use→utilize
+   Candidate 3: Keep a record of the search terms which you use.
+     Rules: added relative pronoun; relative pronoun 'which'
+   Candidate 4: Keep a record of the search terms that you utilize.
+     Rules: added relative pronoun; use→utilize
+   Candidate 5: Keep a record of the search terms that you employ.
+     Rules: added relative pronoun; use→employ
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+227. INPUT: Describe how the sample was selected.
+   OUTPUT: Describe how the sample was chosen.
+   Candidate 1: Describe how the sample was chosen.
+     Rules: select→choose
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+228. INPUT: How might the wording of a survey question influence the answers?
+   OUTPUT: How might the wording of a survey question influence the answers?
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+229. INPUT: Write a brief explanation of the limitations of the data.
+   OUTPUT: Write a brief explanation of the limitations of the data.
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+230. INPUT: Ask the librarian whether the archive includes newspapers from 1920.
+   OUTPUT: Ask the librarian whether the archive includes newspapers from 1920.
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+231. INPUT: Teacher, could you explain why the denominator cannot be zero?
+   OUTPUT: Instructor, could you explain why the denominator can't be zero?
+   Candidate 1: Instructor, could you explain why the denominator can't be zero?
+     Rules: Teacher→instructor; contracted 'not'
+   Candidate 2: Teacher, could you explain why the denominator can't be zero?
+     Rules: contracted 'not'
+   Candidate 3: Instructor, could you explain why the denominator cannot be zero?
+     Rules: Teacher→instructor
+   Attempts: 3; rejected: 0; stop: path_space_exhausted
+
+232. INPUT: Sam, please check whether the projector is connected.
+   OUTPUT: Sam, please check whether the projector is linked.
+   Candidate 1: Sam, please check whether the projector is linked.
+     Rules: connect→link
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+233. INPUT: For the support technician: describe exactly when the screen freezes.
+   OUTPUT: For the support technician: describe exactly when the screen freezes.
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+234. INPUT: Students, compare your predictions with the observed results.
+   OUTPUT: Pupils, compare your predictions with the observed outcomes.
+   Candidate 1: Pupils, compare your predictions with the observed outcomes.
+     Rules: Students→pupils; results→outcomes
+   Candidate 2: Students, compare your predictions with the observed outcomes.
+     Rules: results→outcomes
+   Candidate 3: Pupils, compare your predictions with the observed results.
+     Rules: Students→pupils
+   Attempts: 3; rejected: 0; stop: path_space_exhausted
+
+235. INPUT: To the network administrator, which device assigns these addresses?
+   OUTPUT: To the network administrator, which device assigns these addresses?
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+236. INPUT: Tell the class how you reached your conclusion.
+   OUTPUT: Tell the class how you reached your conclusion.
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+237. INPUT: Ask the author what inspired the final chapter.
+   OUTPUT: Ask the writer the last chapter was inspired by what.
+   Candidate 1: Ask the writer the last chapter was inspired by what.
+     Rules: author→writer; passive voice; final→last
+   Candidate 2: Ask the writer the final chapter was inspired by what.
+     Rules: author→writer; passive voice
+   Candidate 3: Ask the writer what inspired the last chapter.
+     Rules: author→writer; final→last
+   Candidate 4: Ask the author the last chapter was inspired by what.
+     Rules: passive voice; final→last
+   Candidate 5: Ask the author the final chapter was inspired by what.
+     Rules: passive voice
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+238. INPUT: Nurse, show the trainee where the sealed supplies are kept.
+   OUTPUT: Nurse, demonstrate the trainee where the sealed supplies are kept.
+   Candidate 1: Nurse, demonstrate the trainee where the sealed supplies are kept.
+     Rules: show→demonstrate
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+239. INPUT: Alex, write down the steps you followed.
+   OUTPUT: Alex, write down the steps which you followed.
+   Candidate 1: Alex, write down the steps which you followed.
+     Rules: added relative pronoun; relative pronoun 'which'
+   Candidate 2: Alex, write down the steps that you followed.
+     Rules: added relative pronoun
+   Attempts: 2; rejected: 0; stop: path_space_exhausted
+
+240. INPUT: For the lab group: what evidence would contradict your hypothesis?
+   OUTPUT: For the lab group: what evidence would contradict your hypothesis?
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+241. INPUT: Define biodiversity.
+   OUTPUT: Define biodiversity.
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+242. INPUT: Check the spelling.
+   OUTPUT: Check the spelling.
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+243. INPUT: What changed?
+   OUTPUT: What changed?
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+244. INPUT: Why now?
+   OUTPUT: Why now?
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+245. INPUT: Whose notes are these?
+   OUTPUT: Whose notes are these?
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+246. INPUT: If the first test fails, repeat it after checking the connections.
+   OUTPUT: If the first test fails, repeat it after checking the connections.
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+247. INPUT: Do not delete the original files unless the backup has been verified.
+   OUTPUT: Do not delete the original files if the backup hasn't been verified.
+   Candidate 1: Do not delete the original files if the backup hasn't been verified.
+     Rules: unless → if … not; contracted 'not'
+   Candidate 2: Do not delete the original files if the backup has not been verified.
+     Rules: unless → if … not
+   Attempts: 2; rejected: 0; stop: path_space_exhausted
+
+248. INPUT: Explain whether the two results agree, and identify any assumptions you use.
+   OUTPUT: Explain whether the two outcomes agree, and identify any assumptions which you employ.
+   Candidate 1: Explain whether the two outcomes agree, and identify any assumptions which you employ.
+     Rules: results→outcomes; added relative pronoun; relative pronoun 'which'; use→employ
+   Candidate 2: Explain whether the two outcomes agree, and identify any assumptions which you utilize.
+     Rules: results→outcomes; added relative pronoun; relative pronoun 'which'; use→utilize
+   Candidate 3: Explain whether the two outcomes agree, and identify any assumptions which you use.
+     Rules: results→outcomes; added relative pronoun; relative pronoun 'which'
+   Candidate 4: Explain whether the two outcomes agree, and identify any assumptions that you employ.
+     Rules: results→outcomes; added relative pronoun; use→employ
+   Candidate 5: Explain whether the two results agree, and identify any assumptions which you utilize.
+     Rules: added relative pronoun; relative pronoun 'which'; use→utilize
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+249. INPUT: Given the same starting conditions, which model makes the more accurate prediction?
+   OUTPUT: Given the same starting conditions, which model makes the more correct prediction?
+   Candidate 1: Given the same starting conditions, which model makes the more correct prediction?
+     Rules: accurate→correct
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+250. INPUT: List the risks, rank them by severity, and explain your top choice.
+   OUTPUT: List the risks, rank them by severity, and provide an explanation of your top option.
+   Candidate 1: List the risks, rank them by severity, and provide an explanation of your top option.
+     Rules: explain → give an explanation; choice→option
+   Candidate 2: List the risks, rank them by severity, and give an explanation of your top option.
+     Rules: explain → give an explanation; choice→option
+   Candidate 3: List the risks, rank them by severity, and explain your top option.
+     Rules: choice→option
+   Candidate 4: List the risks, rank them by severity, and give an explanation of your top choice.
+     Rules: explain → give an explanation
+   Candidate 5: List the risks, rank them by severity, and provide an explanation of your top choice.
+     Rules: explain → give an explanation
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached

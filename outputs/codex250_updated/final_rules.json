@@ -1,0 +1,21 @@
+{
+  "recorded_at_utc": "2026-12-26T04:34:25.028458+00:00",
+  "data_sha256": "f3baaca9d6b3d0514ceefffcbc51e115d333e954dcf79e57eaefb6078d99153e",
+  "source_sha256": {
+    "rephraser/rephraser/general_directives.py": "ff301485b3a65c096eed27ddbea4e9d06220593fcd2d70ec890c972fe5a10ae4",
+    "rephraser/rephraser/additions.py": "ce16fe02a16ca53bd0a2e5a3ce1f270565a644ec1caeec39365b549a8fe1452f",
+    "rephraser/rephraser/builder.py": "f27f6e4195288e44bb1622d0e4bf58b8bcdc6517c5cd7598be4f91d2aa511e14",
+    "rephraser/rephraser/rules.py": "8bbcac7ff88069aedbccd000011b26544f6873ed72752f3e46a9b0f010b3e919",
+    "rephraser/rephraser/composition.py": "85649f1ae8a23c5ccc43680974a5d7ca45f05192fe2fbcc9db499d48bd475b3d",
+    "symbolnlp/rephraser_backend.py": "d75cd5f3a96787feb09edd96374c9ddaaf018e90216a2671f8f47aff1a1bbca5"
+  },
+  "new_registered_families": 37,
+  "extended_existing_families": [
+    "interrogative_passive",
+    "manner_question",
+    "symbolic_meaning"
+  ],
+  "registered_total": 197,
+  "validation_usage": "Reserved through the first rule freeze. Later inspected for coverage and correctness fixes; the final run is a development evaluation, not an untouched held-out test.",
+  "independent_meaning_verification": false
+}

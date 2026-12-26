@@ -60,7 +60,7 @@ def _rejections(source,candidate):
         a=_protected(_counted_cardinals(source))['numeric_tokens']
         b=_protected(_counted_cardinals(candidate))['numeric_tokens']
         if a!=b:reasons.append('numeric_tokens_changed')
-    doubled=r'\b(?:which|that|who)\s+(?:from|to|in|on|at|with|for|by)\s+(?:which|that|who|whom)\b'
+    doubled=r'\b(?:which|that|who)\s+(?:from|to|in|on|at|with|for|by|under|over|about|through|between|among|during|before|after|of|without|within|against)\s+(?:which|that|who|whom)\b'
     if re.search(doubled,candidate,re.I) and not re.search(doubled,source,re.I):
         reasons.append('duplicated_relative_pronoun')
     stative=r'\b(?:is|are|was|were)\s+containing\b'

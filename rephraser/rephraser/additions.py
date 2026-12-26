@@ -158,6 +158,8 @@ def edits(b, sent):
     out.extend(expansion_edits(b,sent))
     from .cooperative import edits as cooperative_edits
     out.extend(cooperative_edits(b,sent))
+    from .general_directives import edits as general_edits
+    out.extend(general_edits(b,sent))
     unique={}
     for e in out:
         if any(b.doc[e.start].idx<end and b.doc[e.end-1].idx+len(b.doc[e.end-1])>start for start,end in quoted):continue

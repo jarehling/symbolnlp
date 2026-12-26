@@ -1,0 +1,209 @@
+{
+  "overall": {
+    "prompts": 250,
+    "before_changed": 165,
+    "after_changed": 250,
+    "before_errors": 0,
+    "after_errors": 0
+  },
+  "transitions": {
+    "newly_changed": 85,
+    "changed_both": 165
+  },
+  "by_split": {
+    "development": {
+      "prompts": 200,
+      "before_changed": 138,
+      "after_changed": 200,
+      "before_errors": 0,
+      "after_errors": 0
+    },
+    "validation": {
+      "prompts": 50,
+      "before_changed": 27,
+      "after_changed": 50,
+      "before_errors": 0,
+      "after_errors": 0
+    }
+  },
+  "by_topic": {
+    "arts": {
+      "prompts": 10,
+      "before_changed": 7,
+      "after_changed": 10,
+      "before_errors": 0,
+      "after_errors": 0
+    },
+    "biology": {
+      "prompts": 10,
+      "before_changed": 8,
+      "after_changed": 10,
+      "before_errors": 0,
+      "after_errors": 0
+    },
+    "chemistry": {
+      "prompts": 10,
+      "before_changed": 6,
+      "after_changed": 10,
+      "before_errors": 0,
+      "after_errors": 0
+    },
+    "civics": {
+      "prompts": 10,
+      "before_changed": 7,
+      "after_changed": 10,
+      "before_errors": 0,
+      "after_errors": 0
+    },
+    "compact_and_complex": {
+      "prompts": 10,
+      "before_changed": 4,
+      "after_changed": 10,
+      "before_errors": 0,
+      "after_errors": 0
+    },
+    "data": {
+      "prompts": 10,
+      "before_changed": 6,
+      "after_changed": 10,
+      "before_errors": 0,
+      "after_errors": 0
+    },
+    "defensive_security": {
+      "prompts": 10,
+      "before_changed": 6,
+      "after_changed": 10,
+      "before_errors": 0,
+      "after_errors": 0
+    },
+    "directed_dialogue": {
+      "prompts": 10,
+      "before_changed": 6,
+      "after_changed": 10,
+      "before_errors": 0,
+      "after_errors": 0
+    },
+    "earth_science": {
+      "prompts": 10,
+      "before_changed": 6,
+      "after_changed": 10,
+      "before_errors": 0,
+      "after_errors": 0
+    },
+    "economics": {
+      "prompts": 10,
+      "before_changed": 7,
+      "after_changed": 10,
+      "before_errors": 0,
+      "after_errors": 0
+    },
+    "engineering": {
+      "prompts": 10,
+      "before_changed": 7,
+      "after_changed": 10,
+      "before_errors": 0,
+      "after_errors": 0
+    },
+    "everyday": {
+      "prompts": 10,
+      "before_changed": 4,
+      "after_changed": 10,
+      "before_errors": 0,
+      "after_errors": 0
+    },
+    "geography": {
+      "prompts": 10,
+      "before_changed": 8,
+      "after_changed": 10,
+      "before_errors": 0,
+      "after_errors": 0
+    },
+    "history": {
+      "prompts": 10,
+      "before_changed": 8,
+      "after_changed": 10,
+      "before_errors": 0,
+      "after_errors": 0
+    },
+    "it_support": {
+      "prompts": 10,
+      "before_changed": 7,
+      "after_changed": 10,
+      "before_errors": 0,
+      "after_errors": 0
+    },
+    "languages": {
+      "prompts": 10,
+      "before_changed": 4,
+      "after_changed": 10,
+      "before_errors": 0,
+      "after_errors": 0
+    },
+    "literature": {
+      "prompts": 10,
+      "before_changed": 10,
+      "after_changed": 10,
+      "before_errors": 0,
+      "after_errors": 0
+    },
+    "mathematics": {
+      "prompts": 10,
+      "before_changed": 5,
+      "after_changed": 10,
+      "before_errors": 0,
+      "after_errors": 0
+    },
+    "physics": {
+      "prompts": 10,
+      "before_changed": 6,
+      "after_changed": 10,
+      "before_errors": 0,
+      "after_errors": 0
+    },
+    "programming": {
+      "prompts": 10,
+      "before_changed": 8,
+      "after_changed": 10,
+      "before_errors": 0,
+      "after_errors": 0
+    },
+    "research": {
+      "prompts": 10,
+      "before_changed": 6,
+      "after_changed": 10,
+      "before_errors": 0,
+      "after_errors": 0
+    },
+    "study_skills": {
+      "prompts": 10,
+      "before_changed": 8,
+      "after_changed": 10,
+      "before_errors": 0,
+      "after_errors": 0
+    },
+    "systems": {
+      "prompts": 10,
+      "before_changed": 9,
+      "after_changed": 10,
+      "before_errors": 0,
+      "after_errors": 0
+    },
+    "workplace": {
+      "prompts": 10,
+      "before_changed": 8,
+      "after_changed": 10,
+      "before_errors": 0,
+      "after_errors": 0
+    },
+    "writing": {
+      "prompts": 10,
+      "before_changed": 4,
+      "after_changed": 10,
+      "before_errors": 0,
+      "after_errors": 0
+    }
+  },
+  "quality": "Surface change and rule coverage only; no independent semantic-fidelity evaluation.",
+  "split_policy": "Every fifth line is reserved for validation; rule-gap analysis uses development rows only. Authored together; not an independent external benchmark.",
+  "validation_caveat": "The reserved slice was inspected after the first rule freeze; subsequent coverage additions and correctness fixes used reviewed outputs. Final counts are development coverage, not untouched held-out results."
+}

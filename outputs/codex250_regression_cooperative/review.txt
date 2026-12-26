@@ -1,0 +1,405 @@
+1. INPUT: On which planet does one find Ishtar Terra?
+   OUTPUT: On which planet is Ishtar Terra found?
+   Candidate 1: On which planet is Ishtar Terra found?
+     Rules: addition:locative_find
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+2. INPUT: What was the first planet from which a lander sent a picture of the surface back to Earth?
+   OUTPUT: Explain what the first planet from which a lander sent an image of the surface back to Earth was.
+   Candidate 1: Explain what the first planet from which a lander sent an image of the surface back to Earth was.
+     Rules: addition:copular_embedding; picture→image
+   Candidate 2: Tell me what the first planet from which a lander sent an image of the surface back to Earth was.
+     Rules: addition:question_embedding; picture→image
+   Candidate 3: What was the first planet from which an image of the surface was sent back to Earth by a lander?
+     Rules: passive voice; picture→image
+   Candidate 4: What was the first planet from which a lander sent an image of the surface back to Earth?
+     Rules: picture→image
+   Candidate 5: Explain what the first planet from which a lander sent a picture of the surface back to Earth was.
+     Rules: addition:copular_embedding
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+3. INPUT: What is the largest solar system planet with no natural satellites?
+   OUTPUT: Tell me what the biggest solar system planet with no natural satellites is.
+   Candidate 1: Tell me what the biggest solar system planet with no natural satellites is.
+     Rules: addition:question_embedding; largest→biggest
+   Candidate 2: Explain what the biggest solar system planet with no natural satellites is.
+     Rules: addition:copular_embedding; largest→biggest
+   Candidate 3: What is the biggest solar system planet with no natural satellites?
+     Rules: largest→biggest
+   Candidate 4: Explain what the largest solar system planet with no natural satellites is.
+     Rules: addition:copular_embedding
+   Candidate 5: Tell me what the largest solar system planet with no natural satellites is.
+     Rules: addition:question_embedding
+   Attempts: 6; rejected: 0; stop: requested_candidates_reached
+
+4. INPUT: Which planet comes closest to Earth?
+   OUTPUT: Tell me which planet comes nearest to Earth.
+   Candidate 1: Tell me which planet comes nearest to Earth.
+     Rules: addition:question_embedding; addition:nearest_approach
+   Candidate 2: Tell me which planet comes closest to Earth.
+     Rules: addition:question_embedding
+   Candidate 3: Which planet comes nearest to Earth?
+     Rules: addition:nearest_approach
+   Attempts: 3; rejected: 0; stop: path_space_exhausted
+
+5. INPUT: Which planet has the hottest surface temperatures?
+   OUTPUT: Tell me which planet has the highest surface temperatures.
+   Candidate 1: Tell me which planet has the highest surface temperatures.
+     Rules: addition:question_embedding; addition:thermal_superlative
+   Candidate 2: Tell me which planet has the hottest surface temperatures.
+     Rules: addition:question_embedding
+   Candidate 3: Which planet has the highest surface temperatures?
+     Rules: addition:thermal_superlative
+   Attempts: 3; rejected: 0; stop: path_space_exhausted
+
+6. INPUT: Tell me which planet appears brightest in the night sky.
+   OUTPUT: Let me know which planet appears brightest in the night sky.
+   Candidate 1: Let me know which planet appears brightest in the night sky.
+     Rules: addition:recipient_information
+   Candidate 2: State which planet appears brightest in the night sky.
+     Rules: addition:embedded_request
+   Attempts: 2; rejected: 0; stop: path_space_exhausted
+
+7. INPUT: Identify the planet that has sulfuric acid in its clouds.
+   OUTPUT: Identify the planet which has sulfuric acid in its clouds.
+   Candidate 1: Identify the planet which has sulfuric acid in its clouds.
+     Rules: that → which
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+8. INPUT: Name the planet that is known both as the evening star and as the morning star.
+   OUTPUT: Name the planet known both as the evening star and as the morning star.
+   Candidate 1: Name the planet known both as the evening star and as the morning star.
+     Rules: reduced relative clause
+   Candidate 2: Name the planet which is known both as the evening star and as the morning star.
+     Rules: that → which
+   Attempts: 2; rejected: 0; stop: path_space_exhausted
+
+9. INPUT: Say the name of the planet that is most similar to Earth in mass.
+   OUTPUT: Say the name of the planet which is most similar to Earth in mass.
+   Candidate 1: Say the name of the planet which is most similar to Earth in mass.
+     Rules: that → which
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+10. INPUT: If a space traveler journeyed from the Earth to a planet one closer in sequence to the Sun, what would be that traveler's location?
+   OUTPUT: If a space traveler journeyed from the Earth to a planet one closer in sequence to the Sun, where would that traveler be?
+   Candidate 1: If a space traveler journeyed from the Earth to a planet one closer in sequence to the Sun, where would that traveler be?
+     Rules: addition:conditional_location
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+11. INPUT: In which continent is the city Pokhara?
+   OUTPUT: Which continent is the city Pokhara in?
+   Candidate 1: Which continent is the city Pokhara in?
+     Rules: addition:copular_location
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+12. INPUT: In which continent does one find the Hongcheon River?
+   OUTPUT: In which continent is the Hongcheon River found?
+   Candidate 1: In which continent is the Hongcheon River found?
+     Rules: addition:locative_find
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+13. INPUT: What is the continent where one finds the most speakers of Hindi?
+   OUTPUT: Tell me what the continent where one finds the most speakers of Hindi is.
+   Candidate 1: Tell me what the continent where one finds the most speakers of Hindi is.
+     Rules: addition:question_embedding
+   Candidate 2: Explain what the continent where one finds the most speakers of Hindi is.
+     Rules: addition:copular_embedding
+   Attempts: 2; rejected: 0; stop: path_space_exhausted
+
+14. INPUT: Which continent shares a long land border with Europe?
+   OUTPUT: Tell me which continent has a long land border with Europe.
+   Candidate 1: Tell me which continent has a long land border with Europe.
+     Rules: addition:question_embedding; addition:border_relation
+   Candidate 2: Tell me which continent shares a long land border with Europe.
+     Rules: addition:question_embedding
+   Candidate 3: Which continent has a long land border with Europe?
+     Rules: addition:border_relation
+   Attempts: 3; rejected: 0; stop: path_space_exhausted
+
+15. INPUT: Which continent shares a short land border with Africa?
+   OUTPUT: Tell me which continent has a short land border with Africa.
+   Candidate 1: Tell me which continent has a short land border with Africa.
+     Rules: addition:question_embedding; addition:border_relation
+   Candidate 2: Tell me which continent shares a short land border with Africa.
+     Rules: addition:question_embedding
+   Candidate 3: Which continent has a short land border with Africa?
+     Rules: addition:border_relation
+   Attempts: 3; rejected: 0; stop: path_space_exhausted
+
+16. INPUT: Name the continent that is larger than Africa.
+   OUTPUT: Name the continent which is bigger than Africa.
+   Candidate 1: Name the continent which is bigger than Africa.
+     Rules: that → which; larger→bigger
+   Candidate 2: Name the continent that is bigger than Africa.
+     Rules: larger→bigger
+   Candidate 3: Name the continent which is larger than Africa.
+     Rules: that → which
+   Attempts: 3; rejected: 0; stop: path_space_exhausted
+
+17. INPUT: Tell me which continent has shorelines on both the Arctic Ocean and Indian Ocean.
+   OUTPUT: Let me know which continent has shorelines on both the Arctic Ocean and Indian Ocean.
+   Candidate 1: Let me know which continent has shorelines on both the Arctic Ocean and Indian Ocean.
+     Rules: addition:recipient_information
+   Candidate 2: State which continent has shorelines on both the Arctic Ocean and Indian Ocean.
+     Rules: addition:embedded_request
+   Attempts: 2; rejected: 0; stop: path_space_exhausted
+
+18. INPUT: Which continent was once home to Mesopotamia?
+   OUTPUT: Tell me which continent was once home to Mesopotamia.
+   Candidate 1: Tell me which continent was once home to Mesopotamia.
+     Rules: addition:question_embedding
+   Candidate 2: On which continent was Mesopotamia once located?
+     Rules: addition:historical_home
+   Attempts: 2; rejected: 0; stop: path_space_exhausted
+
+19. INPUT: Which continent besides Europe holds large portions of Russia?
+   OUTPUT: Tell me which continent besides Europe holds big portions of Russia.
+   Candidate 1: Tell me which continent besides Europe holds big portions of Russia.
+     Rules: addition:question_embedding; large→big
+   Candidate 2: Which continent besides Europe holds big portions of Russia?
+     Rules: large→big
+   Candidate 3: Tell me which continent besides Europe holds large portions of Russia.
+     Rules: addition:question_embedding
+   Attempts: 4; rejected: 0; stop: path_space_exhausted
+
+20. INPUT: Tell me the name of the continent with the highest mountain.
+   OUTPUT: Tell the name of the continent with the highest mountain to me.
+   Candidate 1: Tell the name of the continent with the highest mountain to me.
+     Rules: double object → 'to' phrase
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+21. INPUT: In which room of a house would the refrigerator normally be found?
+   OUTPUT: In which room of a home would the refrigerator typically be found?
+   Candidate 1: In which room of a home would the refrigerator typically be found?
+     Rules: house→home; normally→typically
+   Candidate 2: In which room of a home would the refrigerator generally be found?
+     Rules: house→home; normally→generally
+   Candidate 3: In which room of a home would the refrigerator usually be found?
+     Rules: house→home; normally→usually
+   Candidate 4: In which room of a house would the refrigerator typically be found?
+     Rules: normally→typically
+   Candidate 5: In which room of a house would the refrigerator generally be found?
+     Rules: normally→generally
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+22. INPUT: People usually cook in the room called their _.
+   OUTPUT: Typically, people cook in the room called their _.
+   Candidate 1: Typically, people cook in the room called their _.
+     Rules: moved 'usually' to front; usually→typically
+   Candidate 2: Generally, people cook in the room called their _.
+     Rules: moved 'usually' to front; usually→generally
+   Candidate 3: Normally, people cook in the room called their _.
+     Rules: moved 'usually' to front; usually→normally
+   Candidate 4: People generally cook in the room called their _.
+     Rules: usually→generally
+   Candidate 5: Usually, people cook in the room called their _.
+     Rules: moved 'usually' to front
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+23. INPUT: What room in a house is the usual location of the oven?
+   OUTPUT: What room in a home is the usual location of the oven?
+   Candidate 1: What room in a home is the usual location of the oven?
+     Rules: house→home
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+24. INPUT: People eat in their dining room but prepare food in which other room?
+   OUTPUT: People consume in their dining room but prepare food in which other room?
+   Candidate 1: People consume in their dining room but prepare food in which other room?
+     Rules: eat→consume
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+25. INPUT: Which room in a house most likely has a toaster?
+   OUTPUT: Tell me which room in a home most likely has a toaster.
+   Candidate 1: Tell me which room in a home most likely has a toaster.
+     Rules: addition:question_embedding; house→home
+   Candidate 2: Which room in a home most likely has a toaster?
+     Rules: house→home
+   Candidate 3: Tell me which room in a house most likely has a toaster.
+     Rules: addition:question_embedding
+   Attempts: 4; rejected: 0; stop: path_space_exhausted
+
+26. INPUT: A microwave oven and a blender are both found in which room?
+   OUTPUT: In which room are a microwave oven and a blender both found?
+   Candidate 1: In which room are a microwave oven and a blender both found?
+     Rules: addition:locative_passive_fronting
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+27. INPUT: Tell me the name of the room where food is prepared.
+   OUTPUT: Let me the name of the room know where food is prepared.
+   Candidate 1: Let me the name of the room know where food is prepared.
+     Rules: addition:recipient_information
+   Candidate 2: Tell the name of the room where food is prepared to me.
+     Rules: double object → 'to' phrase
+   Attempts: 2; rejected: 0; stop: path_space_exhausted
+
+28. INPUT: Name the room in every house that starts with a 'k.'
+   OUTPUT: Name the room in every home which starts with a 'k.'
+   Candidate 1: Name the room in every home which starts with a 'k.'
+     Rules: house→home; that → which
+   Candidate 2: Name the room in every house which starts with a 'k.'
+     Rules: that → which
+   Candidate 3: Name the room in every home that starts with a 'k.'
+     Rules: house→home
+   Attempts: 3; rejected: 0; stop: path_space_exhausted
+
+29. INPUT: A pantry should be close to what other room?
+   OUTPUT: A pantry should be near what other room?
+   Candidate 1: A pantry should be near what other room?
+     Rules: addition:spatial_proximity
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+30. INPUT: Suppose that  a home has the oven and refrigerator in the same room. Indicate the term for that room.
+   OUTPUT: Suppose a home has the oven and refrigerator in the same room. Indicate the term for that room.
+   Candidate 1: Suppose a home has the oven and refrigerator in the same room. Indicate the term for that room.
+     Rules: dropped 'that'
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+31. INPUT: Identify the phylum of octopuses.
+   OUTPUT: Give the name of the phylum of octopuses.
+   Candidate 1: Give the name of the phylum of octopuses.
+     Rules: addition:naming_request
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+32. INPUT: Banana slugs belong to the phylum _.
+   OUTPUT: Banana slugs are members of the phylum _.
+   Candidate 1: Banana slugs are members of the phylum _.
+     Rules: addition:taxonomic_membership
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+33. INPUT: Which phylum is known for creatures with squishy bodies; a body plan consisting of a head, a visceral mass containing essential organs, and a foot (tentacles); and, for some classes, a protective shell?
+   OUTPUT: Which phylum is known for creatures with squishy bodies; a body plan consisting of a head, a visceral mass containing vital organs, and a foot (tentacles); and, for some classes, a protective shell?
+   Candidate 1: Which phylum is known for creatures with squishy bodies; a body plan consisting of a head, a visceral mass containing vital organs, and a foot (tentacles); and, for some classes, a protective shell?
+     Rules: essential→vital
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+34. INPUT: Name the phylum that includes both gastropods and cephalopods.
+   OUTPUT: Name the phylum which includes both gastropods and cephalopods.
+   Candidate 1: Name the phylum which includes both gastropods and cephalopods.
+     Rules: that → which
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+35. INPUT: To which phylum do scallops belong?
+   OUTPUT: Which phylum do scallops belong to?
+   Candidate 1: Which phylum do scallops belong to?
+     Rules: addition:taxonomic_preposition
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+36. INPUT: Barnacles and squid belong to which phylum?
+   OUTPUT: Which phylum do barnacles and squid belong to?
+   Candidate 1: Which phylum do barnacles and squid belong to?
+     Rules: addition:taxonomic_fronting
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+37. INPUT: Name the phylum to which cuttlefish belong.
+   OUTPUT: Name the phylum that cuttlefish belong to.
+   Candidate 1: Name the phylum that cuttlefish belong to.
+     Rules: addition:taxonomic_relative
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+38. INPUT: What is the phylum to which Spongebob's coworker Squidward belongs?
+   OUTPUT: Explain what the phylum to which Spongebob's coworker Squidward belongs is.
+   Candidate 1: Explain what the phylum to which Spongebob's coworker Squidward belongs is.
+     Rules: addition:copular_embedding
+   Candidate 2: Tell me what the phylum to which Spongebob's coworker Squidward belongs is.
+     Rules: addition:question_embedding
+   Attempts: 4; rejected: 2; stop: path_space_exhausted
+   Rejected: What is the phylum which to which Spongebob's coworker Squidward belongs?
+     Reasons: duplicated_relative_pronoun
+   Rejected: What is the phylum that to which Spongebob's coworker Squidward belongs?
+     Reasons: duplicated_relative_pronoun
+
+39. INPUT: Quahogs belong to which phylum?
+   OUTPUT: Which phylum do quahogs belong to?
+   Candidate 1: Which phylum do quahogs belong to?
+     Rules: addition:taxonomic_fronting
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+40. INPUT: The food in an oyster bar comes primarily from which invertebrate phylum?
+   OUTPUT: The food in an oyster bar comes chiefly from which invertebrate phylum?
+   Candidate 1: The food in an oyster bar comes chiefly from which invertebrate phylum?
+     Rules: primarily→chiefly
+   Candidate 2: The food in an oyster bar comes mostly from which invertebrate phylum?
+     Rules: primarily→mostly
+   Candidate 3: The food in an oyster bar comes mainly from which invertebrate phylum?
+     Rules: primarily→mainly
+   Candidate 4: The food in an oyster bar comes largely from which invertebrate phylum?
+     Rules: primarily→largely
+   Attempts: 4; rejected: 0; stop: path_space_exhausted
+
+41. INPUT: Who was the first President to live in the White House?
+   OUTPUT: Tell me who the first President was to reside in the White House.
+   Candidate 1: Tell me who the first President was to reside in the White House.
+     Rules: addition:question_embedding; live→reside
+   Candidate 2: Who was the first President to reside in the White House?
+     Rules: live→reside
+   Candidate 3: Tell me who the first President was to live in the White House.
+     Rules: addition:question_embedding
+   Attempts: 4; rejected: 0; stop: path_space_exhausted
+
+42. INPUT: Which former President was the defense lawyer in the Boston Massacre case?
+   OUTPUT: Which former President was the defense attorney in the Boston Massacre case?
+   Candidate 1: Which former President was the defense attorney in the Boston Massacre case?
+     Rules: addition:legal_attorney
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+43. INPUT: Who was the second President of the United States?
+   OUTPUT: Who was the second President of the U.S.?
+   Candidate 1: Who was the second President of the U.S.?
+     Rules: addition:country_alias
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+44. INPUT: Who was President of the United States when Thomas Jefferson was Vice President?
+   OUTPUT: Who was President of the U.S. when Thomas Jefferson was Vice President?
+   Candidate 1: Who was President of the U.S. when Thomas Jefferson was Vice President?
+     Rules: addition:country_alias
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+45. INPUT: Who was Vice President of the United States when George Washington was President?
+   OUTPUT: Who was Vice President of the U.S. when George Washington was President?
+   Candidate 1: Who was Vice President of the U.S. when George Washington was President?
+     Rules: addition:country_alias
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+46. INPUT: Who was President of the United States on January 1, 1800?
+   OUTPUT: Who was President of the U.S. on January 1, 1800?
+   Candidate 1: Who was President of the U.S. on January 1, 1800?
+     Rules: addition:country_alias
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+47. INPUT: Who was the first President of the United States who never owned slaves?
+   OUTPUT: Who was the first President of the U.S. who never possessed slaves?
+   Candidate 1: Who was the first President of the U.S. who never possessed slaves?
+     Rules: addition:country_alias; owned→possessed
+   Candidate 2: Who was the first President of the United States that never possessed slaves?
+     Rules: who → that; own→possess
+   Candidate 3: Who was the first President of the United States that never owned slaves?
+     Rules: who → that
+   Candidate 4: Who was the first President of the United States who never possessed slaves?
+     Rules: own→possess
+   Candidate 5: Who was the first President of the U.S. who never owned slaves?
+     Rules: addition:country_alias
+   Attempts: 6; rejected: 0; stop: requested_candidates_reached
+
+48. INPUT: Which U.S. President also helped author the Massachusetts Constitution?
+   OUTPUT: Which United States President also helped author the Massachusetts Constitution?
+   Candidate 1: Which United States President also helped author the Massachusetts Constitution?
+     Rules: addition:country_alias
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+49. INPUT: Who was the father of the sixth U.S. President?
+   OUTPUT: Tell me who the father of the sixth United States President was.
+   Candidate 1: Tell me who the father of the sixth United States President was.
+     Rules: addition:question_embedding; addition:country_alias
+   Candidate 2: Tell me who the father of the sixth U.S. President was.
+     Rules: addition:question_embedding
+   Candidate 3: Who was the father of the sixth United States President?
+     Rules: addition:country_alias
+   Attempts: 3; rejected: 0; stop: path_space_exhausted
+
+50. INPUT: Who was the first President of the United States who lost a reelection campaign?
+   OUTPUT: Who was the first President of the U.S. who lost a reelection campaign?
+   Candidate 1: Who was the first President of the U.S. who lost a reelection campaign?
+     Rules: addition:country_alias
+   Candidate 2: Who was the first President of the United States that lost a reelection campaign?
+     Rules: who → that
+   Attempts: 2; rejected: 0; stop: path_space_exhausted

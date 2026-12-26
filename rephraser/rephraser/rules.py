@@ -152,6 +152,8 @@ def _light_verbs(b: Builder, p: Plan, a: Analysis) -> List[Plan]:
         return out
     # forward: decide -> make a decision
     lv = b.lex.light_verbs.get(vg.lemma)
+    if vg.lemma=='rest' and (p.subj is None or p.subj.tok is None or not b.is_person(p.subj.tok)):
+        lv=None
     if lv is not None and vg.choices is None:
         dobj = p.find("dobj")
         deps = {it.role for it in p.post}
@@ -755,6 +757,8 @@ def step_gerund(b: Builder, p: Plan, a: Analysis) -> List[Plan]:
     if x is None or x.tok is None:
         return out
     X = x.tok
+    # Object control and modal would-like do not license a gerund alternation.
+    if p.find('dobj') is not None or p.find('iobj') is not None or any(c.dep_ in {'nsubj','nsubjpass'} for c in X.children) or (vg.lemma=='like' and vg.modal=='would'):return out
     if any(c.dep_ == "aux" and c.tag_ == "TO" for c in X.children) and X.tag_ == "VB":
         nf, label = "ing", "infinitive → gerund"
     elif X.tag_ == "VBG" and not any(c.dep_ == "aux" for c in X.children):
@@ -784,7 +788,7 @@ def step_relative(b: Builder, p: Plan, a: Analysis) -> List[Plan]:
             q.add("dropped relative pronoun", 0.1)
             out.append(q)
         if a.rel_role is None and p.rel is None and p.subj is not None and vg.nonfinite is None \
-                and p.find("dobj") is None:
+                and p.find("dobj") is None and not any(t.tag_ in {'WDT','WP','WP$','WRB'} and t.head.pos_=='ADP' for t in a.v.subtree):
             q = p.copy()
             q.rel = Item("rel", node=_rel_alt(b, a.antecedent))
             q.add("added relative pronoun", 0.1)
@@ -812,10 +816,13 @@ def step_relative(b: Builder, p: Plan, a: Analysis) -> List[Plan]:
                 out.append(q)
     if a.kind == "acl" and vg.nonfinite in ("ing", "en") and not vg.negated and a.antecedent is not None:
         ante = a.antecedent
+        # A misattached participle can be the only predicate of a copular
+        # question. Turning it into a relative would leave that question bare.
+        if ante.dep_=='nsubj' and ante.head.lemma_=='be' and not any(c.dep_ in {'attr','acomp','prep','oprd'} for c in ante.head.children):return out
         # Parser tags alone cannot turn a nominal “oven” into a participle.
         expected=verb_form(a.v.lemma_, 'ger' if vg.nonfinite=='ing' else 'pastpart')
         if expected.lower()!=a.v.lower_:return out
-        if vg.nonfinite=='ing' and a.v.lemma_.lower() in {'consist','contain','include','resemble','belong','own'}:return out
+        if vg.nonfinite=='ing' and a.v.lemma_.lower() in {'consist','contain','include','resemble','belong','own','use'}:return out
         # A modifier of one conjunct must not inherit the whole coordination's agreement.
         if any(c.dep_=='conj' for c in ante.children):return out
         if a.v.i == ante.i + 1 and ante.pos_ in ("NOUN", "PROPN", "PRON") and b.ok(0.2):

@@ -1,0 +1,436 @@
+[
+  {
+    "line": 1,
+    "input": "Could you tell me why the printer keeps disconnecting?",
+    "reason": "no_candidate_passed_checks",
+    "nonidentity_paths": 0,
+    "split": "development"
+  },
+  {
+    "line": 2,
+    "input": "Please restart the laptop after saving your work.",
+    "reason": "no_candidate_passed_checks",
+    "nonidentity_paths": 0,
+    "split": "development"
+  },
+  {
+    "line": 8,
+    "input": "Would you explain what this error message means?",
+    "reason": "no_candidate_passed_checks",
+    "nonidentity_paths": 0,
+    "split": "development"
+  },
+  {
+    "line": 26,
+    "input": "Check whether the input is valid before storing it.",
+    "reason": "no_candidate_passed_checks",
+    "nonidentity_paths": 0,
+    "split": "development"
+  },
+  {
+    "line": 28,
+    "input": "Replace the repeated code with a helper function.",
+    "reason": "no_candidate_passed_checks",
+    "nonidentity_paths": 0,
+    "split": "development"
+  },
+  {
+    "line": 31,
+    "input": "Sort the records by date, from oldest to newest.",
+    "reason": "no_candidate_passed_checks",
+    "nonidentity_paths": 0,
+    "split": "development"
+  },
+  {
+    "line": 38,
+    "input": "Compare the median with the arithmetic mean.",
+    "reason": "no_candidate_passed_checks",
+    "nonidentity_paths": 0,
+    "split": "development"
+  },
+  {
+    "line": 43,
+    "input": "Check that the backup can be restored in an isolated test environment.",
+    "reason": "no_candidate_passed_checks",
+    "nonidentity_paths": 0,
+    "split": "development"
+  },
+  {
+    "line": 46,
+    "input": "Describe how to report a lost work phone.",
+    "reason": "no_candidate_passed_checks",
+    "nonidentity_paths": 0,
+    "split": "development"
+  },
+  {
+    "line": 47,
+    "input": "Do not include passwords in the incident report.",
+    "reason": "no_candidate_passed_checks",
+    "nonidentity_paths": 0,
+    "split": "development"
+  },
+  {
+    "line": 49,
+    "input": "Where should we store the recovery codes?",
+    "reason": "no_candidate_passed_checks",
+    "nonidentity_paths": 0,
+    "split": "development"
+  },
+  {
+    "line": 53,
+    "input": "Ask Jordan whether Friday afternoon is convenient.",
+    "reason": "no_candidate_passed_checks",
+    "nonidentity_paths": 0,
+    "split": "development"
+  },
+  {
+    "line": 57,
+    "input": "Tell us what changed between the two versions.",
+    "reason": "no_candidate_passed_checks",
+    "nonidentity_paths": 0,
+    "split": "development"
+  },
+  {
+    "line": 61,
+    "input": "Find the area of a triangle with base 8 cm and height 5 cm.",
+    "reason": "no_candidate_passed_checks",
+    "nonidentity_paths": 0,
+    "split": "development"
+  },
+  {
+    "line": 63,
+    "input": "What does the slope of this line represent?",
+    "reason": "no_candidate_passed_checks",
+    "nonidentity_paths": 0,
+    "split": "development"
+  },
+  {
+    "line": 68,
+    "input": "Draw a graph of the relationship between distance and time.",
+    "reason": "no_candidate_passed_checks",
+    "nonidentity_paths": 0,
+    "split": "development"
+  },
+  {
+    "line": 74,
+    "input": "Explain what happens to energy when a pendulum swings.",
+    "reason": "no_candidate_passed_checks",
+    "nonidentity_paths": 0,
+    "split": "development"
+  },
+  {
+    "line": 77,
+    "input": "Compare a series circuit with a parallel circuit.",
+    "reason": "no_candidate_passed_checks",
+    "nonidentity_paths": 0,
+    "split": "development"
+  },
+  {
+    "line": 78,
+    "input": "How can you tell whether the acceleration is constant?",
+    "reason": "no_candidate_passed_checks",
+    "nonidentity_paths": 0,
+    "split": "development"
+  },
+  {
+    "line": 82,
+    "input": "Balance the equation for the reaction between hydrogen and oxygen.",
+    "reason": "no_candidate_passed_checks",
+    "nonidentity_paths": 0,
+    "split": "development"
+  },
+  {
+    "line": 87,
+    "input": "Predict whether the salt will dissolve in water.",
+    "reason": "no_candidate_passed_checks",
+    "nonidentity_paths": 0,
+    "split": "development"
+  },
+  {
+    "line": 89,
+    "input": "How could you separate sand from a mixture of sand and salt?",
+    "reason": "no_candidate_passed_checks",
+    "nonidentity_paths": 0,
+    "split": "development"
+  },
+  {
+    "line": 94,
+    "input": "Compare the life cycles of a butterfly and a frog.",
+    "reason": "no_candidate_passed_checks",
+    "nonidentity_paths": 0,
+    "split": "development"
+  },
+  {
+    "line": 101,
+    "input": "Explain why earthquakes are common near plate boundaries.",
+    "reason": "no_candidate_passed_checks",
+    "nonidentity_paths": 0,
+    "split": "development"
+  },
+  {
+    "line": 104,
+    "input": "Compare weathering with erosion.",
+    "reason": "no_candidate_passed_checks",
+    "nonidentity_paths": 0,
+    "split": "development"
+  },
+  {
+    "line": 109,
+    "input": "Write a paragraph about the formation of a river delta.",
+    "reason": "no_candidate_passed_checks",
+    "nonidentity_paths": 0,
+    "split": "development"
+  },
+  {
+    "line": 119,
+    "input": "Write a short account of the causes of the uprising.",
+    "reason": "no_candidate_passed_checks",
+    "nonidentity_paths": 0,
+    "split": "development"
+  },
+  {
+    "line": 122,
+    "input": "Describe how a bill becomes a law in this system.",
+    "reason": "no_candidate_passed_checks",
+    "nonidentity_paths": 0,
+    "split": "development"
+  },
+  {
+    "line": 124,
+    "input": "Compare direct democracy with representative democracy.",
+    "reason": "no_candidate_passed_checks",
+    "nonidentity_paths": 0,
+    "split": "development"
+  },
+  {
+    "line": 127,
+    "input": "Identify the claim and the supporting evidence in the speech.",
+    "reason": "no_candidate_passed_checks",
+    "nonidentity_paths": 0,
+    "split": "development"
+  },
+  {
+    "line": 141,
+    "input": "Revise the introduction to make the central claim clearer.",
+    "reason": "no_candidate_passed_checks",
+    "nonidentity_paths": 0,
+    "split": "development"
+  },
+  {
+    "line": 143,
+    "input": "Explain why this sentence is ambiguous.",
+    "reason": "no_candidate_passed_checks",
+    "nonidentity_paths": 0,
+    "split": "development"
+  },
+  {
+    "line": 144,
+    "input": "Combine these two sentences without losing any information.",
+    "reason": "no_candidate_passed_checks",
+    "nonidentity_paths": 0,
+    "split": "development"
+  },
+  {
+    "line": 147,
+    "input": "Remove unnecessary repetition from the second paragraph.",
+    "reason": "no_candidate_passed_checks",
+    "nonidentity_paths": 0,
+    "split": "development"
+  },
+  {
+    "line": 149,
+    "input": "Check whether each pronoun has a clear antecedent.",
+    "reason": "no_candidate_passed_checks",
+    "nonidentity_paths": 0,
+    "split": "development"
+  },
+  {
+    "line": 151,
+    "input": "Translate the following sentence into Spanish.",
+    "reason": "no_candidate_passed_checks",
+    "nonidentity_paths": 0,
+    "split": "development"
+  },
+  {
+    "line": 153,
+    "input": "Give the plural form of each noun in the list.",
+    "reason": "no_candidate_passed_checks",
+    "nonidentity_paths": 0,
+    "split": "development"
+  },
+  {
+    "line": 154,
+    "input": "Compare the meanings of these two expressions.",
+    "reason": "no_candidate_passed_checks",
+    "nonidentity_paths": 0,
+    "split": "development"
+  },
+  {
+    "line": 159,
+    "input": "Tell your partner what you did over the weekend.",
+    "reason": "no_candidate_passed_checks",
+    "nonidentity_paths": 0,
+    "split": "development"
+  },
+  {
+    "line": 164,
+    "input": "Compare fixed costs with variable costs.",
+    "reason": "no_candidate_passed_checks",
+    "nonidentity_paths": 0,
+    "split": "development"
+  },
+  {
+    "line": 174,
+    "input": "Compare the transport networks of the two cities.",
+    "reason": "no_candidate_passed_checks",
+    "nonidentity_paths": 0,
+    "split": "development"
+  },
+  {
+    "line": 184,
+    "input": "Compare the two performances in terms of tempo.",
+    "reason": "no_candidate_passed_checks",
+    "nonidentity_paths": 0,
+    "split": "development"
+  },
+  {
+    "line": 189,
+    "input": "Write a short review of the exhibition for the school newsletter.",
+    "reason": "no_candidate_passed_checks",
+    "nonidentity_paths": 0,
+    "split": "development"
+  },
+  {
+    "line": 191,
+    "input": "Explain why the beam bends under the load.",
+    "reason": "no_candidate_passed_checks",
+    "nonidentity_paths": 0,
+    "split": "development"
+  },
+  {
+    "line": 194,
+    "input": "Compare the strength of the two joints.",
+    "reason": "no_candidate_passed_checks",
+    "nonidentity_paths": 0,
+    "split": "development"
+  },
+  {
+    "line": 202,
+    "input": "Summarize the chapter in your own words.",
+    "reason": "no_candidate_passed_checks",
+    "nonidentity_paths": 0,
+    "split": "development"
+  },
+  {
+    "line": 208,
+    "input": "How will you know whether your practice session was effective?",
+    "reason": "no_candidate_passed_checks",
+    "nonidentity_paths": 0,
+    "split": "development"
+  },
+  {
+    "line": 211,
+    "input": "Could you explain how to return a library book after closing time?",
+    "reason": "no_candidate_passed_checks",
+    "nonidentity_paths": 0,
+    "split": "development"
+  },
+  {
+    "line": 212,
+    "input": "Tell me where the nearest bus stop is.",
+    "reason": "no_candidate_passed_checks",
+    "nonidentity_paths": 0,
+    "split": "development"
+  },
+  {
+    "line": 213,
+    "input": "What time should we leave to arrive before the doors open?",
+    "reason": "no_candidate_passed_checks",
+    "nonidentity_paths": 0,
+    "split": "development"
+  },
+  {
+    "line": 217,
+    "input": "Give the visitor directions from the station to the museum.",
+    "reason": "no_candidate_passed_checks",
+    "nonidentity_paths": 0,
+    "split": "development"
+  },
+  {
+    "line": 218,
+    "input": "How can I keep the plants watered while I am away?",
+    "reason": "no_candidate_passed_checks",
+    "nonidentity_paths": 0,
+    "split": "development"
+  },
+  {
+    "line": 223,
+    "input": "What information is missing from this citation?",
+    "reason": "no_candidate_passed_checks",
+    "nonidentity_paths": 0,
+    "split": "development"
+  },
+  {
+    "line": 228,
+    "input": "How might the wording of a survey question influence the answers?",
+    "reason": "no_candidate_passed_checks",
+    "nonidentity_paths": 0,
+    "split": "development"
+  },
+  {
+    "line": 229,
+    "input": "Write a brief explanation of the limitations of the data.",
+    "reason": "no_candidate_passed_checks",
+    "nonidentity_paths": 0,
+    "split": "development"
+  },
+  {
+    "line": 233,
+    "input": "For the support technician: describe exactly when the screen freezes.",
+    "reason": "no_candidate_passed_checks",
+    "nonidentity_paths": 0,
+    "split": "development"
+  },
+  {
+    "line": 236,
+    "input": "Tell the class how you reached your conclusion.",
+    "reason": "no_candidate_passed_checks",
+    "nonidentity_paths": 0,
+    "split": "development"
+  },
+  {
+    "line": 241,
+    "input": "Define biodiversity.",
+    "reason": "no_candidate_passed_checks",
+    "nonidentity_paths": 0,
+    "split": "development"
+  },
+  {
+    "line": 242,
+    "input": "Check the spelling.",
+    "reason": "no_candidate_passed_checks",
+    "nonidentity_paths": 0,
+    "split": "development"
+  },
+  {
+    "line": 243,
+    "input": "What changed?",
+    "reason": "no_candidate_passed_checks",
+    "nonidentity_paths": 0,
+    "split": "development"
+  },
+  {
+    "line": 244,
+    "input": "Why now?",
+    "reason": "no_candidate_passed_checks",
+    "nonidentity_paths": 0,
+    "split": "development"
+  },
+  {
+    "line": 246,
+    "input": "If the first test fails, repeat it after checking the connections.",
+    "reason": "no_candidate_passed_checks",
+    "nonidentity_paths": 0,
+    "split": "development"
+  }
+]
