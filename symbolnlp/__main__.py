@@ -39,6 +39,8 @@ def main():
     inflect.add_argument("--allow-unverified", action="store_true")
     commands.add_parser("verb-manifest", help="Show frequency, source and morphology coverage")
     frame = commands.add_parser("verb-render", help="Realize a sourced WordNet frame from JSON stdin")
+    commands.add_parser("rewrite-cooperative-rules", help="List cooperative-human construction additions and extensions")
+    commands.add_parser("rewrite-expansions", help="List the consolidated capabilities for the 105 expansion proposals")
     commands.add_parser("rewrite-rules", help="List the 60 named construction families and context licenses")
     commands.add_parser("alternations", help="List all 45 rules, risks, and context guards")
     rewrite.add_argument("--assume", action="append", default=[], help="Trusted context assumption (repeatable)")
@@ -80,6 +82,12 @@ def main():
             else:
                 result = manifest()
             print(json.dumps(result, indent=2))
+        elif args.command == "rewrite-cooperative-rules":
+            from rephraser.cooperative import inventory as cooperative_inventory
+            print(json.dumps(cooperative_inventory(), indent=2))
+        elif args.command == "rewrite-expansions":
+            from rephraser.expansion_registry import inventory as expansion_inventory
+            print(json.dumps(expansion_inventory(), indent=2))
         elif args.command == "rewrite-rules":
             from rephraser.coverage import inventory as construction_inventory
             print(json.dumps(construction_inventory(), indent=2))

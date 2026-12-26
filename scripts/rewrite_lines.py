@@ -12,6 +12,7 @@ def main():
     parser.add_argument('input',type=Path)
     parser.add_argument('--output',type=Path,required=True)
     parser.add_argument('--engine',choices=['rephraser','local'],default='rephraser')
+    parser.add_argument('--prompt-tsv',action='store_true',help='Rewrite only text before the first tab; never pass or save keyword columns')
     parser.add_argument('--seed',type=int)
     parser.add_argument('--skip-blank-lines',action='store_true',help='Skip empty/whitespace-only lines while retaining source line numbers')
     parser.add_argument('--style',choices=['conservative','balanced','creative'],default='balanced')
@@ -27,7 +28,14 @@ def main():
     args=parser.parse_args()
     if args.orthography and args.engine!='local':parser.error('--orthography requires --engine local')
     records=[]
-    for line,text in enumerate(args.input.read_text().splitlines(),1):
+    source_lines=args.input.read_text().splitlines()
+    if args.prompt_tsv:
+        for line,text in enumerate(source_lines,1):
+            if args.skip_blank_lines and not text.strip():continue
+            if '\t' not in text or not text.partition('\t')[0].strip():
+                parser.error(f'Expected nonempty prompt followed by a tab on line {line}')
+        source_lines=[text.partition('\t')[0] for text in source_lines]
+    for line,text in enumerate(source_lines,1):
         if args.skip_blank_lines and not text.strip():
             continue
         try:
@@ -71,7 +79,7 @@ def main():
              'unchanged':sum(r['report']['status']=='unchanged' for r in records),
              'errors':sum(r['report']['status']=='error' for r in records),
              'changed_lines':[r['line'] for r in changed], 'selected_operations':dict(operations),
-             'configuration':{'seed':args.seed,'style':args.style,'model':args.model,'pool':args.pool,
+             'configuration':{'input_format':'prompt_tsv' if args.prompt_tsv else 'lines','seed':args.seed,'style':args.style,'model':args.model,'pool':args.pool,
                               'candidates':args.candidates,'synonyms':not args.no_synonyms,
                               'selection':args.selection,'max_attempts':args.max_attempts,
                               'information_requests':args.information_requests,'assumptions':args.assume},

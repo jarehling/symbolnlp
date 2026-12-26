@@ -1,0 +1,617 @@
+{
+  "source": "/Users/johnrehling/Documents/workspace/cyberspy/data/cooperative-human/prompts_cooperative_human.txt",
+  "source_sha256": "f192f14d6e605a986755bd602c81bd7603d2a67461858bfa416e018852c79f70",
+  "keywords_passed_to_rewriter": false,
+  "rows": 50,
+  "before_changed": 29,
+  "after_changed": 50,
+  "formerly_unchanged_now_changed": [
+    1,
+    4,
+    5,
+    10,
+    11,
+    12,
+    14,
+    15,
+    18,
+    29,
+    31,
+    32,
+    35,
+    36,
+    37,
+    39,
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "previously_observed_defect_lines": [
+    6,
+    9,
+    17,
+    22,
+    26,
+    28,
+    30,
+    33
+  ],
+  "new_rule_families": {
+    "new_rule_count": 15,
+    "new_rules": [
+      {
+        "id": "locative_find",
+        "name": "Generic locative find-question passive",
+        "status": "implemented_bounded",
+        "requires_information_requests": false,
+        "requires_synonyms": false
+      },
+      {
+        "id": "nearest_approach",
+        "name": "Physical nearest-approach vocabulary",
+        "status": "implemented_bounded",
+        "requires_information_requests": false,
+        "requires_synonyms": true
+      },
+      {
+        "id": "thermal_superlative",
+        "name": "Literal temperature superlative vocabulary",
+        "status": "implemented_bounded",
+        "requires_information_requests": false,
+        "requires_synonyms": true
+      },
+      {
+        "id": "conditional_location",
+        "name": "Possessive location-query realization",
+        "status": "implemented_bounded",
+        "requires_information_requests": false,
+        "requires_synonyms": false
+      },
+      {
+        "id": "copular_location",
+        "name": "Copular locative wh-preposition stranding",
+        "status": "implemented_bounded",
+        "requires_information_requests": false,
+        "requires_synonyms": false
+      },
+      {
+        "id": "border_relation",
+        "name": "Geographical shared-border realization",
+        "status": "implemented_bounded",
+        "requires_information_requests": false,
+        "requires_synonyms": true
+      },
+      {
+        "id": "historical_home",
+        "name": "Historical civilization-location realization",
+        "status": "implemented_bounded",
+        "requires_information_requests": false,
+        "requires_synonyms": false
+      },
+      {
+        "id": "naming_request",
+        "name": "Taxonomic naming-request realization",
+        "status": "implemented_bounded",
+        "requires_information_requests": false,
+        "requires_synonyms": false
+      },
+      {
+        "id": "taxonomic_membership",
+        "name": "Taxonomic membership predicate",
+        "status": "implemented_bounded",
+        "requires_information_requests": false,
+        "requires_synonyms": false
+      },
+      {
+        "id": "taxonomic_preposition",
+        "name": "Taxonomic wh-preposition stranding",
+        "status": "implemented_bounded",
+        "requires_information_requests": false,
+        "requires_synonyms": false
+      },
+      {
+        "id": "taxonomic_fronting",
+        "name": "In-situ taxonomic question fronting",
+        "status": "implemented_bounded",
+        "requires_information_requests": false,
+        "requires_synonyms": false
+      },
+      {
+        "id": "taxonomic_relative",
+        "name": "Embedded taxonomic relative stranding",
+        "status": "implemented_bounded",
+        "requires_information_requests": false,
+        "requires_synonyms": false
+      },
+      {
+        "id": "legal_attorney",
+        "name": "Legal defense-lawyer vocabulary",
+        "status": "implemented_bounded",
+        "requires_information_requests": false,
+        "requires_synonyms": true
+      },
+      {
+        "id": "embedded_request",
+        "name": "Embedded identification-request verb",
+        "status": "implemented_bounded",
+        "requires_information_requests": true,
+        "requires_synonyms": false
+      },
+      {
+        "id": "locative_passive_fronting",
+        "name": "In-situ passive location-question fronting",
+        "status": "implemented_bounded",
+        "requires_information_requests": false,
+        "requires_synonyms": false
+      }
+    ],
+    "extended_existing_rules": [
+      "country_alias",
+      "spatial_proximity"
+    ]
+  },
+  "total_registered_families": 160,
+  "new_test_cases": 73,
+  "independent_semantic_evaluation": false,
+  "changes": [
+    {
+      "line": 1,
+      "input": "On which planet does one find Ishtar Terra?",
+      "before": "On which planet does one find Ishtar Terra?",
+      "after": "On which planet is Ishtar Terra found?",
+      "operations": [
+        "addition:locative_find"
+      ]
+    },
+    {
+      "line": 2,
+      "input": "What was the first planet from which a lander sent a picture of the surface back to Earth?",
+      "before": "Explain what the first planet from which a lander sent an image of the surface back to Earth was.",
+      "after": "Explain what the first planet from which a lander sent an image of the surface back to Earth was.",
+      "operations": [
+        "addition:copular_embedding",
+        "picture→image"
+      ]
+    },
+    {
+      "line": 3,
+      "input": "What is the largest solar system planet with no natural satellites?",
+      "before": "Explain what the biggest solar system planet with no natural satellites is.",
+      "after": "Explain what the biggest solar system planet with no natural satellites is.",
+      "operations": [
+        "addition:copular_embedding",
+        "largest→biggest"
+      ]
+    },
+    {
+      "line": 4,
+      "input": "Which planet comes closest to Earth?",
+      "before": "Which planet comes closest to Earth?",
+      "after": "Which planet comes nearest to Earth?",
+      "operations": [
+        "addition:nearest_approach"
+      ]
+    },
+    {
+      "line": 5,
+      "input": "Which planet has the hottest surface temperatures?",
+      "before": "Which planet has the hottest surface temperatures?",
+      "after": "Which planet has the highest surface temperatures?",
+      "operations": [
+        "addition:thermal_superlative"
+      ]
+    },
+    {
+      "line": 6,
+      "input": "Tell me which planet appears brightest in the night sky.",
+      "before": "Tell me that which planet appears brightest in the night sky.",
+      "after": "State which planet appears brightest in the night sky.",
+      "operations": [
+        "addition:embedded_request"
+      ]
+    },
+    {
+      "line": 7,
+      "input": "Identify the planet that has sulfuric acid in its clouds.",
+      "before": "Identify the planet which has sulfuric acid in its clouds.",
+      "after": "Identify the planet which has sulfuric acid in its clouds.",
+      "operations": [
+        "that → which"
+      ]
+    },
+    {
+      "line": 8,
+      "input": "Name the planet that is known both as the evening star and as the morning star.",
+      "before": "Name the planet known both as the evening star and as the morning star.",
+      "after": "Name the planet known both as the evening star and as the morning star.",
+      "operations": [
+        "reduced relative clause"
+      ]
+    },
+    {
+      "line": 9,
+      "input": "Say the name of the planet that is most similar to Earth in mass.",
+      "before": "Say the name of the planet which is most alike to Earth in mass.",
+      "after": "Say the name of the planet which is most similar to Earth in mass.",
+      "operations": [
+        "that → which"
+      ]
+    },
+    {
+      "line": 10,
+      "input": "If a space traveler journeyed from the Earth to a planet one closer in sequence to the Sun, what would be that traveler's location?",
+      "before": "If a space traveler journeyed from the Earth to a planet one closer in sequence to the Sun, what would be that traveler's location?",
+      "after": "If a space traveler journeyed from the Earth to a planet one closer in sequence to the Sun, where would that traveler be?",
+      "operations": [
+        "addition:conditional_location"
+      ]
+    },
+    {
+      "line": 11,
+      "input": "In which continent is the city Pokhara?",
+      "before": "In which continent is the city Pokhara?",
+      "after": "Which continent is the city Pokhara in?",
+      "operations": [
+        "addition:copular_location"
+      ]
+    },
+    {
+      "line": 12,
+      "input": "In which continent does one find the Hongcheon River?",
+      "before": "In which continent does one find the Hongcheon River?",
+      "after": "In which continent is the Hongcheon River found?",
+      "operations": [
+        "addition:locative_find"
+      ]
+    },
+    {
+      "line": 13,
+      "input": "What is the continent where one finds the most speakers of Hindi?",
+      "before": "Explain what the continent where one finds the most speakers of Hindi is.",
+      "after": "Explain what the continent where one finds the most speakers of Hindi is.",
+      "operations": [
+        "addition:copular_embedding"
+      ]
+    },
+    {
+      "line": 14,
+      "input": "Which continent shares a long land border with Europe?",
+      "before": "Which continent shares a long land border with Europe?",
+      "after": "Which continent has a long land border with Europe?",
+      "operations": [
+        "addition:border_relation"
+      ]
+    },
+    {
+      "line": 15,
+      "input": "Which continent shares a short land border with Africa?",
+      "before": "Which continent shares a short land border with Africa?",
+      "after": "Which continent has a short land border with Africa?",
+      "operations": [
+        "addition:border_relation"
+      ]
+    },
+    {
+      "line": 16,
+      "input": "Name the continent that is larger than Africa.",
+      "before": "Name the continent which is bigger than Africa.",
+      "after": "Name the continent which is bigger than Africa.",
+      "operations": [
+        "that → which",
+        "larger→bigger"
+      ]
+    },
+    {
+      "line": 17,
+      "input": "Tell me which continent has shorelines on both the Arctic Ocean and Indian Ocean.",
+      "before": "Tell me that which continent has shorelines on both the Arctic Ocean and Indian Ocean.",
+      "after": "State which continent has shorelines on both the Arctic Ocean and Indian Ocean.",
+      "operations": [
+        "addition:embedded_request"
+      ]
+    },
+    {
+      "line": 18,
+      "input": "Which continent was once home to Mesopotamia?",
+      "before": "Which continent was once home to Mesopotamia?",
+      "after": "On which continent was Mesopotamia once located?",
+      "operations": [
+        "addition:historical_home"
+      ]
+    },
+    {
+      "line": 19,
+      "input": "Which continent besides Europe holds large portions of Russia?",
+      "before": "Which continent besides Europe holds big portions of Russia?",
+      "after": "Which continent besides Europe holds big portions of Russia?",
+      "operations": [
+        "large→big"
+      ]
+    },
+    {
+      "line": 20,
+      "input": "Tell me the name of the continent with the highest mountain.",
+      "before": "Tell the name of the continent with the highest mountain to me.",
+      "after": "Tell the name of the continent with the highest mountain to me.",
+      "operations": [
+        "double object → 'to' phrase"
+      ]
+    },
+    {
+      "line": 21,
+      "input": "In which room of a house would the refrigerator normally be found?",
+      "before": "In which room of a home would the refrigerator typically be found?",
+      "after": "In which room of a home would the refrigerator typically be found?",
+      "operations": [
+        "house→home",
+        "normally→typically"
+      ]
+    },
+    {
+      "line": 22,
+      "input": "People usually cook in the room called their _.",
+      "before": "Typically, people prepare in the room called their _.",
+      "after": "Typically, people cook in the room called their _.",
+      "operations": [
+        "moved 'usually' to front",
+        "usually→typically"
+      ]
+    },
+    {
+      "line": 23,
+      "input": "What room in a house is the usual location of the oven?",
+      "before": "What room in a home is the usual location of the oven?",
+      "after": "What room in a home is the usual location of the oven?",
+      "operations": [
+        "house→home"
+      ]
+    },
+    {
+      "line": 24,
+      "input": "People eat in their dining room but prepare food in which other room?",
+      "before": "People consume in their dining room but prepare food in which other room?",
+      "after": "People consume in their dining room but prepare food in which other room?",
+      "operations": [
+        "eat→consume"
+      ]
+    },
+    {
+      "line": 25,
+      "input": "Which room in a house most likely has a toaster?",
+      "before": "Which room in a home most likely has a toaster?",
+      "after": "Which room in a home most likely has a toaster?",
+      "operations": [
+        "house→home"
+      ]
+    },
+    {
+      "line": 26,
+      "input": "A microwave oven and a blender are both found in which room?",
+      "before": "A microwave which are ovened and a blender are both found in which room?",
+      "after": "In which room are a microwave oven and a blender both found?",
+      "operations": [
+        "addition:locative_passive_fronting"
+      ]
+    },
+    {
+      "line": 27,
+      "input": "Tell me the name of the room where food is prepared.",
+      "before": "Tell the name of the room where food is prepared to me.",
+      "after": "Tell the name of the room where food is prepared to me.",
+      "operations": [
+        "double object → 'to' phrase"
+      ]
+    },
+    {
+      "line": 28,
+      "input": "Name the room in every house that starts with a 'k.'",
+      "before": "Name the room in every home which commences with a'k.'",
+      "after": "Name the room in every home which starts with a 'k.'",
+      "operations": [
+        "house→home",
+        "that → which"
+      ]
+    },
+    {
+      "line": 29,
+      "input": "A pantry should be close to what other room?",
+      "before": "A pantry should be close to what other room?",
+      "after": "A pantry should be near what other room?",
+      "operations": [
+        "addition:spatial_proximity"
+      ]
+    },
+    {
+      "line": 30,
+      "input": "Suppose that  a home has the oven and refrigerator in the same room. Indicate the term for that room.",
+      "before": "Suppose a home has the oven and refrigerator in the same room. Suggest the term for that room.",
+      "after": "Suppose a home has the oven and refrigerator in the same room. Indicate the term for that room.",
+      "operations": [
+        "dropped 'that'"
+      ]
+    },
+    {
+      "line": 31,
+      "input": "Identify the phylum of octopuses.",
+      "before": "Identify the phylum of octopuses.",
+      "after": "Give the name of the phylum of octopuses.",
+      "operations": [
+        "addition:naming_request"
+      ]
+    },
+    {
+      "line": 32,
+      "input": "Banana slugs belong to the phylum _.",
+      "before": "Banana slugs belong to the phylum _.",
+      "after": "Banana slugs are members of the phylum _.",
+      "operations": [
+        "addition:taxonomic_membership"
+      ]
+    },
+    {
+      "line": 33,
+      "input": "Which phylum is known for creatures with squishy bodies; a body plan consisting of a head, a visceral mass containing essential organs, and a foot (tentacles); and, for some classes, a protective shell?",
+      "before": "Which phylum is known for creatures with squishy bodies; a body plan which are consisting of a head, a visceral mass containing vital organs, and a foot (tentacles); and, for some classes, a protective shell?",
+      "after": "Which phylum is known for creatures with squishy bodies; a body plan consisting of a head, a visceral mass containing vital organs, and a foot (tentacles); and, for some classes, a protective shell?",
+      "operations": [
+        "essential→vital"
+      ]
+    },
+    {
+      "line": 34,
+      "input": "Name the phylum that includes both gastropods and cephalopods.",
+      "before": "Name the phylum which includes both gastropods and cephalopods.",
+      "after": "Name the phylum which includes both gastropods and cephalopods.",
+      "operations": [
+        "that → which"
+      ]
+    },
+    {
+      "line": 35,
+      "input": "To which phylum do scallops belong?",
+      "before": "To which phylum do scallops belong?",
+      "after": "Which phylum do scallops belong to?",
+      "operations": [
+        "addition:taxonomic_preposition"
+      ]
+    },
+    {
+      "line": 36,
+      "input": "Barnacles and squid belong to which phylum?",
+      "before": "Barnacles and squid belong to which phylum?",
+      "after": "Which phylum do barnacles and squid belong to?",
+      "operations": [
+        "addition:taxonomic_fronting"
+      ]
+    },
+    {
+      "line": 37,
+      "input": "Name the phylum to which cuttlefish belong.",
+      "before": "Name the phylum to which cuttlefish belong.",
+      "after": "Name the phylum that cuttlefish belong to.",
+      "operations": [
+        "addition:taxonomic_relative"
+      ]
+    },
+    {
+      "line": 38,
+      "input": "What is the phylum to which Spongebob's coworker Squidward belongs?",
+      "before": "Explain what the phylum to which Spongebob's coworker Squidward belongs is.",
+      "after": "Explain what the phylum to which Spongebob's coworker Squidward belongs is.",
+      "operations": [
+        "addition:copular_embedding"
+      ]
+    },
+    {
+      "line": 39,
+      "input": "Quahogs belong to which phylum?",
+      "before": "Quahogs belong to which phylum?",
+      "after": "Which phylum do quahogs belong to?",
+      "operations": [
+        "addition:taxonomic_fronting"
+      ]
+    },
+    {
+      "line": 40,
+      "input": "The food in an oyster bar comes primarily from which invertebrate phylum?",
+      "before": "The food in an oyster bar comes chiefly from which invertebrate phylum?",
+      "after": "The food in an oyster bar comes chiefly from which invertebrate phylum?",
+      "operations": [
+        "primarily→chiefly"
+      ]
+    },
+    {
+      "line": 41,
+      "input": "Who was the first President to live in the White House?",
+      "before": "Who was the first President to reside in the White House?",
+      "after": "Who was the first President to reside in the White House?",
+      "operations": [
+        "live→reside"
+      ]
+    },
+    {
+      "line": 42,
+      "input": "Which former President was the defense lawyer in the Boston Massacre case?",
+      "before": "Which former President was the defense lawyer in the Boston Massacre case?",
+      "after": "Which former President was the defense attorney in the Boston Massacre case?",
+      "operations": [
+        "addition:legal_attorney"
+      ]
+    },
+    {
+      "line": 43,
+      "input": "Who was the second President of the United States?",
+      "before": "Who was the second President of the United States?",
+      "after": "Who was the second President of the U.S.?",
+      "operations": [
+        "addition:country_alias"
+      ]
+    },
+    {
+      "line": 44,
+      "input": "Who was President of the United States when Thomas Jefferson was Vice President?",
+      "before": "Who was President of the United States when Thomas Jefferson was Vice President?",
+      "after": "Who was President of the U.S. when Thomas Jefferson was Vice President?",
+      "operations": [
+        "addition:country_alias"
+      ]
+    },
+    {
+      "line": 45,
+      "input": "Who was Vice President of the United States when George Washington was President?",
+      "before": "Who was Vice President of the United States when George Washington was President?",
+      "after": "Who was Vice President of the U.S. when George Washington was President?",
+      "operations": [
+        "addition:country_alias"
+      ]
+    },
+    {
+      "line": 46,
+      "input": "Who was President of the United States on January 1, 1800?",
+      "before": "Who was President of the United States on January 1, 1800?",
+      "after": "Who was President of the U.S. on January 1, 1800?",
+      "operations": [
+        "addition:country_alias"
+      ]
+    },
+    {
+      "line": 47,
+      "input": "Who was the first President of the United States who never owned slaves?",
+      "before": "Who was the first President of the United States that never possessed slaves?",
+      "after": "Who was the first President of the U.S. who never possessed slaves?",
+      "operations": [
+        "addition:country_alias",
+        "owned→possessed"
+      ]
+    },
+    {
+      "line": 48,
+      "input": "Which U.S. President also helped author the Massachusetts Constitution?",
+      "before": "Which United States President also helped author the Massachusetts Constitution?",
+      "after": "Which United States President also helped author the Massachusetts Constitution?",
+      "operations": [
+        "addition:country_alias"
+      ]
+    },
+    {
+      "line": 49,
+      "input": "Who was the father of the sixth U.S. President?",
+      "before": "Who was the father of the sixth United States President?",
+      "after": "Who was the father of the sixth United States President?",
+      "operations": [
+        "addition:country_alias"
+      ]
+    },
+    {
+      "line": 50,
+      "input": "Who was the first President of the United States who lost a reelection campaign?",
+      "before": "Who was the first President of the United States that lost a reelection campaign?",
+      "after": "Who was the first President of the U.S. who lost a reelection campaign?",
+      "operations": [
+        "addition:country_alias"
+      ]
+    }
+  ]
+}

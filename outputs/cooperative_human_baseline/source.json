@@ -1,0 +1,6 @@
+{
+  "source": "/Users/johnrehling/Documents/workspace/cyberspy/data/cooperative-human/prompts_cooperative_human.txt",
+  "sha256": "f192f14d6e605a986755bd602c81bd7603d2a67461858bfa416e018852c79f70",
+  "rows": 50,
+  "input_policy": "Only text preceding the first tab is sent to the rewriter; keywords excluded."
+}

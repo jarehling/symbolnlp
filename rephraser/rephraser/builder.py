@@ -154,6 +154,9 @@ class Builder:
         self.doc = doc
         self.lex = lex
         self.cfg = cfg
+        from .query_frames import recovered_verbs, embedded_selections
+        self._recovered_verbs = recovered_verbs(doc)
+        self._selection_ranges = embedded_selections(doc)
         self._clause_cache: Dict[tuple, Optional[Node]] = {}
         self._span_cache: Dict[tuple, Node] = {}
         self._analysis_cache: Dict[tuple, Optional[Analysis]] = {}
@@ -194,16 +197,18 @@ class Builder:
     def lexical_alts(self, t, lemma: Optional[str] = None, tag: Optional[str] = None,
                      ctx=None) -> List[Tuple[str, float]]:
         """Inflected synonyms for token ``t`` (optionally re-targeted to another tag)."""
-        if self.blocked(t):
+        if any(a<=t.i<z for a,z in self._selection_ranges):return []
+        proof=self._recovered_verbs.get(t.i)
+        if not proof and self.blocked(t):
             return []
-        pos = t.pos_
+        pos = 'VERB' if proof else t.pos_
         if pos == "AUX":
             return []
         if pos == "VERB" and any(c.dep_ == "prt" for c in t.children):
             return []
         table = self.lex.table_for_pos(pos)
-        lem = (lemma or t.lemma_).lower()
-        tag = tag or t.tag_
+        lem = (lemma or (proof[0] if proof else t.lemma_)).lower()
+        tag = tag or (proof[1] if proof else t.tag_)
         if lemma is None and tag in ("JJ", "RB", "NN") and t.lower_ != lem:
             return []  # surface/lemma mismatch the tag doesn't explain ("sooner"/RB)
         out: List[Tuple[str, float]] = []
@@ -215,10 +220,29 @@ class Builder:
                 if not self.ok(c):
                     continue
                 form = self._inflect(a, tag, pos)
+                if not self._lexical_allowed(t,lem,a):continue
                 if form and form.lower() not in seen:
                     seen.add(form.lower())
                     out.append((form, c))
         return out
+
+    def _lexical_allowed(self,t,lem,a):
+        # These aliases have no validated equivalent sense in these frames.
+        if t.lemma_.lower()=='growth' and a=='expansion':return False
+        if lem=='similar' and a=='alike' and any(x.lower_=='to' for x in t.children):return False
+        if lem=='cook' and a=='prepare':
+            objects=[x for x in t.children if x.dep_=='dobj']
+            if not any(x.lemma_.lower() in {'food','meal','dinner','lunch','breakfast','rice','pasta','soup','meat','fish','vegetable','egg','potato','chicken'} for x in objects):return False
+        if lem=='start' and any(x.lower_=='with' for x in t.children):return False
+        if lem=='indicate' and t.dep_=='ROOT' and t.tag_=='VB' and not any(x.dep_=='nsubj' for x in t.children):return False
+        if a in NOPASS_ALTS and any(c.dep_ in {'auxpass','nsubjpass'} for c in t.children):return False
+        if t.lower_=='rule' and a=='regulation' and any(x.lower_ in {'british','colonial','imperial','colonies'} for x in self.doc):return False
+        if t.lemma_.lower()=='rise' and a=='increase':
+            quantitative={'price','rate','temperature','population','number','level','cost','profit','output','quantity','salary','wage','degree'}
+            anchors=[c for c in t.children if c.dep_ in {'nsubj','poss'}]
+            anchors += [x for c in t.children if c.lower_ in {'in','of'} for x in c.children if x.dep_=='pobj']
+            if not any(x.lemma_.lower() in quantitative for x in anchors):return False
+        return True
 
     def _inflect(self, lemma: str, tag: str, pos: str) -> str:
         if pos == "VERB" and tag in TAG_TO_FORM:
@@ -498,6 +522,8 @@ class Builder:
         return self._items_to_node(items, {})
 
     def _build_clause(self, v, exclude, variant) -> Optional[Node]:
+        if any(a<=v.i<z for a,z in self._selection_ranges):
+            return None if variant else self._passthrough(v, exclude)
         if variant:
             self.clause(v, exclude)
             if not self._verified.get((v.i, exclude)):
@@ -1172,6 +1198,7 @@ class Builder:
                     for alt_lemma, c in rule.alts:
                         if not self.ok(c):
                             continue
+                        if not self._lexical_allowed(vg.main,vg.lemma,alt_lemma):continue
                         if vg.passive and alt_lemma in NOPASS_ALTS:
                             continue
                         lemma_opts.append((alt_lemma, f"{vg.lemma}→{alt_lemma}", c))

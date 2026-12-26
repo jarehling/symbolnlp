@@ -398,3 +398,19 @@ conditions](docs/sixty-construction-families.md). Ambiguous semantic alternation
 require explicit named assumptions (`--assume`); they are off by default.
 The schoolwork evaluation now generates changed outputs for 60/60 entries,
 which measures coverage rather than verified meaning preservation.
+
+The subsequent 105 expansion proposals are consolidated into **87 implemented
+capabilities: 85 guarded rewrite families and two supporting mechanisms** for
+copied-slot composition and question recovery. See [the aggregate list, guards,
+and implementation scope](docs/expansion-rules.md), or run
+`python -m symbolnlp rewrite-expansions`. Every original proposal has an executable
+licensed example. In the comparable schoolwork run, 59/60 selected outputs use
+multiple operations (up from 39/60), with no new named assumptions enabled.
+
+The cooperative-human update adds **15 bounded families** and extends the existing
+country-alias and spatial-proximity rules, bringing the registered total to **160**.
+It also fixes eight observed faulty-output cases. The prompt-only TSV evaluation
+now changes 50/50 entries (previously 29/50). See [rules, safeguards and the
+before/after evaluation](docs/cooperative-human-rules.md), or run
+`python -m symbolnlp rewrite-cooperative-rules`. Batch evaluation accepts
+`--prompt-tsv` to discard answer-keyword columns before rewriting.

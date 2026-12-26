@@ -154,9 +154,10 @@ class Paraphraser:
         self.config.synonyms = synonyms
         self.config.information_requests = information_requests
         from .remaining import LICENSES
+        from .expansion_registry import LICENSES as NEW_LICENSES, EXTRA_LICENSES
         if isinstance(assumptions,str):raise ValueError('assumptions must be an iterable of named licenses, not a string')
         self.config.assumptions=frozenset(assumptions)
-        unknown=self.config.assumptions-set(LICENSES.values())-{'narrative_viewpoint'}
+        unknown=self.config.assumptions-set(LICENSES.values())-set(NEW_LICENSES.values())-EXTRA_LICENSES-{'narrative_viewpoint'}
         if unknown:raise ValueError('Unknown rewrite assumptions: '+', '.join(sorted(unknown)))
 
     def analyze(self, text: str) -> Result:

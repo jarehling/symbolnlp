@@ -54,7 +54,12 @@ def _protected(text):
 
 def _rejections(source,candidate):
     before,after=_protected(source),_protected(candidate)
-    reasons=[name+'_changed' for name in before if before[name]!=after[name]]
+    reasons=[name+'_changed' for name in before if name!='numeric_tokens' and before[name]!=after[name]]
+    if before['numeric_tokens']!=after['numeric_tokens']:
+        from rephraser.expansions import _counted_cardinals
+        a=_protected(_counted_cardinals(source))['numeric_tokens']
+        b=_protected(_counted_cardinals(candidate))['numeric_tokens']
+        if a!=b:reasons.append('numeric_tokens_changed')
     doubled=r'\b(?:which|that|who)\s+(?:from|to|in|on|at|with|for|by)\s+(?:which|that|who|whom)\b'
     if re.search(doubled,candidate,re.I) and not re.search(doubled,source,re.I):
         reasons.append('duplicated_relative_pronoun')
@@ -229,7 +234,7 @@ def rephrase(text, *, candidates=5, pool=3000, seed=None, style='balanced',
         'meaning':{'similarity':None,'independently_verified':False,
                    'method':'supplied transformation rules and lexical conditions; ranking costs are not semantic confidence'},
         'candidates':unique, 'rejected_candidates':rejected,
-        'acceptance_checks':['identity token reconstruction','quoted/code text','identifier sequence','numeric sequence','selected relative-clause defects'],
+        'acceptance_checks':['identity token reconstruction','quoted/code text','identifier sequence','numeric sequence with registered cardinal-spelling equivalence','selected relative-clause defects'],
         'reason':None if unique else 'identity_token_reconstruction_failed' if not identity_tokens_match else 'no_candidate_passed_checks',
         'surface_artifacts':inspect_surface(text),
         'limitations':['Dependency parsing and rule application can make mistakes.',

@@ -154,6 +154,10 @@ def edits(b, sent):
                 add('explanation_request',0,len(ts),generated('explain',words[0])+copied(ts[2:k])+generated(finite)+copied(ts[k+1:-1])+generated('.'))
     from .remaining import edits as remaining_edits
     out.extend(remaining_edits(b,sent))
+    from .expansions import edits as expansion_edits
+    out.extend(expansion_edits(b,sent))
+    from .cooperative import edits as cooperative_edits
+    out.extend(cooperative_edits(b,sent))
     unique={}
     for e in out:
         if any(b.doc[e.start].idx<end and b.doc[e.end-1].idx+len(b.doc[e.end-1])>start for start,end in quoted):continue
@@ -165,15 +169,5 @@ def edits(b, sent):
 def extend_sentence(b,sent,original):
     additions=edits(b,sent)
     if not additions:return original
-    starts={}
-    for e in additions:starts.setdefault(e.start,[]).append(e)
-    # Iterative suffix construction avoids recursion proportional to text length.
-    suffix={sent.end:Lit(())}
-    for i in range(sent.end-1,sent.start-1,-1):
-        token=b.doc[i]
-        base=b.word(token) if token.pos_ in {'NOUN','VERB','ADJ','ADV'} else Lit([b.tok(token)])
-        opts=[(Seq([base,suffix[i+1]]),None,0)]
-        for e in starts.get(i,[]):
-            opts.append((Seq([Lit(e.tokens),suffix[e.end]]),'addition:'+e.rule,.1))
-        suffix[i]=Alt(opts,'struct') if len(opts)>1 else opts[0][0]
-    return Alt([(original,None,0),(suffix[sent.start],None,0)],'struct')
+    from .composition import compile_sentence
+    return compile_sentence(b,sent,original,additions)

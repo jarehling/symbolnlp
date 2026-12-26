@@ -1,0 +1,367 @@
+1. INPUT: On which planet does one find Ishtar Terra?
+   OUTPUT: On which planet does one find Ishtar Terra?
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+2. INPUT: What was the first planet from which a lander sent a picture of the surface back to Earth?
+   OUTPUT: Explain what the first planet from which a lander sent an image of the surface back to Earth was.
+   Candidate 1: Explain what the first planet from which a lander sent an image of the surface back to Earth was.
+     Rules: addition:copular_embedding; picture→image
+   Candidate 2: What was the first planet from which an image of the surface was sent back to Earth by a lander?
+     Rules: passive voice; picture→image
+   Candidate 3: What was the first planet from which a lander sent an image of the surface back to Earth?
+     Rules: picture→image
+   Candidate 4: What was the first planet from which a picture of the surface was sent back to Earth by a lander?
+     Rules: passive voice
+   Candidate 5: Explain what the first planet from which a lander sent a picture of the surface back to Earth was.
+     Rules: addition:copular_embedding
+   Attempts: 9; rejected: 4; stop: requested_candidates_reached
+   Rejected: What was the first planet which from which an image of the surface was sent back to Earth by a lander?
+     Reasons: duplicated_relative_pronoun
+   Rejected: What was the first planet which from which a picture of the surface was sent back to Earth by a lander?
+     Reasons: duplicated_relative_pronoun
+   Rejected: What was the first planet that from which an image of the surface was sent back to Earth by a lander?
+     Reasons: duplicated_relative_pronoun
+   Rejected: What was the first planet that from which a picture of the surface was sent back to Earth by a lander?
+     Reasons: duplicated_relative_pronoun
+
+3. INPUT: What is the largest solar system planet with no natural satellites?
+   OUTPUT: Explain what the biggest solar system planet with no natural satellites is.
+   Candidate 1: Explain what the biggest solar system planet with no natural satellites is.
+     Rules: addition:copular_embedding; largest→biggest
+   Candidate 2: What is the biggest solar system planet with no natural satellites?
+     Rules: largest→biggest
+   Candidate 3: Explain what the largest solar system planet with no natural satellites is.
+     Rules: addition:copular_embedding
+   Attempts: 4; rejected: 0; stop: path_space_exhausted
+
+4. INPUT: Which planet comes closest to Earth?
+   OUTPUT: Which planet comes closest to Earth?
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+5. INPUT: Which planet has the hottest surface temperatures?
+   OUTPUT: Which planet has the hottest surface temperatures?
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+6. INPUT: Tell me which planet appears brightest in the night sky.
+   OUTPUT: Tell me that which planet appears brightest in the night sky.
+   Candidate 1: Tell me that which planet appears brightest in the night sky.
+     Rules: added 'that'
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+7. INPUT: Identify the planet that has sulfuric acid in its clouds.
+   OUTPUT: Identify the planet which has sulfuric acid in its clouds.
+   Candidate 1: Identify the planet which has sulfuric acid in its clouds.
+     Rules: that → which
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+8. INPUT: Name the planet that is known both as the evening star and as the morning star.
+   OUTPUT: Name the planet known both as the evening star and as the morning star.
+   Candidate 1: Name the planet known both as the evening star and as the morning star.
+     Rules: reduced relative clause
+   Candidate 2: Name the planet which is known both as the evening star and as the morning star.
+     Rules: that → which
+   Attempts: 2; rejected: 0; stop: path_space_exhausted
+
+9. INPUT: Say the name of the planet that is most similar to Earth in mass.
+   OUTPUT: Say the name of the planet which is most alike to Earth in mass.
+   Candidate 1: Say the name of the planet which is most alike to Earth in mass.
+     Rules: that → which; similar→alike
+   Candidate 2: Say the name of the planet that is most alike to Earth in mass.
+     Rules: similar→alike
+   Candidate 3: Say the name of the planet which is most similar to Earth in mass.
+     Rules: that → which
+   Attempts: 3; rejected: 0; stop: path_space_exhausted
+
+10. INPUT: If a space traveler journeyed from the Earth to a planet one closer in sequence to the Sun, what would be that traveler's location?
+   OUTPUT: If a space traveler journeyed from the Earth to a planet one closer in sequence to the Sun, what would be that traveler's location?
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+11. INPUT: In which continent is the city Pokhara?
+   OUTPUT: In which continent is the city Pokhara?
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+12. INPUT: In which continent does one find the Hongcheon River?
+   OUTPUT: In which continent does one find the Hongcheon River?
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+13. INPUT: What is the continent where one finds the most speakers of Hindi?
+   OUTPUT: Explain what the continent where one finds the most speakers of Hindi is.
+   Candidate 1: Explain what the continent where one finds the most speakers of Hindi is.
+     Rules: addition:copular_embedding
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+14. INPUT: Which continent shares a long land border with Europe?
+   OUTPUT: Which continent shares a long land border with Europe?
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+15. INPUT: Which continent shares a short land border with Africa?
+   OUTPUT: Which continent shares a short land border with Africa?
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+16. INPUT: Name the continent that is larger than Africa.
+   OUTPUT: Name the continent which is bigger than Africa.
+   Candidate 1: Name the continent which is bigger than Africa.
+     Rules: that → which; larger→bigger
+   Candidate 2: Name the continent that is bigger than Africa.
+     Rules: larger→bigger
+   Candidate 3: Name the continent which is larger than Africa.
+     Rules: that → which
+   Attempts: 3; rejected: 0; stop: path_space_exhausted
+
+17. INPUT: Tell me which continent has shorelines on both the Arctic Ocean and Indian Ocean.
+   OUTPUT: Tell me that which continent has shorelines on both the Arctic Ocean and Indian Ocean.
+   Candidate 1: Tell me that which continent has shorelines on both the Arctic Ocean and Indian Ocean.
+     Rules: added 'that'
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+18. INPUT: Which continent was once home to Mesopotamia?
+   OUTPUT: Which continent was once home to Mesopotamia?
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+19. INPUT: Which continent besides Europe holds large portions of Russia?
+   OUTPUT: Which continent besides Europe holds big portions of Russia?
+   Candidate 1: Which continent besides Europe holds big portions of Russia?
+     Rules: large→big
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+20. INPUT: Tell me the name of the continent with the highest mountain.
+   OUTPUT: Tell the name of the continent with the highest mountain to me.
+   Candidate 1: Tell the name of the continent with the highest mountain to me.
+     Rules: double object → 'to' phrase
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+21. INPUT: In which room of a house would the refrigerator normally be found?
+   OUTPUT: In which room of a home would the refrigerator typically be found?
+   Candidate 1: In which room of a home would the refrigerator typically be found?
+     Rules: house→home; normally→typically
+   Candidate 2: In which room of a home would the refrigerator generally be found?
+     Rules: house→home; normally→generally
+   Candidate 3: In which room of a home would the refrigerator usually be found?
+     Rules: house→home; normally→usually
+   Candidate 4: In which room of a house would the refrigerator typically be found?
+     Rules: normally→typically
+   Candidate 5: In which room of a house would the refrigerator generally be found?
+     Rules: normally→generally
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+22. INPUT: People usually cook in the room called their _.
+   OUTPUT: Typically, people prepare in the room called their _.
+   Candidate 1: Typically, people prepare in the room called their _.
+     Rules: moved 'usually' to front; usually→typically; cook→prepare
+   Candidate 2: Generally, people prepare in the room called their _.
+     Rules: moved 'usually' to front; usually→generally; cook→prepare
+   Candidate 3: Normally, people prepare in the room called their _.
+     Rules: moved 'usually' to front; usually→normally; cook→prepare
+   Candidate 4: People generally prepare in the room called their _.
+     Rules: usually→generally; cook→prepare
+   Candidate 5: Typically, people cook in the room called their _.
+     Rules: moved 'usually' to front; usually→typically
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+23. INPUT: What room in a house is the usual location of the oven?
+   OUTPUT: What room in a home is the usual location of the oven?
+   Candidate 1: What room in a home is the usual location of the oven?
+     Rules: house→home
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+24. INPUT: People eat in their dining room but prepare food in which other room?
+   OUTPUT: People consume in their dining room but prepare food in which other room?
+   Candidate 1: People consume in their dining room but prepare food in which other room?
+     Rules: eat→consume
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+25. INPUT: Which room in a house most likely has a toaster?
+   OUTPUT: Which room in a home most likely has a toaster?
+   Candidate 1: Which room in a home most likely has a toaster?
+     Rules: house→home
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+26. INPUT: A microwave oven and a blender are both found in which room?
+   OUTPUT: A microwave which are ovened and a blender are both found in which room?
+   Candidate 1: A microwave which are ovened and a blender are both found in which room?
+     Rules: participle → relative clause; relative pronoun 'which'
+   Candidate 2: A microwave that are ovened and a blender are both found in which room?
+     Rules: participle → relative clause
+   Attempts: 2; rejected: 0; stop: path_space_exhausted
+
+27. INPUT: Tell me the name of the room where food is prepared.
+   OUTPUT: Tell the name of the room where food is prepared to me.
+   Candidate 1: Tell the name of the room where food is prepared to me.
+     Rules: double object → 'to' phrase
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+28. INPUT: Name the room in every house that starts with a 'k.'
+   OUTPUT: Name the room in every home which commences with a'k.'
+   Candidate 1: Name the room in every home which commences with a'k.'
+     Rules: house→home; that → which; start→commence
+   Candidate 2: Name the room in every home which begins with a'k.'
+     Rules: house→home; that → which; start→begin
+   Candidate 3: Name the room in every home which starts with a'k.'
+     Rules: house→home; that → which
+   Candidate 4: Name the room in every home that commences with a'k.'
+     Rules: house→home; start→commence
+   Candidate 5: Name the room in every house which begins with a'k.'
+     Rules: that → which; start→begin
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+29. INPUT: A pantry should be close to what other room?
+   OUTPUT: A pantry should be close to what other room?
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+30. INPUT: Suppose that  a home has the oven and refrigerator in the same room. Indicate the term for that room.
+   OUTPUT: Suppose a home has the oven and refrigerator in the same room. Suggest the term for that room.
+   Candidate 1: Suppose a home has the oven and refrigerator in the same room. Suggest the term for that room.
+     Rules: dropped 'that'; indicate→suggest
+   Candidate 2: Suppose a home has the oven and refrigerator in the same room. Show the term for that room.
+     Rules: dropped 'that'; indicate→show
+   Candidate 3: Suppose a home has the oven and refrigerator in the same room. Indicate the term for that room.
+     Rules: dropped 'that'
+   Candidate 4: Suppose that  a home has the oven and refrigerator in the same room. Show the term for that room.
+     Rules: indicate→show
+   Candidate 5: Suppose that  a home has the oven and refrigerator in the same room. Suggest the term for that room.
+     Rules: indicate→suggest
+   Attempts: 5; rejected: 0; stop: requested_candidates_reached
+
+31. INPUT: Identify the phylum of octopuses.
+   OUTPUT: Identify the phylum of octopuses.
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+32. INPUT: Banana slugs belong to the phylum _.
+   OUTPUT: Banana slugs belong to the phylum _.
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+33. INPUT: Which phylum is known for creatures with squishy bodies; a body plan consisting of a head, a visceral mass containing essential organs, and a foot (tentacles); and, for some classes, a protective shell?
+   OUTPUT: Which phylum is known for creatures with squishy bodies; a body plan which are consisting of a head, a visceral mass containing vital organs, and a foot (tentacles); and, for some classes, a protective shell?
+   Candidate 1: Which phylum is known for creatures with squishy bodies; a body plan which are consisting of a head, a visceral mass containing vital organs, and a foot (tentacles); and, for some classes, a protective shell?
+     Rules: participle → relative clause; relative pronoun 'which'; essential→vital
+   Candidate 2: Which phylum is known for creatures with squishy bodies; a body plan that are consisting of a head, a visceral mass containing vital organs, and a foot (tentacles); and, for some classes, a protective shell?
+     Rules: participle → relative clause; essential→vital
+   Candidate 3: Which phylum is known for creatures with squishy bodies; a body plan which are consisting of a head, a visceral mass containing essential organs, and a foot (tentacles); and, for some classes, a protective shell?
+     Rules: participle → relative clause; relative pronoun 'which'
+   Candidate 4: Which phylum is known for creatures with squishy bodies; a body plan that are consisting of a head, a visceral mass containing essential organs, and a foot (tentacles); and, for some classes, a protective shell?
+     Rules: participle → relative clause
+   Candidate 5: Which phylum is known for creatures with squishy bodies; a body plan consisting of a head, a visceral mass containing vital organs, and a foot (tentacles); and, for some classes, a protective shell?
+     Rules: essential→vital
+   Attempts: 17; rejected: 12; stop: requested_candidates_reached
+   Rejected: Which phylum is known for creatures with squishy bodies; a body plan which are consisting of a head, a visceral mass which are containing vital organs, and a foot (tentacles); and, for some classes, a protective shell?
+     Reasons: progressive_contain_from_stative_relative
+   Rejected: Which phylum is known for creatures with squishy bodies; a body plan which are consisting of a head, a visceral mass that are containing vital organs, and a foot (tentacles); and, for some classes, a protective shell?
+     Reasons: progressive_contain_from_stative_relative
+   Rejected: Which phylum is known for creatures with squishy bodies; a body plan which are consisting of a head, a visceral mass which are containing essential organs, and a foot (tentacles); and, for some classes, a protective shell?
+     Reasons: progressive_contain_from_stative_relative
+   Rejected: Which phylum is known for creatures with squishy bodies; a body plan that are consisting of a head, a visceral mass which are containing vital organs, and a foot (tentacles); and, for some classes, a protective shell?
+     Reasons: progressive_contain_from_stative_relative
+   Rejected: Which phylum is known for creatures with squishy bodies; a body plan consisting of a head, a visceral mass which are containing vital organs, and a foot (tentacles); and, for some classes, a protective shell?
+     Reasons: progressive_contain_from_stative_relative
+   Rejected: Which phylum is known for creatures with squishy bodies; a body plan that are consisting of a head, a visceral mass that are containing vital organs, and a foot (tentacles); and, for some classes, a protective shell?
+     Reasons: progressive_contain_from_stative_relative
+   Rejected: Which phylum is known for creatures with squishy bodies; a body plan which are consisting of a head, a visceral mass that are containing essential organs, and a foot (tentacles); and, for some classes, a protective shell?
+     Reasons: progressive_contain_from_stative_relative
+   Rejected: Which phylum is known for creatures with squishy bodies; a body plan that are consisting of a head, a visceral mass which are containing essential organs, and a foot (tentacles); and, for some classes, a protective shell?
+     Reasons: progressive_contain_from_stative_relative
+   Rejected: Which phylum is known for creatures with squishy bodies; a body plan that are consisting of a head, a visceral mass that are containing essential organs, and a foot (tentacles); and, for some classes, a protective shell?
+     Reasons: progressive_contain_from_stative_relative
+   Rejected: Which phylum is known for creatures with squishy bodies; a body plan consisting of a head, a visceral mass that are containing vital organs, and a foot (tentacles); and, for some classes, a protective shell?
+     Reasons: progressive_contain_from_stative_relative
+   Rejected: Which phylum is known for creatures with squishy bodies; a body plan consisting of a head, a visceral mass which are containing essential organs, and a foot (tentacles); and, for some classes, a protective shell?
+     Reasons: progressive_contain_from_stative_relative
+   Rejected: Which phylum is known for creatures with squishy bodies; a body plan consisting of a head, a visceral mass that are containing essential organs, and a foot (tentacles); and, for some classes, a protective shell?
+     Reasons: progressive_contain_from_stative_relative
+
+34. INPUT: Name the phylum that includes both gastropods and cephalopods.
+   OUTPUT: Name the phylum which includes both gastropods and cephalopods.
+   Candidate 1: Name the phylum which includes both gastropods and cephalopods.
+     Rules: that → which
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+35. INPUT: To which phylum do scallops belong?
+   OUTPUT: To which phylum do scallops belong?
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+36. INPUT: Barnacles and squid belong to which phylum?
+   OUTPUT: Barnacles and squid belong to which phylum?
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+37. INPUT: Name the phylum to which cuttlefish belong.
+   OUTPUT: Name the phylum to which cuttlefish belong.
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+38. INPUT: What is the phylum to which Spongebob's coworker Squidward belongs?
+   OUTPUT: Explain what the phylum to which Spongebob's coworker Squidward belongs is.
+   Candidate 1: Explain what the phylum to which Spongebob's coworker Squidward belongs is.
+     Rules: addition:copular_embedding
+   Attempts: 3; rejected: 2; stop: path_space_exhausted
+   Rejected: What is the phylum which to which Spongebob's coworker Squidward belongs?
+     Reasons: duplicated_relative_pronoun
+   Rejected: What is the phylum that to which Spongebob's coworker Squidward belongs?
+     Reasons: duplicated_relative_pronoun
+
+39. INPUT: Quahogs belong to which phylum?
+   OUTPUT: Quahogs belong to which phylum?
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+40. INPUT: The food in an oyster bar comes primarily from which invertebrate phylum?
+   OUTPUT: The food in an oyster bar comes chiefly from which invertebrate phylum?
+   Candidate 1: The food in an oyster bar comes chiefly from which invertebrate phylum?
+     Rules: primarily→chiefly
+   Candidate 2: The food in an oyster bar comes mostly from which invertebrate phylum?
+     Rules: primarily→mostly
+   Candidate 3: The food in an oyster bar comes mainly from which invertebrate phylum?
+     Rules: primarily→mainly
+   Candidate 4: The food in an oyster bar comes largely from which invertebrate phylum?
+     Rules: primarily→largely
+   Attempts: 4; rejected: 0; stop: path_space_exhausted
+
+41. INPUT: Who was the first President to live in the White House?
+   OUTPUT: Who was the first President to reside in the White House?
+   Candidate 1: Who was the first President to reside in the White House?
+     Rules: live→reside
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+42. INPUT: Which former President was the defense lawyer in the Boston Massacre case?
+   OUTPUT: Which former President was the defense lawyer in the Boston Massacre case?
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+43. INPUT: Who was the second President of the United States?
+   OUTPUT: Who was the second President of the United States?
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+44. INPUT: Who was President of the United States when Thomas Jefferson was Vice President?
+   OUTPUT: Who was President of the United States when Thomas Jefferson was Vice President?
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+45. INPUT: Who was Vice President of the United States when George Washington was President?
+   OUTPUT: Who was Vice President of the United States when George Washington was President?
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+46. INPUT: Who was President of the United States on January 1, 1800?
+   OUTPUT: Who was President of the United States on January 1, 1800?
+   Attempts: 0; rejected: 0; stop: path_space_exhausted
+
+47. INPUT: Who was the first President of the United States who never owned slaves?
+   OUTPUT: Who was the first President of the United States that never possessed slaves?
+   Candidate 1: Who was the first President of the United States that never possessed slaves?
+     Rules: who → that; own→possess
+   Candidate 2: Who was the first President of the United States who never possessed slaves?
+     Rules: own→possess
+   Candidate 3: Who was the first President of the United States that never owned slaves?
+     Rules: who → that
+   Attempts: 3; rejected: 0; stop: path_space_exhausted
+
+48. INPUT: Which U.S. President also helped author the Massachusetts Constitution?
+   OUTPUT: Which United States President also helped author the Massachusetts Constitution?
+   Candidate 1: Which United States President also helped author the Massachusetts Constitution?
+     Rules: addition:country_alias
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+49. INPUT: Who was the father of the sixth U.S. President?
+   OUTPUT: Who was the father of the sixth United States President?
+   Candidate 1: Who was the father of the sixth United States President?
+     Rules: addition:country_alias
+   Attempts: 1; rejected: 0; stop: path_space_exhausted
+
+50. INPUT: Who was the first President of the United States who lost a reelection campaign?
+   OUTPUT: Who was the first President of the United States that lost a reelection campaign?
+   Candidate 1: Who was the first President of the United States that lost a reelection campaign?
+     Rules: who → that
+   Attempts: 1; rejected: 0; stop: path_space_exhausted

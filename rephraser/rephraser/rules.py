@@ -19,7 +19,7 @@ from typing import List, Optional, Tuple
 from . import lexicon_data as D
 from .builder import ARG_ROLES, SUBJ_DEPS, Analysis, Builder, Item, Plan
 from .lattice import Alt, Lit, Node, Seq, Tok, alt, lit
-from .morphology import REFLEXIVES, adverb_from_adj, compare
+from .morphology import REFLEXIVES, adverb_from_adj, compare, verb_form
 
 NP_POS = {"NOUN", "PROPN", "PRON", "NUM"}
 THIRD = {"he", "him", "his", "she", "her", "hers", "it", "its", "they", "them", "their", "theirs"}
@@ -812,6 +812,12 @@ def step_relative(b: Builder, p: Plan, a: Analysis) -> List[Plan]:
                 out.append(q)
     if a.kind == "acl" and vg.nonfinite in ("ing", "en") and not vg.negated and a.antecedent is not None:
         ante = a.antecedent
+        # Parser tags alone cannot turn a nominal “oven” into a participle.
+        expected=verb_form(a.v.lemma_, 'ger' if vg.nonfinite=='ing' else 'pastpart')
+        if expected.lower()!=a.v.lower_:return out
+        if vg.nonfinite=='ing' and a.v.lemma_.lower() in {'consist','contain','include','resemble','belong','own'}:return out
+        # A modifier of one conjunct must not inherit the whole coordination's agreement.
+        if any(c.dep_=='conj' for c in ante.children):return out
         if a.v.i == ante.i + 1 and ante.pos_ in ("NOUN", "PROPN", "PRON") and b.ok(0.2):
             q = p.copy()
             q.subj = Item("subj", node=_rel_alt(b, ante, subject=True), kind="relword")
@@ -896,7 +902,8 @@ def step_mark(b: Builder, p: Plan, a: Analysis) -> List[Plan]:
             out.append(q)
     if a.kind == "ccomp" and "complementizer" not in b.cfg.disabled and not a.variant.get("bare"):
         head = a.v.head
-        if head.lemma_.lower() in D.THAT_VERBS and a.v.i > head.i and vg.nonfinite is None:
+        interrogative=any(t.tag_ in {'WDT','WP','WP$','WRB'} or t.lower_ in {'whether','if'} for t in a.v.subtree)
+        if head.lemma_.lower() in D.THAT_VERBS and a.v.i > head.i and vg.nonfinite is None and not interrogative:
             if p.mark is not None and p.mark.tok is not None and p.mark.tok.lower_ == "that":
                 q = p.copy()
                 q.mark = None

@@ -1,0 +1,114 @@
+{
+  "new_rule_count": 15,
+  "new_rules": [
+    {
+      "id": "locative_find",
+      "name": "Generic locative find-question passive",
+      "status": "implemented_bounded",
+      "requires_information_requests": false,
+      "requires_synonyms": false
+    },
+    {
+      "id": "nearest_approach",
+      "name": "Physical nearest-approach vocabulary",
+      "status": "implemented_bounded",
+      "requires_information_requests": false,
+      "requires_synonyms": true
+    },
+    {
+      "id": "thermal_superlative",
+      "name": "Literal temperature superlative vocabulary",
+      "status": "implemented_bounded",
+      "requires_information_requests": false,
+      "requires_synonyms": true
+    },
+    {
+      "id": "conditional_location",
+      "name": "Possessive location-query realization",
+      "status": "implemented_bounded",
+      "requires_information_requests": false,
+      "requires_synonyms": false
+    },
+    {
+      "id": "copular_location",
+      "name": "Copular locative wh-preposition stranding",
+      "status": "implemented_bounded",
+      "requires_information_requests": false,
+      "requires_synonyms": false
+    },
+    {
+      "id": "border_relation",
+      "name": "Geographical shared-border realization",
+      "status": "implemented_bounded",
+      "requires_information_requests": false,
+      "requires_synonyms": true
+    },
+    {
+      "id": "historical_home",
+      "name": "Historical civilization-location realization",
+      "status": "implemented_bounded",
+      "requires_information_requests": false,
+      "requires_synonyms": false
+    },
+    {
+      "id": "naming_request",
+      "name": "Taxonomic naming-request realization",
+      "status": "implemented_bounded",
+      "requires_information_requests": false,
+      "requires_synonyms": false
+    },
+    {
+      "id": "taxonomic_membership",
+      "name": "Taxonomic membership predicate",
+      "status": "implemented_bounded",
+      "requires_information_requests": false,
+      "requires_synonyms": false
+    },
+    {
+      "id": "taxonomic_preposition",
+      "name": "Taxonomic wh-preposition stranding",
+      "status": "implemented_bounded",
+      "requires_information_requests": false,
+      "requires_synonyms": false
+    },
+    {
+      "id": "taxonomic_fronting",
+      "name": "In-situ taxonomic question fronting",
+      "status": "implemented_bounded",
+      "requires_information_requests": false,
+      "requires_synonyms": false
+    },
+    {
+      "id": "taxonomic_relative",
+      "name": "Embedded taxonomic relative stranding",
+      "status": "implemented_bounded",
+      "requires_information_requests": false,
+      "requires_synonyms": false
+    },
+    {
+      "id": "legal_attorney",
+      "name": "Legal defense-lawyer vocabulary",
+      "status": "implemented_bounded",
+      "requires_information_requests": false,
+      "requires_synonyms": true
+    },
+    {
+      "id": "embedded_request",
+      "name": "Embedded identification-request verb",
+      "status": "implemented_bounded",
+      "requires_information_requests": true,
+      "requires_synonyms": false
+    },
+    {
+      "id": "locative_passive_fronting",
+      "name": "In-situ passive location-question fronting",
+      "status": "implemented_bounded",
+      "requires_information_requests": false,
+      "requires_synonyms": false
+    }
+  ],
+  "extended_existing_rules": [
+    "country_alias",
+    "spatial_proximity"
+  ]
+}

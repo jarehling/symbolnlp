@@ -1,0 +1,1597 @@
+{
+  "proposal_count": 105,
+  "consolidated_capabilities": 87,
+  "capabilities": [
+    {
+      "id": "slot_composition",
+      "name": "Editable copied-slot composition",
+      "kind": "support",
+      "status": "implemented_support",
+      "required_assumption": null,
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        7,
+        20,
+        30,
+        32,
+        34
+      ]
+    },
+    {
+      "id": "question_recovery",
+      "name": "Construction-constrained do-question analysis recovery",
+      "kind": "support",
+      "status": "implemented_support",
+      "required_assumption": null,
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        19,
+        21
+      ]
+    },
+    {
+      "id": "bound_reference",
+      "name": "Typed bound-reference expansion",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": "resolved_reference",
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        7,
+        15,
+        30,
+        34,
+        56,
+        57
+      ]
+    },
+    {
+      "id": "possessor_distribution",
+      "name": "Shared-possessor distribution",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": "resolved_reference",
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        7,
+        52
+      ]
+    },
+    {
+      "id": "paired_correlative",
+      "name": "Paired-property/patient correlative",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": "distributive_pair",
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        7,
+        21
+      ]
+    },
+    {
+      "id": "participant_event",
+      "name": "Physical participant-to-event realization",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": "physical_process",
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        7
+      ]
+    },
+    {
+      "id": "base_order",
+      "name": "Linear base-arrangement vocabulary",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": null,
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        8
+      ]
+    },
+    {
+      "id": "dna_sequence",
+      "name": "Registered DNA sequence compound",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": null,
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        8
+      ]
+    },
+    {
+      "id": "embedded_selection_passive",
+      "name": "Embedded selection-query passive",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": null,
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        8
+      ]
+    },
+    {
+      "id": "protein_production",
+      "name": "Biological protein-production vocabulary",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": null,
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        8
+      ]
+    },
+    {
+      "id": "selection_identity",
+      "name": "Selection-query identity nominalization",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": "selection_set",
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        8
+      ]
+    },
+    {
+      "id": "vertical_direction",
+      "name": "Vertical launch-direction normalization",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": null,
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        10
+      ]
+    },
+    {
+      "id": "trajectory",
+      "name": "Physical motion-path vocabulary",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": null,
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        10
+      ]
+    },
+    {
+      "id": "apex_location",
+      "name": "Trajectory endpoint/extremum realization",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": null,
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        10
+      ]
+    },
+    {
+      "id": "launch_scenario",
+      "name": "Launch-scenario framing",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": "launch_condition",
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        10
+      ]
+    },
+    {
+      "id": "why_ellipsis",
+      "name": "Bound elliptical explanation expansion",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": null,
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        10
+      ]
+    },
+    {
+      "id": "political_governance",
+      "name": "Political governance sense selection",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": null,
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        11
+      ]
+    },
+    {
+      "id": "motivational_prompt",
+      "name": "Motivational causative frame",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": null,
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        11
+      ]
+    },
+    {
+      "id": "independence_declaration",
+      "name": "Performative declaration light verb",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": null,
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        11
+      ]
+    },
+    {
+      "id": "year_unit",
+      "name": "Explicit year-unit realization",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": null,
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        11,
+        30
+      ]
+    },
+    {
+      "id": "wh_subject_identification",
+      "name": "Wh-subject identification frame",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": null,
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        11
+      ]
+    },
+    {
+      "id": "significance_nominal",
+      "name": "Historical significance nominalization",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": null,
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        15
+      ]
+    },
+    {
+      "id": "declare_copula",
+      "name": "Declaration object-complement copula",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": null,
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        15
+      ]
+    },
+    {
+      "id": "wh_np_passive",
+      "name": "Wh-NP predicative passive",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": null,
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        15
+      ]
+    },
+    {
+      "id": "wh_np_splitting",
+      "name": "Wh-NP coordinated-question splitting",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": null,
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        15
+      ]
+    },
+    {
+      "id": "driving_factors",
+      "name": "Driving-factor nominalization",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": null,
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        17
+      ]
+    },
+    {
+      "id": "process_head",
+      "name": "Industrialization process-head expansion",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": null,
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        17
+      ]
+    },
+    {
+      "id": "causal_factor_passive",
+      "name": "Causal-factor interrogative passive",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": null,
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        17
+      ]
+    },
+    {
+      "id": "late_period",
+      "name": "Vague late-period realization",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": null,
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        17
+      ]
+    },
+    {
+      "id": "complex_temporal_fronting",
+      "name": "Complex date-period fronting",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": "event_time_scope",
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        17
+      ]
+    },
+    {
+      "id": "institutional_possessive",
+      "name": "Institutional-event possessive alternation",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": null,
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        19
+      ]
+    },
+    {
+      "id": "event_year_modifier",
+      "name": "Named-event/year modifier alternation",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": null,
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        19,
+        25
+      ]
+    },
+    {
+      "id": "legal_case_relation",
+      "name": "Legal-case relation expansion",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": null,
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        19
+      ]
+    },
+    {
+      "id": "resolved_court_alias",
+      "name": "Resolved institutional alias",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": "us_supreme_court",
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        19
+      ]
+    },
+    {
+      "id": "policy_compound",
+      "name": "Containment-policy noun compound",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": null,
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        20
+      ]
+    },
+    {
+      "id": "copular_embedding",
+      "name": "Coordinated/copular information-request embedding",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": null,
+      "requires_information_requests": true,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        20,
+        25,
+        34
+      ]
+    },
+    {
+      "id": "figurative_shape",
+      "name": "Figurative shaping light verb",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": null,
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        20
+      ]
+    },
+    {
+      "id": "named_period",
+      "name": "Named historical-period realization",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": null,
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        20
+      ]
+    },
+    {
+      "id": "named_event_century",
+      "name": "Named-event century modifier",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": null,
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        21
+      ]
+    },
+    {
+      "id": "economy_reference",
+      "name": "Bound economy of-phrase",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": "resolved_reference",
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        21
+      ]
+    },
+    {
+      "id": "coordinated_passive",
+      "name": "Coordinated-patient interrogative passive",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": null,
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        21
+      ]
+    },
+    {
+      "id": "importance_degree",
+      "name": "Importance-degree expansion",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": null,
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        25
+      ]
+    },
+    {
+      "id": "chief_cause",
+      "name": "Primary-cause question realization",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": null,
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        25
+      ]
+    },
+    {
+      "id": "causal_existential",
+      "name": "Past causal existential question",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": null,
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        25
+      ]
+    },
+    {
+      "id": "barrier_fall",
+      "name": "Barrier-collapse phrasal vocabulary",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": null,
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        30
+      ]
+    },
+    {
+      "id": "collapse_significance",
+      "name": "Resolved significance-query nominalization",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": "significance_reading",
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        30
+      ]
+    },
+    {
+      "id": "causal_bring_about",
+      "name": "Abstract causal lead-to frame",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": null,
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        31
+      ]
+    },
+    {
+      "id": "title_character",
+      "name": "Literary role-description expansion",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": null,
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        31
+      ]
+    },
+    {
+      "id": "author_work",
+      "name": "Validated author/work attribution",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": "authorship_relation",
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        31
+      ]
+    },
+    {
+      "id": "scoped_literary_placement",
+      "name": "Clause-scoped literary-frame placement",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": null,
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        31,
+        34,
+        40
+      ]
+    },
+    {
+      "id": "prefixed_embedding",
+      "name": "Prefixed literary-question embedding",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": null,
+      "requires_information_requests": true,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        31
+      ]
+    },
+    {
+      "id": "located_light",
+      "name": "Explicit physical-light location",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": null,
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        32
+      ]
+    },
+    {
+      "id": "endpoint_location",
+      "name": "Spatial endpoint relative construction",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": null,
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        32
+      ]
+    },
+    {
+      "id": "wh_patient_passive",
+      "name": "Symbolic wh-patient passive",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": null,
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        32
+      ]
+    },
+    {
+      "id": "symbolic_representation",
+      "name": "Symbolic representation verb/adverb frame",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": null,
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        32
+      ]
+    },
+    {
+      "id": "make_use_of",
+      "name": "Instrumental use light verb",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": null,
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        34
+      ]
+    },
+    {
+      "id": "commentary_means",
+      "name": "Commentary-purpose means frame",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": null,
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        40
+      ]
+    },
+    {
+      "id": "purpose_fronting",
+      "name": "Controlled purpose fronting in questions",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": null,
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        40
+      ]
+    },
+    {
+      "id": "commentary_nominal",
+      "name": "Literary commentary nominalization",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": null,
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        40
+      ]
+    },
+    {
+      "id": "event_place",
+      "name": "Registered event/place name decomposition",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": "event_location",
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        40
+      ]
+    },
+    {
+      "id": "modified_uniqueness",
+      "name": "Modifier-aware numerical noun phrase",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": null,
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        43
+      ]
+    },
+    {
+      "id": "participial_distributive",
+      "name": "Participially modified distributive noun phrase",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": null,
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        43
+      ]
+    },
+    {
+      "id": "geometric_convergence",
+      "name": "Finite geometric convergence vocabulary",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": null,
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        43
+      ]
+    },
+    {
+      "id": "drawing_light",
+      "name": "Drawing-event light verb",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": null,
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        43
+      ]
+    },
+    {
+      "id": "disjunctive_article",
+      "name": "Shared article distribution in disjunction",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": null,
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        43
+      ]
+    },
+    {
+      "id": "hand_lettering",
+      "name": "Hand-lettering production-method expansion",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": null,
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        44
+      ]
+    },
+    {
+      "id": "combine_coordination",
+      "name": "Combine-with/coordinated argument alternation",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": null,
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        44
+      ]
+    },
+    {
+      "id": "event_adjective_relative",
+      "name": "Coordinated event adjective-relative expansion",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": "event_classification",
+      "requires_information_requests": false,
+      "conditional_assumptions": [
+        "poster_relative_attachment"
+      ],
+      "schoolwork_lines": [
+        44
+      ]
+    },
+    {
+      "id": "design_light",
+      "name": "Design-event light verb",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": null,
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        44
+      ]
+    },
+    {
+      "id": "poster_purpose",
+      "name": "Purpose-for poster expansion",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": "poster_purpose",
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        44
+      ]
+    },
+    {
+      "id": "cardinal_rendering",
+      "name": "Value-preserving cardinal rendering",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": null,
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        46
+      ]
+    },
+    {
+      "id": "palette_medium",
+      "name": "Palette-medium construction",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": null,
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        46
+      ]
+    },
+    {
+      "id": "gray_tones",
+      "name": "Registered grayscale terminology",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": null,
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        46
+      ]
+    },
+    {
+      "id": "palette_ellipsis",
+      "name": "Palette-list verb ellipsis expansion",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": "exhaustive_palette_list",
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        46
+      ]
+    },
+    {
+      "id": "palette_category",
+      "name": "Palette-category expansion",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": "palette_classification",
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        46
+      ]
+    },
+    {
+      "id": "spatial_proximity",
+      "name": "Spatial proximity construction",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": null,
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        52
+      ]
+    },
+    {
+      "id": "take_note",
+      "name": "Attention note-taking light verb",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": null,
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        52
+      ]
+    },
+    {
+      "id": "sketch_means",
+      "name": "Sketching-to-depiction means frame",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": null,
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        52
+      ]
+    },
+    {
+      "id": "imperative_splitting",
+      "name": "Controlled imperative coordination splitting",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": "instruction_context",
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        52
+      ]
+    },
+    {
+      "id": "tracking_light",
+      "name": "Observational tracking light verb",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": null,
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        56
+      ]
+    },
+    {
+      "id": "night_frequency",
+      "name": "Distributive night-frequency realization",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": null,
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        56
+      ]
+    },
+    {
+      "id": "coordinate_wh_expansion",
+      "name": "Shared-event coordinate-wh expansion",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": "shared_observation_event",
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        56
+      ]
+    },
+    {
+      "id": "adjunct_instructions",
+      "name": "Controlled observation-adjunct instructions",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": "simultaneous_adjunct",
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        56
+      ]
+    },
+    {
+      "id": "container_partition",
+      "name": "Complete two-container partition expansion",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": "two_container_partition",
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        57
+      ]
+    },
+    {
+      "id": "measurement_light",
+      "name": "Measurement light verb",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": null,
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        57
+      ]
+    },
+    {
+      "id": "vague_interval",
+      "name": "Vague measurement-interval realization",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": null,
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        57
+      ]
+    },
+    {
+      "id": "measurement_duration",
+      "name": "Measurement-clause duration fronting",
+      "kind": "rewrite",
+      "status": "implemented_bounded",
+      "required_assumption": null,
+      "requires_information_requests": false,
+      "conditional_assumptions": [],
+      "schoolwork_lines": [
+        57
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "line": 7,
+      "position": 1,
+      "capability": "slot_composition"
+    },
+    {
+      "line": 7,
+      "position": 2,
+      "capability": "bound_reference"
+    },
+    {
+      "line": 7,
+      "position": 3,
+      "capability": "possessor_distribution"
+    },
+    {
+      "line": 7,
+      "position": 4,
+      "capability": "paired_correlative"
+    },
+    {
+      "line": 7,
+      "position": 5,
+      "capability": "participant_event"
+    },
+    {
+      "line": 8,
+      "position": 1,
+      "capability": "base_order"
+    },
+    {
+      "line": 8,
+      "position": 2,
+      "capability": "dna_sequence"
+    },
+    {
+      "line": 8,
+      "position": 3,
+      "capability": "embedded_selection_passive"
+    },
+    {
+      "line": 8,
+      "position": 4,
+      "capability": "protein_production"
+    },
+    {
+      "line": 8,
+      "position": 5,
+      "capability": "selection_identity"
+    },
+    {
+      "line": 10,
+      "position": 1,
+      "capability": "vertical_direction"
+    },
+    {
+      "line": 10,
+      "position": 2,
+      "capability": "trajectory"
+    },
+    {
+      "line": 10,
+      "position": 3,
+      "capability": "apex_location"
+    },
+    {
+      "line": 10,
+      "position": 4,
+      "capability": "launch_scenario"
+    },
+    {
+      "line": 10,
+      "position": 5,
+      "capability": "why_ellipsis"
+    },
+    {
+      "line": 11,
+      "position": 1,
+      "capability": "political_governance"
+    },
+    {
+      "line": 11,
+      "position": 2,
+      "capability": "motivational_prompt"
+    },
+    {
+      "line": 11,
+      "position": 3,
+      "capability": "independence_declaration"
+    },
+    {
+      "line": 11,
+      "position": 4,
+      "capability": "year_unit"
+    },
+    {
+      "line": 11,
+      "position": 5,
+      "capability": "wh_subject_identification"
+    },
+    {
+      "line": 15,
+      "position": 1,
+      "capability": "significance_nominal"
+    },
+    {
+      "line": 15,
+      "position": 2,
+      "capability": "declare_copula"
+    },
+    {
+      "line": 15,
+      "position": 3,
+      "capability": "wh_np_passive"
+    },
+    {
+      "line": 15,
+      "position": 4,
+      "capability": "bound_reference"
+    },
+    {
+      "line": 15,
+      "position": 5,
+      "capability": "wh_np_splitting"
+    },
+    {
+      "line": 17,
+      "position": 1,
+      "capability": "driving_factors"
+    },
+    {
+      "line": 17,
+      "position": 2,
+      "capability": "process_head"
+    },
+    {
+      "line": 17,
+      "position": 3,
+      "capability": "causal_factor_passive"
+    },
+    {
+      "line": 17,
+      "position": 4,
+      "capability": "late_period"
+    },
+    {
+      "line": 17,
+      "position": 5,
+      "capability": "complex_temporal_fronting"
+    },
+    {
+      "line": 19,
+      "position": 1,
+      "capability": "question_recovery"
+    },
+    {
+      "line": 19,
+      "position": 2,
+      "capability": "institutional_possessive"
+    },
+    {
+      "line": 19,
+      "position": 3,
+      "capability": "event_year_modifier"
+    },
+    {
+      "line": 19,
+      "position": 4,
+      "capability": "legal_case_relation"
+    },
+    {
+      "line": 19,
+      "position": 5,
+      "capability": "resolved_court_alias"
+    },
+    {
+      "line": 20,
+      "position": 1,
+      "capability": "slot_composition"
+    },
+    {
+      "line": 20,
+      "position": 2,
+      "capability": "policy_compound"
+    },
+    {
+      "line": 20,
+      "position": 3,
+      "capability": "copular_embedding"
+    },
+    {
+      "line": 20,
+      "position": 4,
+      "capability": "figurative_shape"
+    },
+    {
+      "line": 20,
+      "position": 5,
+      "capability": "named_period"
+    },
+    {
+      "line": 21,
+      "position": 1,
+      "capability": "question_recovery"
+    },
+    {
+      "line": 21,
+      "position": 2,
+      "capability": "named_event_century"
+    },
+    {
+      "line": 21,
+      "position": 3,
+      "capability": "economy_reference"
+    },
+    {
+      "line": 21,
+      "position": 4,
+      "capability": "coordinated_passive"
+    },
+    {
+      "line": 21,
+      "position": 5,
+      "capability": "paired_correlative"
+    },
+    {
+      "line": 25,
+      "position": 1,
+      "capability": "event_year_modifier"
+    },
+    {
+      "line": 25,
+      "position": 2,
+      "capability": "importance_degree"
+    },
+    {
+      "line": 25,
+      "position": 3,
+      "capability": "chief_cause"
+    },
+    {
+      "line": 25,
+      "position": 4,
+      "capability": "causal_existential"
+    },
+    {
+      "line": 25,
+      "position": 5,
+      "capability": "copular_embedding"
+    },
+    {
+      "line": 30,
+      "position": 1,
+      "capability": "slot_composition"
+    },
+    {
+      "line": 30,
+      "position": 2,
+      "capability": "barrier_fall"
+    },
+    {
+      "line": 30,
+      "position": 3,
+      "capability": "bound_reference"
+    },
+    {
+      "line": 30,
+      "position": 4,
+      "capability": "collapse_significance"
+    },
+    {
+      "line": 30,
+      "position": 5,
+      "capability": "year_unit"
+    },
+    {
+      "line": 31,
+      "position": 1,
+      "capability": "causal_bring_about"
+    },
+    {
+      "line": 31,
+      "position": 2,
+      "capability": "title_character"
+    },
+    {
+      "line": 31,
+      "position": 3,
+      "capability": "author_work"
+    },
+    {
+      "line": 31,
+      "position": 4,
+      "capability": "scoped_literary_placement"
+    },
+    {
+      "line": 31,
+      "position": 5,
+      "capability": "prefixed_embedding"
+    },
+    {
+      "line": 32,
+      "position": 1,
+      "capability": "slot_composition"
+    },
+    {
+      "line": 32,
+      "position": 2,
+      "capability": "located_light"
+    },
+    {
+      "line": 32,
+      "position": 3,
+      "capability": "endpoint_location"
+    },
+    {
+      "line": 32,
+      "position": 4,
+      "capability": "wh_patient_passive"
+    },
+    {
+      "line": 32,
+      "position": 5,
+      "capability": "symbolic_representation"
+    },
+    {
+      "line": 34,
+      "position": 1,
+      "capability": "slot_composition"
+    },
+    {
+      "line": 34,
+      "position": 2,
+      "capability": "copular_embedding"
+    },
+    {
+      "line": 34,
+      "position": 3,
+      "capability": "make_use_of"
+    },
+    {
+      "line": 34,
+      "position": 4,
+      "capability": "bound_reference"
+    },
+    {
+      "line": 34,
+      "position": 5,
+      "capability": "scoped_literary_placement"
+    },
+    {
+      "line": 40,
+      "position": 1,
+      "capability": "commentary_means"
+    },
+    {
+      "line": 40,
+      "position": 2,
+      "capability": "purpose_fronting"
+    },
+    {
+      "line": 40,
+      "position": 3,
+      "capability": "commentary_nominal"
+    },
+    {
+      "line": 40,
+      "position": 4,
+      "capability": "event_place"
+    },
+    {
+      "line": 40,
+      "position": 5,
+      "capability": "scoped_literary_placement"
+    },
+    {
+      "line": 43,
+      "position": 1,
+      "capability": "modified_uniqueness"
+    },
+    {
+      "line": 43,
+      "position": 2,
+      "capability": "participial_distributive"
+    },
+    {
+      "line": 43,
+      "position": 3,
+      "capability": "geometric_convergence"
+    },
+    {
+      "line": 43,
+      "position": 4,
+      "capability": "drawing_light"
+    },
+    {
+      "line": 43,
+      "position": 5,
+      "capability": "disjunctive_article"
+    },
+    {
+      "line": 44,
+      "position": 1,
+      "capability": "hand_lettering"
+    },
+    {
+      "line": 44,
+      "position": 2,
+      "capability": "combine_coordination"
+    },
+    {
+      "line": 44,
+      "position": 3,
+      "capability": "event_adjective_relative"
+    },
+    {
+      "line": 44,
+      "position": 4,
+      "capability": "design_light"
+    },
+    {
+      "line": 44,
+      "position": 5,
+      "capability": "poster_purpose"
+    },
+    {
+      "line": 46,
+      "position": 1,
+      "capability": "cardinal_rendering"
+    },
+    {
+      "line": 46,
+      "position": 2,
+      "capability": "palette_medium"
+    },
+    {
+      "line": 46,
+      "position": 3,
+      "capability": "gray_tones"
+    },
+    {
+      "line": 46,
+      "position": 4,
+      "capability": "palette_ellipsis"
+    },
+    {
+      "line": 46,
+      "position": 5,
+      "capability": "palette_category"
+    },
+    {
+      "line": 52,
+      "position": 1,
+      "capability": "spatial_proximity"
+    },
+    {
+      "line": 52,
+      "position": 2,
+      "capability": "take_note"
+    },
+    {
+      "line": 52,
+      "position": 3,
+      "capability": "sketch_means"
+    },
+    {
+      "line": 52,
+      "position": 4,
+      "capability": "possessor_distribution"
+    },
+    {
+      "line": 52,
+      "position": 5,
+      "capability": "imperative_splitting"
+    },
+    {
+      "line": 56,
+      "position": 1,
+      "capability": "tracking_light"
+    },
+    {
+      "line": 56,
+      "position": 2,
+      "capability": "night_frequency"
+    },
+    {
+      "line": 56,
+      "position": 3,
+      "capability": "coordinate_wh_expansion"
+    },
+    {
+      "line": 56,
+      "position": 4,
+      "capability": "bound_reference"
+    },
+    {
+      "line": 56,
+      "position": 5,
+      "capability": "adjunct_instructions"
+    },
+    {
+      "line": 57,
+      "position": 1,
+      "capability": "container_partition"
+    },
+    {
+      "line": 57,
+      "position": 2,
+      "capability": "measurement_light"
+    },
+    {
+      "line": 57,
+      "position": 3,
+      "capability": "bound_reference"
+    },
+    {
+      "line": 57,
+      "position": 4,
+      "capability": "vague_interval"
+    },
+    {
+      "line": 57,
+      "position": 5,
+      "capability": "measurement_duration"
+    }
+  ]
+}

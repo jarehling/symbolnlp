@@ -1,0 +1,7 @@
+{
+  "proposals": 105,
+  "verified_examples": 105,
+  "consolidated_capabilities": 87,
+  "input_sha256": "9e14b70275fb938e8a7c469b5a2fad792aa732dfd724d34cc89583d528c0e0a3",
+  "interpretation": "Explicitly licensed construction examples, not a semantic-accuracy evaluation."
+}

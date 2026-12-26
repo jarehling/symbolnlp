@@ -1,0 +1,207 @@
+{
+  "unchanged": [
+    {
+      "line": 1,
+      "input": "On which planet does one find Ishtar Terra?",
+      "failure_category": "no_encoded_rewrite_paths",
+      "proposed_family": "Locative find-question alternation",
+      "requirements": "Recognize \u201cOn which X does one find Y?\u201d and generate an appropriately inflected locative passive; distinguish locating from discovering.",
+      "implemented_by_this_audit": false
+    },
+    {
+      "line": 4,
+      "input": "Which planet comes closest to Earth?",
+      "failure_category": "no_encoded_rewrite_paths",
+      "proposed_family": "Nearest-approach predicate",
+      "requirements": "Recognize \u201ccomes closest to\u201d in physical-distance questions; preserve temporal scope and avoid claiming permanent proximity.",
+      "implemented_by_this_audit": false
+    },
+    {
+      "line": 5,
+      "input": "Which planet has the hottest surface temperatures?",
+      "failure_category": "no_encoded_rewrite_paths",
+      "proposed_family": "Superlative property realization",
+      "requirements": "Alternate \u201chas the hottest surface temperatures\u201d with \u201chas the highest surface temperatures\u201d; require literal temperature context.",
+      "implemented_by_this_audit": false
+    },
+    {
+      "line": 10,
+      "input": "If a space traveler journeyed from the Earth to a planet one closer in sequence to the Sun, what would be that traveler's location?",
+      "failure_category": "no_encoded_rewrite_paths",
+      "proposed_family": "Conditional location-question realization",
+      "requirements": "Reframe \u201cwhat would be [possessor] location?\u201d as \u201cwhere would [referent] be?\u201d while retaining the entire hypothetical and resolved reference.",
+      "implemented_by_this_audit": false
+    },
+    {
+      "line": 11,
+      "input": "In which continent is the city Pokhara?",
+      "failure_category": "no_encoded_rewrite_paths",
+      "proposed_family": "Prepositional copular location questions",
+      "requirements": "Support fronted location PP versus stranded location PP; retain the source relation and entity.",
+      "implemented_by_this_audit": false
+    },
+    {
+      "line": 12,
+      "input": "In which continent does one find the Hongcheon River?",
+      "failure_category": "no_encoded_rewrite_paths",
+      "proposed_family": "Locative find-question alternation",
+      "requirements": "Share the typed locative find frame with line 1; retain the source preposition.",
+      "implemented_by_this_audit": false
+    },
+    {
+      "line": 14,
+      "input": "Which continent shares a long land border with Europe?",
+      "failure_category": "no_encoded_rewrite_paths",
+      "proposed_family": "Symmetric border-relation realization",
+      "requirements": "Alternate sharing a land border with having a land border with; retain length modifier and both participants.",
+      "implemented_by_this_audit": false
+    },
+    {
+      "line": 15,
+      "input": "Which continent shares a short land border with Africa?",
+      "failure_category": "no_encoded_rewrite_paths",
+      "proposed_family": "Symmetric border-relation realization",
+      "requirements": "Same construction as line 14, retaining \u201cshort\u201d.",
+      "implemented_by_this_audit": false
+    },
+    {
+      "line": 18,
+      "input": "Which continent was once home to Mesopotamia?",
+      "failure_category": "no_encoded_rewrite_paths",
+      "proposed_family": "Historical home-to construction",
+      "requirements": "Recognize historical location readings of \u201cwas once home to\u201d; preserve past time and avoid literal domestic readings.",
+      "implemented_by_this_audit": false
+    },
+    {
+      "line": 29,
+      "input": "A pantry should be close to what other room?",
+      "failure_category": "no_encoded_rewrite_paths",
+      "proposed_family": "Spatial proximity vocabulary",
+      "requirements": "Extend close-to/near to modal and in-situ wh-question frames, preserving \u201cshould\u201d and \u201cother\u201d.",
+      "implemented_by_this_audit": false
+    },
+    {
+      "line": 31,
+      "input": "Identify the phylum of octopuses.",
+      "failure_category": "no_encoded_rewrite_paths",
+      "proposed_family": "Identification-request frames",
+      "requirements": "Alternate identify/name/give the name of only for an explicit naming request; do not apply to identification tasks generally.",
+      "implemented_by_this_audit": false
+    },
+    {
+      "line": 32,
+      "input": "Banana slugs belong to the phylum _.",
+      "failure_category": "no_encoded_rewrite_paths",
+      "proposed_family": "Taxonomic membership realization",
+      "requirements": "Alternate belonging to a named phylum with membership in that phylum; preserve blank and taxonomic rank.",
+      "implemented_by_this_audit": false
+    },
+    {
+      "line": 35,
+      "input": "To which phylum do scallops belong?",
+      "failure_category": "no_encoded_rewrite_paths",
+      "proposed_family": "Taxonomic wh-preposition alternation",
+      "requirements": "Support \u201cTo which phylum do X belong?\u201d versus \u201cWhich phylum do X belong to?\u201d with correct auxiliaries.",
+      "implemented_by_this_audit": false
+    },
+    {
+      "line": 36,
+      "input": "Barnacles and squid belong to which phylum?",
+      "failure_category": "no_encoded_rewrite_paths",
+      "proposed_family": "In-situ taxonomic question fronting",
+      "requirements": "Recognize \u201cX belong to which phylum?\u201d and front the wh-phrase with do-support; preserve coordinated subject agreement.",
+      "implemented_by_this_audit": false
+    },
+    {
+      "line": 37,
+      "input": "Name the phylum to which cuttlefish belong.",
+      "failure_category": "no_encoded_rewrite_paths",
+      "proposed_family": "Embedded taxonomic relative alternation",
+      "requirements": "Support \u201cthe phylum to which X belong\u201d versus \u201cthe phylum that X belong to\u201d inside a naming request.",
+      "implemented_by_this_audit": false
+    },
+    {
+      "line": 39,
+      "input": "Quahogs belong to which phylum?",
+      "failure_category": "no_encoded_rewrite_paths",
+      "proposed_family": "In-situ taxonomic question fronting",
+      "requirements": "Same construction as line 36 with plural biological subject.",
+      "implemented_by_this_audit": false
+    },
+    {
+      "line": 42,
+      "input": "Which former President was the defense lawyer in the Boston Massacre case?",
+      "failure_category": "no_encoded_rewrite_paths",
+      "proposed_family": "Registered occupational vocabulary",
+      "requirements": "Allow defense lawyer/defense attorney in the legal sense; retain former-President restriction and case name.",
+      "implemented_by_this_audit": false
+    },
+    {
+      "line": 43,
+      "input": "Who was the second President of the United States?",
+      "failure_category": "no_encoded_rewrite_paths",
+      "proposed_family": "Registered country-name equivalence",
+      "requirements": "Support United States/U.S. inside titles and questions, including dotted-abbreviation tokenization.",
+      "implemented_by_this_audit": false
+    },
+    {
+      "line": 44,
+      "input": "Who was President of the United States when Thomas Jefferson was Vice President?",
+      "failure_category": "no_encoded_rewrite_paths",
+      "proposed_family": "Registered country-name equivalence",
+      "requirements": "Same country alias; do not alter when-clause temporal scope or officeholders.",
+      "implemented_by_this_audit": false
+    },
+    {
+      "line": 45,
+      "input": "Who was Vice President of the United States when George Washington was President?",
+      "failure_category": "no_encoded_rewrite_paths",
+      "proposed_family": "Registered country-name equivalence",
+      "requirements": "Same country alias for Vice President; retain role distinctions.",
+      "implemented_by_this_audit": false
+    },
+    {
+      "line": 46,
+      "input": "Who was President of the United States on January 1, 1800?",
+      "failure_category": "no_encoded_rewrite_paths",
+      "proposed_family": "Registered country-name equivalence",
+      "requirements": "Same country alias; retain the complete exact date.",
+      "implemented_by_this_audit": false
+    }
+  ],
+  "observed_quality_defects": [
+    {
+      "line": 6,
+      "finding": "Inserted declarative \u201cthat\u201d before embedded \u201cwhich\u201d; malformed embedded question."
+    },
+    {
+      "line": 9,
+      "finding": "\u201cMost alike to Earth\u201d is not a licensed grammatical replacement for \u201cmost similar to Earth\u201d."
+    },
+    {
+      "line": 17,
+      "finding": "Inserted declarative \u201cthat\u201d before embedded \u201cwhich\u201d; malformed embedded question."
+    },
+    {
+      "line": 22,
+      "finding": "Intransitive \u201ccook\u201d became \u201cprepare\u201d without its required object in this sense."
+    },
+    {
+      "line": 26,
+      "finding": "Noun \u201coven\u201d was treated as a participle/verb, producing \u201cwhich are ovened\u201d."
+    },
+    {
+      "line": 28,
+      "finding": "Letter-prefix \u201cstarts with\u201d became \u201ccommences with\u201d; quote spacing was also damaged."
+    },
+    {
+      "line": 30,
+      "finding": "Instructional \u201cIndicate\u201d became \u201cSuggest\u201d, weakening the requested act."
+    },
+    {
+      "line": 33,
+      "finding": "Participial expansion produced \u201ca body plan which are consisting\u201d; agreement/aspect failure."
+    }
+  ],
+  "manual_review_exhaustive": false
+}

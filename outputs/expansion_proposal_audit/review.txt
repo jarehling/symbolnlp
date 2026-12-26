@@ -1,0 +1,629 @@
+Line 7, proposal 1: slot_composition
+INPUT: What happens to an atom's atomic number and mass number when it undergoes alpha decay?
+OUTPUT: What effects, if any, does alpha decay have on the atomic number and mass number of an atom?
+ASSUMPTIONS: generic_reference
+STATUS: verified_example
+
+Line 7, proposal 2: bound_reference
+INPUT: What happens to an atom's atomic number and mass number when it undergoes alpha decay?
+OUTPUT: What happens to an atom's atomic number and mass number when the atom undergoes alpha decay?
+ASSUMPTIONS: resolved_reference
+STATUS: verified_example
+
+Line 7, proposal 3: possessor_distribution
+INPUT: What happens to an atom's atomic number and mass number when it undergoes alpha decay?
+OUTPUT: What happens to an atom's atomic number and that same atom's mass number when it undergoes alpha decay?
+ASSUMPTIONS: resolved_reference
+STATUS: verified_example
+
+Line 7, proposal 4: paired_correlative
+INPUT: What happens to an atom's atomic number and mass number when it undergoes alpha decay?
+OUTPUT: What happens to both an atom's atomic number and mass number when it undergoes alpha decay?
+ASSUMPTIONS: distributive_pair
+STATUS: verified_example
+
+Line 7, proposal 5: participant_event
+INPUT: What happens to an atom's atomic number and mass number when it undergoes alpha decay?
+OUTPUT: What happens to an atom's atomic number and mass number when alpha decay occurs in the atom?
+ASSUMPTIONS: physical_process
+STATUS: verified_example
+
+Line 8, proposal 1: base_order
+INPUT: How does the sequence of bases in DNA determine which proteins a cell makes?
+OUTPUT: How does the order of bases in DNA determine which proteins a cell makes?
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 8, proposal 2: dna_sequence
+INPUT: How does the sequence of bases in DNA determine which proteins a cell makes?
+OUTPUT: How does the DNA base sequence determine which proteins a cell makes?
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 8, proposal 3: embedded_selection_passive
+INPUT: How does the sequence of bases in DNA determine which proteins a cell makes?
+OUTPUT: How does the sequence of bases in DNA determine which proteins are made by a cell?
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 8, proposal 4: protein_production
+INPUT: How does the sequence of bases in DNA determine which proteins a cell makes?
+OUTPUT: How does the sequence of bases in DNA determine which proteins a cell produces?
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 8, proposal 5: selection_identity
+INPUT: How does the sequence of bases in DNA determine which proteins a cell makes?
+OUTPUT: How does the sequence of bases in DNA determine the identity of the proteins that a cell makes?
+ASSUMPTIONS: selection_set
+STATUS: verified_example
+
+Line 10, proposal 1: vertical_direction
+INPUT: When a ball is thrown straight up, what is its acceleration at the top of its path, and why?
+OUTPUT: When a ball is thrown vertically upward, what is its acceleration at the top of its path, and why?
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 10, proposal 2: trajectory
+INPUT: When a ball is thrown straight up, what is its acceleration at the top of its path, and why?
+OUTPUT: When a ball is thrown straight up, what is its acceleration at the top of its trajectory, and why?
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 10, proposal 3: apex_location
+INPUT: When a ball is thrown straight up, what is its acceleration at the top of its path, and why?
+OUTPUT: When a ball is thrown straight up, what is its acceleration at the highest point of its path, and why?
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 10, proposal 4: launch_scenario
+INPUT: When a ball is thrown straight up, what is its acceleration at the top of its path, and why?
+OUTPUT: For a ball thrown straight up, what is its acceleration at the top of its path, and why?
+ASSUMPTIONS: launch_condition
+STATUS: verified_example
+
+Line 10, proposal 5: why_ellipsis
+INPUT: When a ball is thrown straight up, what is its acceleration at the top of its path, and why?
+OUTPUT: When a ball is thrown straight up, what is its acceleration at the top of its path, and what explains that acceleration?
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 11, proposal 1: political_governance
+INPUT: What grievances against British rule led the American colonies to declare independence in 1776?
+OUTPUT: What grievances against British governance led the American colonies to declare independence in 1776?
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 11, proposal 2: motivational_prompt
+INPUT: What grievances against British rule led the American colonies to declare independence in 1776?
+OUTPUT: What grievances against British rule prompted the American colonies to declare independence in 1776?
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 11, proposal 3: independence_declaration
+INPUT: What grievances against British rule led the American colonies to declare independence in 1776?
+OUTPUT: What grievances against British rule led the American colonies to make a declaration of independence in 1776?
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 11, proposal 4: year_unit
+INPUT: What grievances against British rule led the American colonies to declare independence in 1776?
+OUTPUT: What grievances against British rule led the American colonies to declare independence in the year 1776?
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 11, proposal 5: wh_subject_identification
+INPUT: What grievances against British rule led the American colonies to declare independence in 1776?
+OUTPUT: What were the grievances against British rule that led the American colonies to declare independence in 1776?
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 15, proposal 1: significance_nominal
+INPUT: Why was the Emancipation Proclamation significant, and which enslaved people did it actually declare free?
+OUTPUT: Why was the Emancipation Proclamation of significance, and which enslaved people did it actually declare free?
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 15, proposal 2: declare_copula
+INPUT: Why was the Emancipation Proclamation significant, and which enslaved people did it actually declare free?
+OUTPUT: Why was the Emancipation Proclamation significant, and which enslaved people did it actually declare to be free?
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 15, proposal 3: wh_np_passive
+INPUT: Why was the Emancipation Proclamation significant, and which enslaved people did it actually declare free?
+OUTPUT: Why was the Emancipation Proclamation significant, and which enslaved people were actually declared free by it?
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 15, proposal 4: bound_reference
+INPUT: Why was the Emancipation Proclamation significant, and which enslaved people did it actually declare free?
+OUTPUT: Why was the Emancipation Proclamation significant, and which enslaved people did the Emancipation Proclamation actually declare free?
+ASSUMPTIONS: resolved_reference
+STATUS: verified_example
+
+Line 15, proposal 5: wh_np_splitting
+INPUT: Why was the Emancipation Proclamation significant, and which enslaved people did it actually declare free?
+OUTPUT: Why was the Emancipation Proclamation significant? Which enslaved people did it actually declare free?
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 17, proposal 1: driving_factors
+INPUT: What factors drove the rapid industrialization of the United States in the late 1800s?
+OUTPUT: What were the driving factors behind the rapid industrialization of the United States in the late 1800s?
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 17, proposal 2: process_head
+INPUT: What factors drove the rapid industrialization of the United States in the late 1800s?
+OUTPUT: What factors drove the rapid process of industrialization of the United States in the late 1800s?
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 17, proposal 3: causal_factor_passive
+INPUT: What factors drove the rapid industrialization of the United States in the late 1800s?
+OUTPUT: By what factors was the rapid industrialization of the United States driven in the late 1800s?
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 17, proposal 4: late_period
+INPUT: What factors drove the rapid industrialization of the United States in the late 1800s?
+OUTPUT: What factors drove the rapid industrialization of the United States in the latter part of the 1800s?
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 17, proposal 5: complex_temporal_fronting
+INPUT: What factors drove the rapid industrialization of the United States in the late 1800s?
+OUTPUT: In the late 1800s, what factors drove the rapid industrialization of the United States?
+ASSUMPTIONS: event_time_scope
+STATUS: verified_example
+
+Line 19, proposal 1: question_recovery
+INPUT: How did the Supreme Court's 1954 decision in Brown v. Board of Education challenge segregation?
+OUTPUT: (analysis-support witness)
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 19, proposal 2: institutional_possessive
+INPUT: How did the Supreme Court's 1954 decision in Brown v. Board of Education challenge segregation?
+OUTPUT: How did the 1954 decision of the Supreme Court in Brown v. Board of Education challenge segregation?
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 19, proposal 3: event_year_modifier
+INPUT: How did the Supreme Court's 1954 decision in Brown v. Board of Education challenge segregation?
+OUTPUT: How did the Supreme Court's decision of 1954 in Brown v. Board of Education challenge segregation?
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 19, proposal 4: legal_case_relation
+INPUT: How did the Supreme Court's 1954 decision in Brown v. Board of Education challenge segregation?
+OUTPUT: How did the Supreme Court's 1954 decision in the case of Brown v. Board of Education challenge segregation?
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 19, proposal 5: resolved_court_alias
+INPUT: How did the Supreme Court's 1954 decision in Brown v. Board of Education challenge segregation?
+OUTPUT: How did the U.S. Supreme Court's 1954 decision in Brown v. Board of Education challenge segregation?
+ASSUMPTIONS: us_supreme_court
+STATUS: verified_example
+
+Line 20, proposal 1: slot_composition
+INPUT: What was the policy of containment, and how did it shape U.S. foreign policy during the Cold War?
+OUTPUT: What was the containment policy? How did it shape U.S. foreign policy during the Cold War?
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 20, proposal 2: policy_compound
+INPUT: What was the policy of containment, and how did it shape U.S. foreign policy during the Cold War?
+OUTPUT: What was the containment policy, and how did it shape U.S. foreign policy during the Cold War?
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 20, proposal 3: copular_embedding
+INPUT: What was the policy of containment, and how did it shape U.S. foreign policy during the Cold War?
+OUTPUT: Explain what the policy of containment was and how it shaped U.S. foreign policy during the Cold War.
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 20, proposal 4: figurative_shape
+INPUT: What was the policy of containment, and how did it shape U.S. foreign policy during the Cold War?
+OUTPUT: What was the policy of containment, and how did it give shape to U.S. foreign policy during the Cold War?
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 20, proposal 5: named_period
+INPUT: What was the policy of containment, and how did it shape U.S. foreign policy during the Cold War?
+OUTPUT: What was the policy of containment, and how did it shape U.S. foreign policy in the Cold War period?
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 21, proposal 1: question_recovery
+INPUT: How did the Black Death of the 14th century reshape European society and its economy?
+OUTPUT: (analysis-support witness)
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 21, proposal 2: named_event_century
+INPUT: How did the Black Death of the 14th century reshape European society and its economy?
+OUTPUT: How did the 14th-century Black Death reshape European society and its economy?
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 21, proposal 3: economy_reference
+INPUT: How did the Black Death of the 14th century reshape European society and its economy?
+OUTPUT: How did the Black Death of the 14th century reshape European society and the economy of that society?
+ASSUMPTIONS: resolved_reference
+STATUS: verified_example
+
+Line 21, proposal 4: coordinated_passive
+INPUT: How did the Black Death of the 14th century reshape European society and its economy?
+OUTPUT: How were European society and its economy reshaped by the Black Death of the 14th century?
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 21, proposal 5: paired_correlative
+INPUT: How did the Black Death of the 14th century reshape European society and its economy?
+OUTPUT: How did the Black Death of the 14th century reshape both European society and its economy?
+ASSUMPTIONS: distributive_pair
+STATUS: verified_example
+
+Line 25, proposal 1: event_year_modifier
+INPUT: What were the main causes of the French Revolution of 1789?
+OUTPUT: What were the main causes of the 1789 French Revolution?
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 25, proposal 2: importance_degree
+INPUT: What were the main causes of the French Revolution of 1789?
+OUTPUT: What were the most important causes of the French Revolution of 1789?
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 25, proposal 3: chief_cause
+INPUT: What were the main causes of the French Revolution of 1789?
+OUTPUT: What chiefly caused the French Revolution of 1789?
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 25, proposal 4: causal_existential
+INPUT: What were the main causes of the French Revolution of 1789?
+OUTPUT: What main causes were there for the French Revolution of 1789?
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 25, proposal 5: copular_embedding
+INPUT: What were the main causes of the French Revolution of 1789?
+OUTPUT: Explain what the main causes of the French Revolution of 1789 were.
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 30, proposal 1: slot_composition
+INPUT: Why did the Berlin Wall fall in 1989, and what did its collapse mean for the Soviet bloc?
+OUTPUT: Why did the Berlin Wall come down in 1989? What did its collapse mean for the Soviet bloc?
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 30, proposal 2: barrier_fall
+INPUT: Why did the Berlin Wall fall in 1989, and what did its collapse mean for the Soviet bloc?
+OUTPUT: Why did the Berlin Wall come down in 1989, and what did its collapse mean for the Soviet bloc?
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 30, proposal 3: bound_reference
+INPUT: Why did the Berlin Wall fall in 1989, and what did its collapse mean for the Soviet bloc?
+OUTPUT: Why did the Berlin Wall fall in 1989, and what did the Berlin Wall's collapse mean for the Soviet bloc?
+ASSUMPTIONS: resolved_reference
+STATUS: verified_example
+
+Line 30, proposal 4: collapse_significance
+INPUT: Why did the Berlin Wall fall in 1989, and what did its collapse mean for the Soviet bloc?
+OUTPUT: Why did the Berlin Wall fall in 1989, and what was the significance of its collapse for the Soviet bloc?
+ASSUMPTIONS: significance_reading
+STATUS: verified_example
+
+Line 30, proposal 5: year_unit
+INPUT: Why did the Berlin Wall fall in 1989, and what did its collapse mean for the Soviet bloc?
+OUTPUT: Why did the Berlin Wall fall in the year 1989, and what did its collapse mean for the Soviet bloc?
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 31, proposal 1: causal_bring_about
+INPUT: In Shakespeare's Macbeth, how does ambition lead to the title character's downfall?
+OUTPUT: In Shakespeare's Macbeth, how does ambition bring about the title character's downfall?
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 31, proposal 2: title_character
+INPUT: In Shakespeare's Macbeth, how does ambition lead to the title character's downfall?
+OUTPUT: In Shakespeare's Macbeth, how does ambition lead to the downfall of the character named in the title?
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 31, proposal 3: author_work
+INPUT: In Shakespeare's Macbeth, how does ambition lead to the title character's downfall?
+OUTPUT: In Macbeth by Shakespeare, how does ambition lead to the title character's downfall?
+ASSUMPTIONS: authorship_relation
+STATUS: verified_example
+
+Line 31, proposal 4: scoped_literary_placement
+INPUT: In Shakespeare's Macbeth, how does ambition lead to the title character's downfall?
+OUTPUT: How does ambition, in Shakespeare's Macbeth, lead to the title character's downfall?
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 31, proposal 5: prefixed_embedding
+INPUT: In Shakespeare's Macbeth, how does ambition lead to the title character's downfall?
+OUTPUT: In Shakespeare's Macbeth, explain how ambition leads to the title character's downfall.
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 32, proposal 1: slot_composition
+INPUT: What does the green light at the end of Daisy's dock symbolize in The Great Gatsby?
+OUTPUT: What is the symbolic meaning of the green light located at the end of Daisy's dock in The Great Gatsby?
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 32, proposal 2: located_light
+INPUT: What does the green light at the end of Daisy's dock symbolize in The Great Gatsby?
+OUTPUT: What does the green light located at the end of Daisy's dock symbolize in The Great Gatsby?
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 32, proposal 3: endpoint_location
+INPUT: What does the green light at the end of Daisy's dock symbolize in The Great Gatsby?
+OUTPUT: What does the green light where Daisy's dock ends symbolize in The Great Gatsby?
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 32, proposal 4: wh_patient_passive
+INPUT: What does the green light at the end of Daisy's dock symbolize in The Great Gatsby?
+OUTPUT: What is symbolized by the green light at the end of Daisy's dock in The Great Gatsby?
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 32, proposal 5: symbolic_representation
+INPUT: What does the green light at the end of Daisy's dock symbolize in The Great Gatsby?
+OUTPUT: What does the green light at the end of Daisy's dock represent symbolically in The Great Gatsby?
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 34, proposal 1: slot_composition
+INPUT: What is dramatic irony, and how does Sophocles use it in Oedipus Rex?
+OUTPUT: What is dramatic irony? How does Sophocles make use of it in Oedipus Rex?
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 34, proposal 2: copular_embedding
+INPUT: What is dramatic irony, and how does Sophocles use it in Oedipus Rex?
+OUTPUT: Explain what dramatic irony is and how Sophocles uses it in Oedipus Rex.
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 34, proposal 3: make_use_of
+INPUT: What is dramatic irony, and how does Sophocles use it in Oedipus Rex?
+OUTPUT: What is dramatic irony, and how does Sophocles make use of it in Oedipus Rex?
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 34, proposal 4: bound_reference
+INPUT: What is dramatic irony, and how does Sophocles use it in Oedipus Rex?
+OUTPUT: What is dramatic irony, and how does Sophocles use dramatic irony in Oedipus Rex?
+ASSUMPTIONS: resolved_reference
+STATUS: verified_example
+
+Line 34, proposal 5: scoped_literary_placement
+INPUT: What is dramatic irony, and how does Sophocles use it in Oedipus Rex?
+OUTPUT: What is dramatic irony, and in Oedipus Rex, how does Sophocles use it?
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 40, proposal 1: commentary_means
+INPUT: How does Arthur Miller use the Salem witch trials in The Crucible to comment on McCarthyism?
+OUTPUT: How does Arthur Miller comment on McCarthyism using the Salem witch trials in The Crucible?
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 40, proposal 2: purpose_fronting
+INPUT: How does Arthur Miller use the Salem witch trials in The Crucible to comment on McCarthyism?
+OUTPUT: To comment on McCarthyism, how does Arthur Miller use the Salem witch trials in The Crucible?
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 40, proposal 3: commentary_nominal
+INPUT: How does Arthur Miller use the Salem witch trials in The Crucible to comment on McCarthyism?
+OUTPUT: How does Arthur Miller use the Salem witch trials in The Crucible to provide commentary on McCarthyism?
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 40, proposal 4: event_place
+INPUT: How does Arthur Miller use the Salem witch trials in The Crucible to comment on McCarthyism?
+OUTPUT: How does Arthur Miller use the witch trials in Salem in The Crucible to comment on McCarthyism?
+ASSUMPTIONS: event_location
+STATUS: verified_example
+
+Line 40, proposal 5: scoped_literary_placement
+INPUT: How does Arthur Miller use the Salem witch trials in The Crucible to comment on McCarthyism?
+OUTPUT: How does Arthur Miller, in The Crucible, use the Salem witch trials to comment on McCarthyism?
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 43, proposal 1: modified_uniqueness
+INPUT: Draw a street or hallway in one-point perspective, with every receding line meeting at a single vanishing point.
+OUTPUT: Draw a street or hallway in one-point perspective, with every receding line meeting at one vanishing point.
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 43, proposal 2: participial_distributive
+INPUT: Draw a street or hallway in one-point perspective, with every receding line meeting at a single vanishing point.
+OUTPUT: Draw a street or hallway in one-point perspective, with each receding line meeting at a single vanishing point.
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 43, proposal 3: geometric_convergence
+INPUT: Draw a street or hallway in one-point perspective, with every receding line meeting at a single vanishing point.
+OUTPUT: Draw a street or hallway in one-point perspective, with every receding line converging at a single vanishing point.
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 43, proposal 4: drawing_light
+INPUT: Draw a street or hallway in one-point perspective, with every receding line meeting at a single vanishing point.
+OUTPUT: Make a drawing of a street or hallway in one-point perspective, with every receding line meeting at a single vanishing point.
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 43, proposal 5: disjunctive_article
+INPUT: Draw a street or hallway in one-point perspective, with every receding line meeting at a single vanishing point.
+OUTPUT: Draw a street or a hallway in one-point perspective, with every receding line meeting at a single vanishing point.
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 44, proposal 1: hand_lettering
+INPUT: Design a poster for a real or imagined event that combines hand lettering with an original illustration.
+OUTPUT: Design a poster for a real or imagined event that combines lettering done by hand with an original illustration.
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 44, proposal 2: combine_coordination
+INPUT: Design a poster for a real or imagined event that combines hand lettering with an original illustration.
+OUTPUT: Design a poster for a real or imagined event that combines hand lettering and an original illustration.
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 44, proposal 3: event_adjective_relative
+INPUT: Design a poster for a real or imagined event that combines hand lettering with an original illustration.
+OUTPUT: For an event that is real or imagined, design a poster that combines hand lettering with an original illustration.
+ASSUMPTIONS: event_classification, poster_relative_attachment
+STATUS: verified_example
+
+Line 44, proposal 4: design_light
+INPUT: Design a poster for a real or imagined event that combines hand lettering with an original illustration.
+OUTPUT: Create a design for a poster for a real or imagined event that combines hand lettering with an original illustration.
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 44, proposal 5: poster_purpose
+INPUT: Design a poster for a real or imagined event that combines hand lettering with an original illustration.
+OUTPUT: Design a poster intended for a real or imagined event that combines hand lettering with an original illustration.
+ASSUMPTIONS: poster_purpose
+STATUS: verified_example
+
+Line 46, proposal 1: cardinal_rendering
+INPUT: Paint the same still life three times: once in warm colors, once in cool colors and once in shades of gray.
+OUTPUT: Paint the same still life 3 times: once in warm colors, once in cool colors and once in shades of gray.
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 46, proposal 2: palette_medium
+INPUT: Paint the same still life three times: once in warm colors, once in cool colors and once in shades of gray.
+OUTPUT: Paint the same still life three times: once in warm colors, once using cool colors and once in shades of gray.
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 46, proposal 3: gray_tones
+INPUT: Paint the same still life three times: once in warm colors, once in cool colors and once in shades of gray.
+OUTPUT: Paint the same still life three times: once in warm colors, once in cool colors and once in gray tones.
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 46, proposal 4: palette_ellipsis
+INPUT: Paint the same still life three times: once in warm colors, once in cool colors and once in shades of gray.
+OUTPUT: Paint the same still life three times: paint it once in warm colors, paint it once in cool colors and paint it once in shades of gray.
+ASSUMPTIONS: exhaustive_palette_list
+STATUS: verified_example
+
+Line 46, proposal 5: palette_category
+INPUT: Paint the same still life three times: once in warm colors, once in cool colors and once in shades of gray.
+OUTPUT: Paint the same still life three times: once in warm colors, once in colors classified as cool and once in shades of gray.
+ASSUMPTIONS: palette_classification
+STATUS: verified_example
+
+Line 52, proposal 1: spatial_proximity
+INPUT: Choose one tree near your home and sketch its shape, leaves and bark, noting any signs of animal life.
+OUTPUT: Choose one tree close to your home and sketch its shape, leaves and bark, noting any signs of animal life.
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 52, proposal 2: take_note
+INPUT: Choose one tree near your home and sketch its shape, leaves and bark, noting any signs of animal life.
+OUTPUT: Choose one tree near your home and sketch its shape, leaves and bark, taking note of any signs of animal life.
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 52, proposal 3: sketch_means
+INPUT: Choose one tree near your home and sketch its shape, leaves and bark, noting any signs of animal life.
+OUTPUT: Choose one tree near your home and depict its shape, leaves and bark by sketching, noting any signs of animal life.
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 52, proposal 4: possessor_distribution
+INPUT: Choose one tree near your home and sketch its shape, leaves and bark, noting any signs of animal life.
+OUTPUT: Choose one tree near your home and sketch its shape, leaves and its bark, noting any signs of animal life.
+ASSUMPTIONS: resolved_reference
+STATUS: verified_example
+
+Line 52, proposal 5: imperative_splitting
+INPUT: Choose one tree near your home and sketch its shape, leaves and bark, noting any signs of animal life.
+OUTPUT: Choose one tree near your home. Sketch its shape, leaves and bark, noting any signs of animal life.
+ASSUMPTIONS: instruction_context
+STATUS: verified_example
+
+Line 56, proposal 1: tracking_light
+INPUT: Track the Moon every night for a month, drawing its shape and noting when and where in the sky you saw it.
+OUTPUT: Keep track of the Moon every night for a month, drawing its shape and noting when and where in the sky you saw it.
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 56, proposal 2: night_frequency
+INPUT: Track the Moon every night for a month, drawing its shape and noting when and where in the sky you saw it.
+OUTPUT: Track the Moon on each night for a month, drawing its shape and noting when and where in the sky you saw it.
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 56, proposal 3: coordinate_wh_expansion
+INPUT: Track the Moon every night for a month, drawing its shape and noting when and where in the sky you saw it.
+OUTPUT: Track the Moon every night for a month, drawing its shape and noting when you saw it and where in the sky you saw it.
+ASSUMPTIONS: shared_observation_event
+STATUS: verified_example
+
+Line 56, proposal 4: bound_reference
+INPUT: Track the Moon every night for a month, drawing its shape and noting when and where in the sky you saw it.
+OUTPUT: Track the Moon every night for a month, drawing its shape and noting when and where in the sky you saw the Moon.
+ASSUMPTIONS: resolved_reference
+STATUS: verified_example
+
+Line 56, proposal 5: adjunct_instructions
+INPUT: Track the Moon every night for a month, drawing its shape and noting when and where in the sky you saw it.
+OUTPUT: Track the Moon every night for a month; while doing so, draw its shape and note when and where in the sky you saw it.
+ASSUMPTIONS: simultaneous_adjunct
+STATUS: verified_example
+
+Line 57, proposal 1: container_partition
+INPUT: Plant bean seeds in two pots, one in sunlight and one in shade, and measure their growth every few days for three weeks.
+OUTPUT: Plant bean seeds in two pots, one pot in sunlight and the other pot in shade, and measure their growth every few days for three weeks.
+ASSUMPTIONS: two_container_partition
+STATUS: verified_example
+
+Line 57, proposal 2: measurement_light
+INPUT: Plant bean seeds in two pots, one in sunlight and one in shade, and measure their growth every few days for three weeks.
+OUTPUT: Plant bean seeds in two pots, one in sunlight and one in shade, and take measurements of their growth every few days for three weeks.
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 57, proposal 3: bound_reference
+INPUT: Plant bean seeds in two pots, one in sunlight and one in shade, and measure their growth every few days for three weeks.
+OUTPUT: Plant bean seeds in two pots, one in sunlight and one in shade, and measure the growth of those bean seeds every few days for three weeks.
+ASSUMPTIONS: resolved_reference
+STATUS: verified_example
+
+Line 57, proposal 4: vague_interval
+INPUT: Plant bean seeds in two pots, one in sunlight and one in shade, and measure their growth every few days for three weeks.
+OUTPUT: Plant bean seeds in two pots, one in sunlight and one in shade, and measure their growth at intervals of a few days for three weeks.
+ASSUMPTIONS: (none)
+STATUS: verified_example
+
+Line 57, proposal 5: measurement_duration
+INPUT: Plant bean seeds in two pots, one in sunlight and one in shade, and measure their growth every few days for three weeks.
+OUTPUT: Plant bean seeds in two pots, one in sunlight and one in shade. Over three weeks, measure their growth every few days.
+ASSUMPTIONS: (none)
+STATUS: verified_example

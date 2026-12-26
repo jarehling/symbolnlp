@@ -65,7 +65,11 @@ def render(toks: List[Tok], doc=None) -> str:
             quote_open = not quote_open
         if out:
             glue = False
-            if s in NO_SPACE_BEFORE or s.startswith("'") and s.lower() in NO_SPACE_BEFORE:
+            adjacent=(doc is not None and prev is not None and prev.orig is not None
+                      and t.orig is not None and t.orig==prev.orig+1)
+            if adjacent:
+                glue=doc[prev.orig].whitespace_==""
+            elif s in NO_SPACE_BEFORE or s.startswith("'") and s.lower() in NO_SPACE_BEFORE:
                 glue = True
             elif closing:
                 glue = True

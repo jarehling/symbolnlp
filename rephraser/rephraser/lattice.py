@@ -255,3 +255,36 @@ class ChangeProfile:
             else:
                 raise IndexError('Invalid sequence change stratum')
         return path
+
+
+def find_operations_path(node, labels):
+    """Diagnostic witness with fewest labels containing the requested operations.
+
+    Works on the DAG without enumerating output paths. This is an audit helper,
+    not the composed/random selection policy. At most eight targets are allowed.
+    """
+    labels=tuple(sorted(set(labels)))
+    if len(labels)>8:raise ValueError('At most eight target operations per diagnostic search')
+    bits={label:1<<i for i,label in enumerate(labels)};memo={}
+    def visit(x):
+        if x in memo:return memo[x]
+        if isinstance(x,Alt):
+            paths={};offset=0
+            for child,label,_ in x.opts:
+                for mask,(cost,k) in visit(child).items():
+                    key=mask|bits.get(label,0);candidate=(cost+int(bool(label)),offset+k)
+                    if key not in paths or candidate<paths[key]:paths[key]=candidate
+                offset+=child.count
+        elif isinstance(x,Seq):
+            paths={0:(0,0)}
+            for child in x.kids:
+                new={}
+                for a,(ac,k) in paths.items():
+                    for c,(cc,j) in visit(child).items():
+                        key=a|c;candidate=(ac+cc,k*child.count+j)
+                        if key not in new or candidate<new[key]:new[key]=candidate
+                paths=new
+        else:paths={0:(0,0)}
+        memo[x]=paths;return paths
+    result=visit(node).get((1<<len(labels))-1)
+    return result[1] if result else None
